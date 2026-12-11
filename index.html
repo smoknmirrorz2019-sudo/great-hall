@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#1F4FD8" />
+  <meta name="description" content="The Great Hall of the Mothership: the Founding Trust of SmoknMirrorz A.C.T. Publishing." />
+  <title>The Great Hall · SmoknMirrorz A.C.T. Publishing</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%231F4FD8'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23F4C430' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23FF7A1A'/%3E%3C/svg%3E" />
+  <script type="module" crossorigin src="./assets/index-6YhnAHLK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B-FhkutA.css">
+</head>
+<body>
+  <canvas id="app" aria-label="The Great Hall, an explorable 3D space"></canvas>
+
+  <div id="loader" role="status">
+    <div class="l-seal"></div>
+    <div class="l-text">Lighting the lamps</div>
+  </div>
+
+  <header id="hud">
+    <div class="mark"><span class="mark-dot"></span>
+      <div><div id="brand-name"></div><div id="brand-sub"></div></div>
+    </div>
+  </header>
+
+  <button id="skip" type="button"></button>
+  <div id="hint"></div>
+  <div id="caption" aria-live="polite"></div>
+
+  <div id="panel" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="p-title">
+    <div class="card">
+      <div class="kicker"><span id="p-dot"></span><span id="p-kicker"></span></div>
+      <h2 id="p-title"></h2>
+      <div id="p-body"></div>
+      <div id="p-sign"></div>
+      <div class="row">
+        <span id="p-status"></span>
+        <button id="p-close" type="button">Back to the hall</button>
+      </div>
+    </div>
+  </div>
+
+  <noscript>The Great Hall needs JavaScript and WebGL 2 to open.</noscript>
+</body>
+</html>
