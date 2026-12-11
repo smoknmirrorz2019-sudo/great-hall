@@ -1,0 +1,81 @@
+// All visitor-facing copy lives here so it can be edited without touching the engine code.
+
+export const PALETTE = {
+  royal: '#1F4FD8',
+  royalDeep: '#0F2E8C',
+  light: '#8FD3FF',
+  orange: '#FF7A1A',
+  white: '#F7F9FF',
+  green: '#1FA35B',
+  saffron: '#F4C430'
+};
+
+export const MOTTO_LINES = [
+  'I Create Like a God, Command Like a King',
+  'and Work Like a Slave.'
+];
+
+export const BRAND = {
+  name: 'SmoknMirrorz A.C.T. Publishing',
+  sub: 'The Mothership \u00b7 Great Hall',
+  domain: 'SmoknMirrorzACTpublishing.NFT'
+};
+
+export const PLAQUE = {
+  kicker: 'From the Founder',
+  title: 'Welcome to the Mothership',
+  body: [
+    'Every great house needs a hall where the lamps stay lit. This is ours: the Founding Trust of SmoknMirrorz A.C.T., the Artist Co-Operative Trust, where every house we build keeps its roots.',
+    'Walk the floor. The light knows the way to each door, and every door leads to a room still being furnished with care. Come back often; the hall grows a little grander every time you blink.'
+  ],
+  sign: 'Marshall Robertson',
+  role: 'Founder, SmoknMirrorz A.C.T. Publishing'
+};
+
+export const PORTALS = [
+  {
+    id: 'workhorse',
+    name: 'Work Horse',
+    color: 'orange',
+    side: -1,
+    z: -8.5,
+    kicker: 'The engine room',
+    body: 'Every product and service the trust offers gets shod, saddled and fed in here. The stable is being built board by board, and when it opens, this is where the heavy lifting lives.',
+    status: 'Under construction'
+  },
+  {
+    id: 'rareemporium',
+    name: 'RareEmporium',
+    color: 'saffron',
+    side: 1,
+    z: -8.5,
+    kicker: 'Branding, retail and R&D',
+    body: 'Home of R.A.R.E. By DZYN Studios, where ideas get tailored before they ever meet a hanger. The window display is still being dressed; good taste refuses to be rushed.',
+    status: 'Under construction'
+  },
+  {
+    id: 'afronautz',
+    name: 'Afronautz',
+    color: 'light',
+    side: -1,
+    z: -22.5,
+    kicker: 'A BlackFrocentic launchpad',
+    body: 'A future built for Black nerds, with a seat on the ship for every traveler who respects the house rules. Fuel is loading and the star charts are being inked.',
+    status: 'Countdown in progress'
+  },
+  {
+    id: 'jewelry',
+    name: 'Jewelry Studio',
+    color: 'green',
+    side: 1,
+    z: -22.5,
+    kicker: 'Design, try on, own the story',
+    body: 'A bench where you sketch a piece, try it on and wear the tale it tells. The stones are still being cut and the mirrors polished to tell the truth.',
+    status: 'Being set'
+  }
+];
+
+export const HINTS = {
+  desktop: 'Drag to look \u00b7 WASD or arrows to walk \u00b7 Click the floor to glide \u00b7 Click a glowing door',
+  touch: 'Drag to look \u00b7 Pinch to walk \u00b7 Tap the floor to glide \u00b7 Tap a glowing door'
+};
