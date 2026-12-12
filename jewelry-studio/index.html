@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>SmoknMirrorz Jewelry Studio</title>
+  <meta name="theme-color" content="#1f4fd1" />
+  <script type="module" crossorigin src="./assets/index-D0vYTXM3.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B5pw25bl.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark">◆</span> SmoknMirrorz <b>Jewelry Studio</b></div>
+    <div class="top-actions">
+      <button id="btnShotTop" class="btn orange">Studio Shot</button>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="viewer" id="viewer">
+      <canvas id="c3d"></canvas>
+      <div class="view-tools">
+        <button class="chip" data-view="hero">3/4</button>
+        <button class="chip" data-view="top">Top</button>
+        <button class="chip" data-view="side">Side</button>
+        <button class="chip" data-view="front">Front</button>
+        <button class="chip" id="btnSpin">Turntable: off</button>
+      </div>
+      <div class="loading" id="loading">Loading studio lighting…</div>
+      <div class="hint">Drag to orbit · pinch or scroll to zoom</div>
+    </section>
+    <aside class="panel" id="panel"></aside>
+  </main>
+  <div class="modal" id="shotModal" hidden>
+    <div class="modal-card">
+      <h2>Studio Shot</h2>
+      <p class="muted" id="shotStatus">Ready.</p>
+      <div class="progress"><div id="shotBar"></div></div>
+      <img id="shotImg" alt="Studio shot preview" hidden />
+      <div class="row gap">
+        <button class="btn ghost" id="shotCancel">Cancel</button>
+        <button class="btn orange" id="shotClose" hidden>Done</button>
+      </div>
+    </div>
+  </div>
+  <footer class="footer">SmoknMirrorz Jewelry Studio · SmoknMirrorz A.C.T. Publishing</footer>
+</body>
+</html>
