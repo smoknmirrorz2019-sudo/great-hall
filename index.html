@@ -4,11 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
   <meta name="theme-color" content="#1F4FD8" />
-  <meta name="description" content="The Great Hall of the Mothership: the Founding Trust of SmoknMirrorz A.C.T. Publishing." />
+  <meta name="description" content="The Great Hall of the Mothership and the SmoknMirrorzACTpublishing.NFT Headquarters Offices: the Founding Trust of SmoknMirrorz A.C.T. Publishing." />
   <title>The Great Hall · SmoknMirrorz A.C.T. Publishing</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%231F4FD8'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23F4C430' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23FF7A1A'/%3E%3C/svg%3E" />
-  <script type="module" crossorigin src="./assets/index-6YhnAHLK.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B-FhkutA.css">
+  <script type="module" crossorigin src="./assets/main-Hl7xTG1S.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-CTeazo_W.css">
 </head>
 <body>
   <canvas id="app" aria-label="The Great Hall, an explorable 3D space"></canvas>
@@ -24,6 +25,28 @@
     </div>
   </header>
 
+  <nav id="topbar" aria-label="Visitor controls">
+    <button id="sound" type="button" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Sound on</span></button>
+    <button id="rooms-btn" type="button" aria-expanded="false" aria-controls="rooms">Rooms</button>
+  </nav>
+  <div id="rooms" aria-hidden="true" role="dialog" aria-label="Rooms">
+    <div class="rooms-card">
+      <div class="rooms-kicker">Where to</div>
+      <canvas id="minimap" width="300" height="380" aria-label="Map of the Mothership"></canvas>
+      <div id="room-list"></div>
+      <button id="tour-btn" type="button" class="ghost">Tour with Khephra</button>
+    </div>
+  </div>
+  <div id="tour" aria-hidden="true" aria-live="polite">
+    <div class="tour-who"><span class="scarab-dot" aria-hidden="true"></span><span>Khephra</span><span id="tour-step"></span></div>
+    <div id="tour-line"></div>
+    <div class="tour-row">
+      <button id="tour-read" type="button" class="ghost">Read this room</button>
+      <button id="tour-no" type="button" class="ghost">Not now</button>
+      <button id="tour-yes" type="button">Show me the offices</button>
+    </div>
+  </div>
+
   <button id="skip" type="button"></button>
   <div id="hint"></div>
   <div id="caption" aria-live="polite"></div>
@@ -32,6 +55,7 @@
     <div class="card">
       <div class="kicker"><span id="p-dot"></span><span id="p-kicker"></span></div>
       <h2 id="p-title"></h2>
+      <div id="p-chip"></div>
       <div id="p-body"></div>
       <div id="p-sign"></div>
       <div class="row">
