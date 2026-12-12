@@ -18,7 +18,9 @@ const MOODS = {
   founder:  { notes: ['D3', 'F#3', 'A3', 'E4'], cutoff: 1100, trem: 0 },
   casbah:   { notes: ['D3', 'A3', 'D#4', 'F#4'], cutoff: 1000, trem: 0.06 },
   rotunda:  { notes: ['C3', 'G3', 'D4', 'A4'], cutoff: 1150, trem: 0 },
-  organ:    { notes: ['F2', 'C3', 'A3', 'E4'], cutoff: 700, trem: 0.04 }
+  organ:    { notes: ['F2', 'C3', 'A3', 'E4'], cutoff: 700, trem: 0.04 },
+  tech:     { notes: ['A2', 'E3', 'B3', 'F#4'], cutoff: 1150, trem: 0.05 },
+  hangar:   { notes: ['D2', 'A2', 'E3', 'B3'], cutoff: 640, trem: 0.02 }
 };
 
 export function createAudio() {

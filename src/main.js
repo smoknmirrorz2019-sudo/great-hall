@@ -8,6 +8,7 @@ import { buildCasbah, CASBAH_ROOMS } from './casbah/casbah.js';
 import { CASBAH } from './casbah/content.js';
 import { createIntro, introWanted } from './intro.js';
 import { buildOrgan, ORGAN_ROOM } from './organ/organ.js';
+import { buildHangar, TECH_ROOMS } from './hangar/hangar.js';
 import { buildKhephra } from './khephra.js';
 import { createAudio } from './audio.js';
 import * as T from './textures.js';
@@ -229,17 +230,28 @@ traceryMat.cull = pc.CULLFACE_NONE; traceryMat.update();
 const skyTex = T.toTexture(device, T.skyPaneCanvas(64, 256), { name: 'sky' });
 const skyMat = std({ diffuse: new pc.Color(0, 0, 0), emissiveMap: skyTex, emissive: new pc.Color(1, 1, 1), emissiveIntensity: 2.6, useLighting: false });
 const WIN = { y0: 3, y1: 13, hw: 1.6 };
+// the west window bay at z 5.5 is the round-arched doorway into the Tech Complex
+const TECHD = { z: 5.5, hw: 1.9, jamb: 4.6 };
 const windows = [];
 const wallTop = 15.6;
 for (const side of [-1, 1]) {
   const xi = side * HALL.halfW, xo = side * (HALL.halfW + 0.6);
-  // wainscot trim
-  boxMM(xi - side * 0.05, 0, HALL.zMax, xi, 1.1, HALL.zMin, mat.royal, { name: 'wainscot' });
-  boxMM(xi - side * 0.07, 1.1, HALL.zMax, xi, 1.18, HALL.zMin, mat.saffron, { name: 'wainscotTrim' });
+  // wainscot trim (broken by the Tech Complex door on the west wall)
+  const wSpans = side < 0 ? [[HALL.zMax, TECHD.z + TECHD.hw], [TECHD.z - TECHD.hw, HALL.zMin]] : [[HALL.zMax, HALL.zMin]];
+  for (const [za, zb] of wSpans) {
+    boxMM(xi - side * 0.05, 0, za, xi, 1.1, zb, mat.royal, { name: 'wainscot' });
+    boxMM(xi - side * 0.07, 1.1, za, xi, 1.18, zb, mat.saffron, { name: 'wainscotTrim' });
+  }
   let zCursor = HALL.zMax;
   for (const bz of BAYS) {
     const isPortal = PORTAL_BAYS.has(bz);
     if (isPortal) continue;
+    if (side < 0 && bz === TECHD.z) {
+      boxMM(xi, 0, zCursor, xo, wallTop, bz + TECHD.hw, mat.wall, { name: 'wall' });
+      boxMM(xi, TECHD.jamb + TECHD.hw, bz + TECHD.hw, xo, wallTop, bz - TECHD.hw, mat.wall, { name: 'techLintel' });
+      zCursor = bz - TECHD.hw;
+      continue;
+    }
     // solid wall from cursor down to window start
     boxMM(xi, 0, zCursor, xo, wallTop, bz + WIN.hw, mat.wall, { name: 'wall' });
     boxMM(xi, 0, bz + WIN.hw, xo, WIN.y0, bz - WIN.hw, mat.wall, { name: 'sill' });
@@ -256,6 +268,16 @@ for (const side of [-1, 1]) {
 // portal bays were skipped above; make sure their wall is solid
 for (const side of [-1, 1]) for (const bz of PORTAL_BAYS) {
   boxMM(side * HALL.halfW, 0, bz + WIN.hw, side * (HALL.halfW + 0.6), wallTop, bz - WIN.hw, mat.wall, { name: 'portalWall' });
+}
+// the Tech Complex doorway: arch fill both faces, saffron frame and a light-blue glow line
+{
+  const fill = std({ diffuseMap: marbleSoft, diffuse: hex('#EEF3FF'), gloss: 0.45 }); fill.cull = pc.CULLFACE_NONE; fill.update();
+  const sp = G.spandrel(device, TECHD.hw, TECHD.jamb);
+  addMesh(sp, fill, { pos: [-HALL.halfW + 0.002, 0, TECHD.z], rot: [0, 90, 0], name: 'techSpandrel' });
+  addMesh(sp, fill, { pos: [-HALL.halfW - 0.602, 0, TECHD.z], rot: [0, -90, 0], name: 'techSpandrel' });
+  addMesh(G.sweep(device, G.archPath(TECHD.hw - 0.05, TECHD.jamb, 40), 0.42, 0.72), mat.saffron, { pos: [-HALL.halfW - 0.3, 0, TECHD.z], rot: [0, 90, 0], name: 'techFrame' });
+  addMesh(G.sweep(device, G.archPath(TECHD.hw - 0.3, TECHD.jamb, 40), 0.05, 0.74), mat.glowLight, { pos: [-HALL.halfW - 0.3, 0, TECHD.z], rot: [0, 90, 0], cast: false, name: 'techGlow' });
+  addMesh(sphereMesh, mat.glowSaffron, { pos: [-HALL.halfW + 0.12, TECHD.jamb + TECHD.hw + 0.22, TECHD.z], scale: [0.2, 0.2, 0.2], cast: false, name: 'techGem' });
 }
 // pilasters on the wall behind each column
 for (const side of [-1, 1]) for (const z of COL_Z) {
@@ -502,10 +524,15 @@ const organ = buildOrgan({ app, device, mat, std, hex, addMesh, box, boxMM, omni
 for (const pk of organ.pick) pickables.push(pk);
 Object.assign(hq.office, organ.office);
 for (const b of organ.obstacles) hq.obstacles.push(b);
+// ---------------------------------------------------------------- the Tech Complex wing and its Hangar (through the west door)
+const hangar = buildHangar({ app, device, mat, std, hex, addMesh, boxMM, omni, sphereMesh, HIGH, EYE, aabbMM, toTexture: T.toTexture });
+for (const pk of hangar.pick) pickables.push(pk);
+Object.assign(hq.office, hangar.office);
 pickables.push({ kind: 'officedoor', id: 'casbah', aabb: aabbMM(-CSD.hw, 0, HALL.zMax - 0.4, CSD.hw, CSD.jamb + CSD.hw, HALL.zMax + 0.7) });
 pickables.push({ kind: 'hqdoor', aabb: aabbMM(-HQD.hw, 0, HALL.zMin - 0.7, HQD.hw, HQD.h, HALL.zMin + 0.4) });
 for (const d of NAV.DOORS) {
   if (d.id === 'hq' || d.id === 'casbah') continue;
+  if (d.id === 'hangar') { pickables.push({ kind: 'officedoor', id: 'hangar', aabb: aabbMM(d.x0 - 0.15, 0, d.z0 - 0.15, d.x1 + 0.15, d.h, d.z1 + 0.15) }); continue; }
   const pad = 0.15;
   pickables.push({ kind: 'officedoor', id: d.id, aabb: aabbMM(d.x0 - pad, 0, d.z0 - pad, d.x1 + pad, d.h, d.z1 + pad) });
 }
@@ -525,6 +552,7 @@ pickables.push(khephraPick);
   for (const c of hq.chimes) audio.addChime(c.id, c.pos, notes[i++ % notes.length]);
   for (const c of casbah.chimes) audio.addChime(c.id, c.pos, notes[i++ % notes.length]);
   audio.addChime(organ.chime.id, organ.chime.pos, notes[i++ % notes.length]);
+  for (const c of hangar.chimes) audio.addChime(c.id, c.pos, notes[i++ % notes.length]);
   for (const p of PORTALS) audio.addChime(p.id, [p.side * HALL.halfW, 3, p.z], notes[i++ % notes.length]);
 }
 let soundFirstOnButton = false;
@@ -735,7 +763,8 @@ const ROOM_MENU = [
   { id: 'hall', label: 'The Great Hall', color: 'saffron' },
   { id: 'corridor', label: 'HQ Corridor', color: 'light' },
   ...OFFICES.flatMap((o) => o.id === 'radio' ? [{ id: o.id, label: o.name, color: o.color }, { id: 'organ', label: ORGAN_ROOM.name, color: ORGAN_ROOM.color }] : [{ id: o.id, label: o.name, color: o.color }]),
-  ...CASBAH_ROOMS.map((o) => ({ id: o.id, label: o.name, color: o.color }))
+  ...CASBAH_ROOMS.map((o) => ({ id: o.id, label: o.name, color: o.color })),
+  ...TECH_ROOMS.map((o) => ({ id: o.id, label: o.name, color: o.color }))
 ];
 const ROOM_VIEW = {
   hall: { pos: [0, EYE, 13.5], look: [0, 7.6, -36] },
@@ -744,6 +773,7 @@ const ROOM_VIEW = {
 for (const o of OFFICES) ROOM_VIEW[o.id] = OFFICE_BY_ID[o.id].view;
 for (const o of CASBAH_ROOMS) ROOM_VIEW[o.id] = OFFICE_BY_ID[o.id].view;
 ROOM_VIEW.organ = OFFICE_BY_ID.organ.view;
+for (const o of TECH_ROOMS) ROOM_VIEW[o.id] = OFFICE_BY_ID[o.id].view;
 ui.buildRooms(ROOM_MENU, NAV.ROOMS);
 
 // ---------------------------------------------------------------- motion: arrival then free look
@@ -870,7 +900,9 @@ function moveForward(amount) {
 }
 function collide(p) {
   NAV.clampWalk(p);
-  if (p.z > HALL.zMax + 0.3) {
+  if (p.x < -12.3 && p.z > -36 && p.z < 40) {
+    for (const b of hangar.obstacles) pushOutBox(p, b);
+  } else if (p.z > HALL.zMax + 0.3) {
     for (const b of casbah.obstacles) pushOutBox(p, b);
   } else if (p.z > HALL.zMin - 0.5) {
     for (const c of columns) pushOut(p, c.x, c.z, 1.35);
@@ -951,6 +983,10 @@ function click(x, y) {
     goRoom('corridor');
   } else if (h.kind === 'khephra') {
     greet();
+  } else if (h.kind === 'vehicle') {
+    const name = hangar.select(h.obj);
+    ui.caption(name, 3200);
+    audio.blip(1318.51);
   } else if (h.kind === 'floor') {
     const t = h.point.clone(); t.y = EYE; collide(t);
     glideTo(t, null, null);
@@ -980,7 +1016,7 @@ function openNewsroom() {
 ui.onAction((href) => { if (href.includes('newsroom')) { ui.close(); openNewsroom(); } });
 
 // ---------------------------------------------------------------- Khephra's tour
-const TOUR = ['corridor', ...OFFICES.flatMap((o) => o.id === 'radio' ? ['radio', 'organ'] : [o.id]), ...CASBAH_ROOMS.map((o) => o.id)];
+const TOUR = ['corridor', ...OFFICES.flatMap((o) => o.id === 'radio' ? ['radio', 'organ'] : [o.id]), ...CASBAH_ROOMS.map((o) => o.id), 'hangar'];
 const tourState = { on: false, i: -1 };
 function greet() {
   ui.say({ line: KHEPHRA.greet, yes: KHEPHRA.yes, no: KHEPHRA.no, onYes: () => startTour(), onNo: () => { ui.hush(); } });
@@ -1058,7 +1094,9 @@ const MOODS = {
   founder: [1.05, 1.01, 0.95, 0.95],
   casbah: [1.06, 1.0, 0.92, 0.92],
   rotunda: [1.0, 1.0, 1.02, 1.0],
-  organ: [0.98, 0.97, 1.06, 1.0]
+  organ: [0.98, 0.97, 1.06, 1.0],
+  tech: [0.97, 1.0, 1.06, 1.0],
+  hangar: [1.0, 1.0, 1.03, 1.0]
 };
 const mood = { cur: MOODS.hall.slice(), target: MOODS.hall };
 let currentRoom = 'hall';
@@ -1214,6 +1252,7 @@ app.on('update', (dt) => {
   hq.update(t, dt, room);
   casbah.update(t, dt, room);
   organ.update(t, dt, room);
+  hangar.update(t, dt, room, cp);
   const fwdV = camera.forward;
   khephra.update(dt, t, cp, state.mode === 'intro' ? 0 : state.yaw, khClamp);
   audio.tick(dt, cp, fwdV);
@@ -1264,5 +1303,5 @@ app.start();
   }
 }
 window.__hall = { app, state, ignite, endIntro, pickables, castRay, click, glideTo, ui, PORTALS: portalObjs, tier,
-  hq, casbah, organ, intro, khephra, audio, NAV, mood, MOODS, openNewsroom, goRoom, openOfficeAt, greet, startTour, nextStop, endTour, tourState, ROOM_VIEW, camera, room: () => currentRoom };
+  hq, casbah, organ, hangar, TOUR, intro, khephra, audio, NAV, mood, MOODS, openNewsroom, goRoom, openOfficeAt, greet, startTour, nextStop, endTour, tourState, ROOM_VIEW, camera, room: () => currentRoom };
 if (autoplayShots) window.__hall.ready = true;

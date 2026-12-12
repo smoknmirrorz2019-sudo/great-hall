@@ -24,6 +24,7 @@ const server = http.createServer((req, res) => {
 const port = server.address().port;
 const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--disable-gpu-watchdog', '--disable-features=GpuWatchdog'], logger: { isEnabled: (n) => n === 'browser', log: (n, s, m) => { globalThis.__bl = (globalThis.__bl||[]); globalThis.__bl.push(String(m).slice(0,400)); if (0) console.log('BROWSER', String(m).slice(0, 300)); } } });
 const page = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
+page.setDefaultTimeout(240000); // the shared headless sandbox renders slowly; screenshots need more than the 30 s default
 const errors = [], logs = [], failed = [];
 page.on('console', (m) => { const t = `[${m.type()}] ${m.text()}`; logs.push(t); if (m.type() === 'error') errors.push(t); });
 page.on('crash', () => console.log('PAGE CRASHED')); page.on('pageerror', (e) => errors.push('[pageerror] ' + e.message));

@@ -14,7 +14,10 @@ export const ROOMS = {
   founder:  { x0: -10, x1: 10, z0: -96, z1: -80.6, h: 7.6, label: "Founder's Office" },
   casbah:   { x0: -15, x1: 15, z0: 20.6, z1: 50, h: 12, label: 'Casbah Plaza Mall' },
   rotunda:  { x0: -5, x1: 5, z0: 54.6, z1: 67.4, h: 8, label: 'Horizon Rotunda' },
-  organ:    { x0: 17.5, x1: 31.5, z0: -60, z1: -38, h: 20, label: 'The Organ Loft' }
+  organ:    { x0: 17.5, x1: 31.5, z0: -60, z1: -38, h: 20, label: 'The Organ Loft' },
+  // Tech Complex wing, through the Great Hall's west door: a lobby, then the Hangar (barrel vault along X)
+  tech:     { x0: -30, x1: -12.6, z0: 1.5, z1: 9.5, h: 7, label: 'Tech Complex' },
+  hangar:   { x0: -143, x1: -30.6, z0: -26.5, z1: 37.5, h: 34, label: 'The Hangar' }
 };
 
 // Doorways: opening volume, the two rooms they join, and approach points on each side.
@@ -30,7 +33,10 @@ export const DOORS = [
   { id: 'casbah', a: 'hall', b: 'casbah', x0: -3.2, x1: 3.2, z0: 20, z1: 20.6, h: 9.7, pa: [0, 17.4], pb: [0, 23.6] },
   { id: 'rotunda', a: 'casbah', b: 'rotunda', x0: -2.2, x1: 2.2, z0: 50, z1: 54.3, h: 4.5, pa: [0, 47.6], pb: [0, 57.2] },
   // the Organ Loft, through the DIRTTT NAP RADIO studio's east wall
-  { id: 'organ', a: 'radio', b: 'organ', x0: 17, x1: 17.5, z0: -53.4, z1: -50.6, h: 3.6, pa: [15.4, -52], pb: [19.8, -52] }
+  { id: 'organ', a: 'radio', b: 'organ', x0: 17, x1: 17.5, z0: -53.4, z1: -50.6, h: 3.6, pa: [15.4, -52], pb: [19.8, -52] },
+  // Tech Complex lobby (west wall of the hall, bay z 5.5) and the Hangar beyond it
+  { id: 'tech', a: 'hall', b: 'tech', x0: -12.6, x1: -12, z0: 3.6, z1: 7.4, h: 6.5, pa: [-10.0, 5.5], pb: [-14.8, 5.5] },
+  { id: 'hangar', a: 'tech', b: 'hangar', x0: -30.6, x1: -30, z0: 2.5, z1: 8.5, h: 5.4, pa: [-27.8, 5.5], pb: [-33.4, 5.5] }
 ];
 
 // Walkable rectangles: each room shrunk by PAD, each doorway stretched across the wall.
