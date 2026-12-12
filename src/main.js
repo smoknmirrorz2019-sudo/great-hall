@@ -1,6 +1,11 @@
 import * as pc from 'playcanvas';
 import { PlanarRenderer } from 'playcanvas/scripts/esm/planar-renderer.mjs';
-import { PALETTE, PORTALS, PLAQUE, HINTS, BRAND } from './content.js';
+import { PALETTE, PORTALS, PLAQUE, HINTS, BRAND, MOTTO_STACK } from './content.js';
+import { OFFICES, KHEPHRA, HQ } from './hq-content.js';
+import * as NAV from './nav.js';
+import { buildHQ } from './hq.js';
+import { buildKhephra } from './khephra.js';
+import { createAudio } from './audio.js';
 import * as T from './textures.js';
 import * as G from './geo.js';
 import { createUI } from './ui.js';
@@ -19,12 +24,13 @@ const COL_Z = [16, 9, 2, -5, -12, -19, -26, -33];
 const BAYS = [12.5, 5.5, -1.5, -8.5, -15.5, -22.5, -29.5];
 const PORTAL_BAYS = new Set([-8.5, -22.5]);
 const EYE = 1.75;
-const EMB_Y = 3.2;
+const EMB_Y = 2.85;
 
 const hex = (h) => new pc.Color().fromString(h);
 const colorOf = (k) => PALETTE[k] || PALETTE.white;
 
 const ui = createUI({ isTouch, hints: HINTS, brand: BRAND, plaque: PLAQUE });
+const audio = createAudio();
 
 // ---------------------------------------------------------------- app
 const canvas = document.getElementById('app');
@@ -253,8 +259,20 @@ for (const side of [-1, 1]) for (const z of COL_Z) {
 }
 
 // ---------------------------------------------------------------- end walls
-// north wall
-boxMM(-12.6, 0, HALL.zMin, 12.6, HALL.springY + HALL.vaultR + 0.6, HALL.zMin - 0.6, mat.wall, { name: 'northWall' });
+// north wall, now with the grand doorway into the Headquarters Offices
+const HQD = { hw: 3, h: 7.8 };
+{
+  const top = HALL.springY + HALL.vaultR + 0.6, z0 = HALL.zMin - 0.6, z1 = HALL.zMin;
+  boxMM(-12.6, 0, z1, -HQD.hw, top, z0, mat.wall, { name: 'northWall' });
+  boxMM(HQD.hw, 0, z1, 12.6, top, z0, mat.wall, { name: 'northWall' });
+  boxMM(-HQD.hw, HQD.h, z1, HQD.hw, top, z0, mat.wall, { name: 'northWall' });
+  const fill = std({ diffuseMap: marbleSoft, diffuse: hex('#EEF3FF'), gloss: 0.45 }); fill.cull = pc.CULLFACE_NONE; fill.update();
+  const sp = G.spandrel(device, HQD.hw, HQD.h - HQD.hw);
+  for (const zz of [z1 + 0.002, z0 - 0.002]) addMesh(sp, fill, { pos: [0, 0, zz], name: 'hqSpandrel' });
+  addMesh(G.sweep(device, G.archPath(HQD.hw - 0.05, HQD.h - HQD.hw, 40), 0.5, 0.8), mat.saffron, { pos: [0, 0, HALL.zMin - 0.3], name: 'hqFrame' });
+  addMesh(G.sweep(device, G.archPath(HQD.hw - 0.32, HQD.h - HQD.hw, 40), 0.05, 0.82), mat.glowLight, { pos: [0, 0, HALL.zMin - 0.3], cast: false, name: 'hqGlow' });
+  addMesh(sphereMesh, mat.glowSaffron, { pos: [0, HQD.h + 0.25, HALL.zMin + 0.12], scale: [0.24, 0.24, 0.24], cast: false, name: 'hqGem' });
+}
 // south wall
 boxMM(-12.6, 0, HALL.zMax + 0.6, 12.6, HALL.springY + HALL.vaultR + 0.6, HALL.zMax, mat.wall, { name: 'southWall' });
 // rose window above the banner
@@ -271,15 +289,15 @@ addMesh(G.archPanel(device, 2.9, 6.5), mat.royal, { pos: [0, 0, HALL.zMax - 0.05
 box(0, 4.8, HALL.zMax - 0.1, 0.08, 9.4, 0.12, mat.saffron, { name: 'doorSeam' });
 
 // ---------------------------------------------------------------- motto banner
-const bannerW = 17, bannerH = 4.6, bannerY = 13.1, bannerZ = HALL.zMin + 0.35;
+const bannerW = 16, bannerH = 5.4, bannerY = 12.6, bannerZ = HALL.zMin + 0.35;
 const clothTex = T.toTexture(device, T.bannerClothCanvas(512, 160), { name: 'cloth' });
 const clothMat = std({ diffuseMap: clothTex, gloss: 0.3, metalness: 0 });
 clothMat.cull = pc.CULLFACE_NONE; clothMat.update();
 addMesh(G.quad(device, bannerW, bannerH), clothMat, { pos: [0, bannerY, bannerZ], name: 'banner' });
 box(0, bannerY + bannerH / 2 + 0.12, bannerZ + 0.05, bannerW + 1.2, 0.18, 0.18, mat.saffron, { name: 'bannerRod' });
 for (const s of [-1, 1]) addMesh(sphereMesh, mat.saffron, { pos: [s * (bannerW / 2 + 0.75), bannerY + bannerH / 2 + 0.12, bannerZ + 0.05], scale: [0.22, 0.22, 0.22], name: 'finial' });
-const mottoCanvas = T.makeCanvas(HIGH ? 2048 : 1024, HIGH ? 560 : 280);
-T.drawMotto(mottoCanvas, 0);
+const mottoCanvas = T.makeCanvas(HIGH ? 2048 : 1024, HIGH ? 666 : 333);
+T.drawMotto(mottoCanvas, 0, 0, MOTTO_STACK);
 const mottoTex = T.toTexture(device, mottoCanvas, { mips: false, name: 'motto' });
 const mottoMat = new pc.StandardMaterial();
 mottoMat.diffuse = new pc.Color(0, 0, 0);
@@ -292,6 +310,15 @@ mottoMat.depthWrite = false;
 mottoMat.update();
 addMesh(G.quad(device, bannerW - 0.6, (bannerW - 0.6) * (mottoCanvas.height / mottoCanvas.width)), mottoMat, { pos: [0, bannerY - 0.05, bannerZ + 0.03], cast: false, name: 'motto' });
 const bannerLight = omni([0, bannerY, bannerZ + 4], PALETTE.saffron, 0, 14);
+// sign over the grand doorway
+{
+  const lc = T.labelCanvas(HQ.doorLabel, PALETTE.light, HIGH ? 1024 : 512, HIGH ? 160 : 80);
+  const lt = T.toTexture(device, lc, { name: 'hqLabel' });
+  const lm = new pc.StandardMaterial();
+  lm.diffuse = new pc.Color(0, 0, 0); lm.useLighting = false; lm.emissiveMap = lt; lm.emissive = new pc.Color(1, 1, 1); lm.emissiveIntensity = 3;
+  lm.opacityMap = lt; lm.opacityMapChannel = 'a'; lm.blendType = pc.BLEND_ADDITIVEALPHA; lm.depthWrite = false; lm.update();
+  addMesh(G.quad(device, 6.4, 1.0), lm, { pos: [0, 8.95, HALL.zMin + 0.06], cast: false, name: 'hqLabel' });
+}
 
 // ---------------------------------------------------------------- central emblem
 const emblem = new pc.Entity('emblem');
@@ -439,6 +466,48 @@ const plaqueMat = std({ diffuseMap: plaqueTex, gloss: 0.7, emissiveMap: plaqueTe
 addMesh(G.quad(device, 1.48, 1.04), plaqueMat, { parent: slab, pos: [0, 0, 0.045], cast: false, name: 'plaqueFace' });
 omni([PLAQ.x - 0.6, 3.0, PLAQ.z + 1.2], '#FFF1D0', 0.9, 6);
 pickables.push({ kind: 'plaque', aabb: aabbMM(PLAQ.x - 1.0, 0, PLAQ.z - 1.0, PLAQ.x + 1.0, 1.9, PLAQ.z + 1.0) });
+
+// ---------------------------------------------------------------- Headquarters Offices wing
+const hq = buildHQ({
+  app, device, mat, std, hex, addMesh, box, boxMM, omni, boxMesh, sphereMesh, PALETTE, HIGH, EYE, aabbMM, vaultMat,
+  tex: { marbleTile, marblePlain, marbleSoft }
+});
+for (const pk of hq.pick) pickables.push(pk);
+pickables.push({ kind: 'hqdoor', aabb: aabbMM(-HQD.hw, 0, HALL.zMin - 0.7, HQD.hw, HQD.h, HALL.zMin + 0.4) });
+for (const d of NAV.DOORS) {
+  if (d.id === 'hq') continue;
+  const pad = 0.15;
+  pickables.push({ kind: 'officedoor', id: d.id, aabb: aabbMM(d.x0 - pad, 0, d.z0 - pad, d.x1 + pad, d.h, d.z1 + pad) });
+}
+const OFFICE_BY_ID = hq.office;
+
+// ---------------------------------------------------------------- Khephra
+const khephra = buildKhephra({ app, device, std, hex, addMesh, sphereMesh, boxMesh, omni, PALETTE });
+khephra.place([1.6, 2.2, 10.5]);
+const khephraPick = { kind: 'khephra', aabb: khephra.aabb };
+pickables.push(khephraPick);
+
+// ---------------------------------------------------------------- sound: chimes at every door
+{
+  const notes = [587.33, 659.25, 739.99, 880.0, 987.77, 1174.66, 1318.51, 1479.98, 1760.0, 1975.53];
+  let i = 0;
+  audio.addChime('hq', [0, 3.2, HALL.zMin], notes[i++ % notes.length]);
+  for (const c of hq.chimes) audio.addChime(c.id, c.pos, notes[i++ % notes.length]);
+  for (const p of PORTALS) audio.addChime(p.id, [p.side * HALL.halfW, 3, p.z], notes[i++ % notes.length]);
+}
+let soundFirstOnButton = false;
+const startAudio = (e) => {
+  if (audio.isStarted()) return;
+  if (e && e.target && e.target.closest && e.target.closest('#sound')) soundFirstOnButton = true;
+  audio.start();
+};
+window.addEventListener('pointerdown', startAudio, { capture: true });
+window.addEventListener('keydown', startAudio, { capture: true });
+ui.onSound(() => {
+  if (soundFirstOnButton) { soundFirstOnButton = false; audio.start(); return; }
+  audio.toggle();
+});
+audio.onChange((st) => ui.setSound(st));
 
 // ---------------------------------------------------------------- lights
 const sunDir = new pc.Vec3(-0.74, -0.5, -0.34).normalize();
@@ -629,6 +698,19 @@ const planar = mirror.script.create(PlanarRenderer, {
 });
 app.root.addChild(mirror);
 
+// ---------------------------------------------------------------- room menu
+const ROOM_MENU = [
+  { id: 'hall', label: 'The Great Hall', color: 'saffron' },
+  { id: 'corridor', label: 'HQ Corridor', color: 'light' },
+  ...OFFICES.map((o) => ({ id: o.id, label: o.name, color: o.color }))
+];
+const ROOM_VIEW = {
+  hall: { pos: [0, EYE, 13.5], look: [0, 7.6, -36] },
+  corridor: { pos: [0, EYE, -40.5], look: [0, 3.2, -79] }
+};
+for (const o of OFFICES) ROOM_VIEW[o.id] = OFFICE_BY_ID[o.id].view;
+ui.buildRooms(ROOM_MENU, NAV.ROOMS);
+
 // ---------------------------------------------------------------- motion: arrival then free look
 const END_POSE = { pos: new pc.Vec3(0, EYE, 13.5), target: new pc.Vec3(0, 7.6, -36) };
 const PATH = [
@@ -679,18 +761,21 @@ function endIntro(skipped) {
     state.blend = { from: camera.getPosition().clone(), fromRot: camera.getRotation().clone(), t: 0 };
   }
   if (state.ignite < 0) ignite();
+  setTimeout(() => { if (!ui.isOpen() && !ui.tourOpen()) ui.caption('Khephra, the glowing scarab, keeps you company. Click it for a tour of the offices.', 5200); }, 5200);
 }
 function ignite() {
   state.ignite = 0;
   sparks.particlesystem.reset();
   sparks.particlesystem.play();
   ui.caption('The motto takes the light.', 3800);
+  audio.swell();
 }
 
 // ---------------------------------------------------------------- input
 const keys = new Set();
 window.addEventListener('keydown', (e) => {
   if (ui.isOpen()) { if (e.key === 'Escape') ui.close(); return; }
+  if (e.key === 'Escape') { if (ui.roomsOpen()) { ui.closeRooms(); return; } if (ui.tourOpen()) { if (tourState.on) endTour(); else ui.hush(); return; } }
   if (state.mode === 'intro') { endIntro(true); return; }
   keys.add(e.code);
 });
@@ -729,6 +814,7 @@ function endPointer(e) {
   pointers.delete(e.pointerId);
   if (!p) return;
   if (state.mode === 'intro') { endIntro(true); return; }
+  if (ui.roomsOpen()) { ui.closeRooms(); return; }
   if (dragDist < 8 && pointers.size === 0 && !ui.isOpen()) click(e.clientX, e.clientY);
 }
 canvas.addEventListener('pointerup', endPointer);
@@ -744,11 +830,21 @@ function moveForward(amount) {
   collide(state.pos);
 }
 function collide(p) {
-  p.x = pc.math.clamp(p.x, -HALL.halfW + 0.9, HALL.halfW - 0.9);
-  p.z = pc.math.clamp(p.z, HALL.zMin + 1.2, HALL.zMax - 1.2);
-  for (const c of columns) pushOut(p, c.x, c.z, 1.35);
-  pushOut(p, PLAQ.x, PLAQ.z, 1.0);
-  pushOut(p, 0, HALL.sealZ, 3.3);
+  NAV.clampWalk(p);
+  if (p.z > HALL.zMin - 0.5) {
+    for (const c of columns) pushOut(p, c.x, c.z, 1.35);
+    pushOut(p, PLAQ.x, PLAQ.z, 1.0);
+    pushOut(p, 0, HALL.sealZ, 3.3);
+  } else {
+    for (const b of hq.obstacles) pushOutBox(p, b);
+  }
+  NAV.clampWalk(p);
+}
+function pushOutBox(p, b) {
+  if (p.x <= b.x0 || p.x >= b.x1 || p.z <= b.z0 || p.z >= b.z1) return;
+  const dl = p.x - b.x0, dr = b.x1 - p.x, dn = p.z - b.z0, ds = b.z1 - p.z;
+  const m = Math.min(dl, dr, dn, ds);
+  if (m === dl) p.x = b.x0; else if (m === dr) p.x = b.x1; else if (m === dn) p.z = b.z0; else p.z = b.z1;
 }
 function pushOut(p, cx, cz, r) {
   const dx = p.x - cx, dz = p.z - cz, d = Math.hypot(dx, dz);
@@ -765,15 +861,21 @@ function castRay(x, y) {
   ray.origin.copy(tmpA);
   ray.direction.copy(tmpB).sub(tmpA).normalize();
   let best = null, bestD = Infinity;
+  const eye = ray.origin;
   for (const pk of pickables) {
+    if (pk.kind === 'khephra' && khephra.mode === 'lead') continue;
     if (pk.aabb.intersectsRay(ray, hitP)) {
       const d = hitP.distance(ray.origin);
-      if (d < bestD) { bestD = d; best = { ...pk, point: hitP.clone() }; }
+      if (d < bestD && NAV.clearLine(eye, hitP)) { bestD = d; best = { ...pk, point: hitP.clone() }; }
     }
   }
   if (ray.direction.y < -1e-3) {
     const t = -ray.origin.y / ray.direction.y;
-    if (t < bestD) best = { kind: 'floor', point: ray.origin.clone().add(ray.direction.clone().mulScalar(t)) };
+    if (t < bestD) {
+      const pt = ray.origin.clone().add(ray.direction.clone().mulScalar(t));
+      pt.y = 0.05;
+      if (NAV.clearLine(eye, pt)) best = { kind: 'floor', point: pt };
+    }
   }
   return best;
 }
@@ -782,7 +884,7 @@ function hover(x, y) {
   if (state.mode !== 'free' || ui.isOpen()) return;
   const h = castRay(x, y);
   hovered = h && h.kind === 'portal' ? h.obj : null;
-  canvas.style.cursor = h && (h.kind === 'portal' || h.kind === 'plaque' || h.kind === 'motto') ? 'pointer' : 'grab';
+  canvas.style.cursor = h && h.kind !== 'floor' ? 'pointer' : 'grab';
 }
 function click(x, y) {
   if (state.mode !== 'free') return;
@@ -796,23 +898,130 @@ function click(x, y) {
     glideTo(new pc.Vec3(PLAQ.x - 1.2, EYE, PLAQ.z + 2.2), new pc.Vec3(PLAQ.x, 1.1, PLAQ.z), () => ui.openPlaque());
   } else if (h.kind === 'motto') {
     ignite();
+  } else if (h.kind === 'office') {
+    openOfficeAt(h.obj.id);
+  } else if (h.kind === 'newsroom') {
+    openNewsroom();
+  } else if (h.kind === 'officedoor') {
+    goRoom(h.id);
+  } else if (h.kind === 'hqdoor') {
+    goRoom('corridor');
+  } else if (h.kind === 'khephra') {
+    greet();
   } else if (h.kind === 'floor') {
     const t = h.point.clone(); t.y = EYE; collide(t);
     glideTo(t, null, null);
   }
 }
+function v3(a) { return new pc.Vec3(a[0], a[1], a[2]); }
+function goRoom(id, done) {
+  const v = ROOM_VIEW[id]; if (!v) return;
+  if (state.mode === 'intro') endIntro(true);
+  ui.close();
+  glideTo(v3(v.pos), v3(v.look), done || null);
+}
+function openOfficeAt(id) {
+  const o = OFFICE_BY_ID[id]; if (!o) return;
+  const v = o.view;
+  const here = state.pos.distance(v3(v.pos)) < 0.8;
+  if (here) { ui.openOffice(o); return; }
+  glideTo(v3(v.pos), v3(v.look), () => ui.openOffice(o));
+}
+ui.onGo((id) => goRoom(id));
+function openNewsroom() {
+  const o = OFFICE_BY_ID.radio;
+  const go = () => { ui.caption('Opening the Dirttt Nap News desk', 2000); audio.blip(987.77); setTimeout(() => { location.href = o.newsroomHref; }, 650); };
+  const v = o.view;
+  if (state.pos.distance(v3(v.pos)) < 0.8) go(); else glideTo(v3(v.pos), new pc.Vec3(13.4, 1.0, -47), go);
+}
+ui.onAction((href) => { if (href.includes('newsroom')) { ui.close(); openNewsroom(); } });
+
+// ---------------------------------------------------------------- Khephra's tour
+const TOUR = ['corridor', ...OFFICES.map((o) => o.id)];
+const tourState = { on: false, i: -1 };
+function greet() {
+  ui.say({ line: KHEPHRA.greet, yes: KHEPHRA.yes, no: KHEPHRA.no, onYes: () => startTour(), onNo: () => { ui.hush(); } });
+  audio.blip(1174.66);
+}
+function startTour() { tourState.on = true; tourState.i = -1; nextStop(); }
+function endTour() {
+  tourState.on = false; khephra.follow();
+  ui.say({ line: KHEPHRA.done, no: 'Close', onNo: () => ui.hush() });
+  setTimeout(() => { if (!tourState.on) ui.hush(); }, 4200);
+}
+function nextStop() {
+  tourState.i++;
+  if (tourState.i >= TOUR.length) { endTour(); return; }
+  const id = TOUR[tourState.i];
+  const o = OFFICE_BY_ID[id];
+  const view = ROOM_VIEW[id];
+  const spot = o ? o.khephra : [0, 2.6, -44];
+  const step = `${tourState.i + 1} of ${TOUR.length}`;
+  const label = o ? o.name : 'HQ Corridor';
+  ui.say({ line: 'Follow me to the ' + label + '.', step, no: 'End tour', onNo: () => endTour() });
+  // Khephra flies the doorway route ahead of the visitor
+  const pts = NAV.routePoints(khephra.pos, { x: spot[0], z: spot[2] }).map((p) => [p[0], 2.5, p[1]]);
+  pts[pts.length - 1] = spot.slice();
+  khephra.lead(pts, () => {
+    khephra.hold(spot);
+    const line = o ? o.tour : KHEPHRA.corridor;
+    const last = tourState.i === TOUR.length - 1;
+    ui.say({
+      line, step,
+      read: o ? 'Read this room' : null, onRead: () => { ui.hush(); openOfficeAt(id); },
+      yes: last ? null : 'Next room', onYes: () => nextStop(),
+      no: 'End tour', onNo: () => endTour()
+    });
+    audio.blip(1318.51);
+  });
+  goRoom(id);
+}
+ui.onTour(() => { if (state.mode === 'intro') endIntro(true); greet(); });
 function glideTo(pos, lookAt, done) {
   const target = pos.clone(); collide(target);
+  const way = NAV.routePoints(state.pos, target).map((p) => new pc.Vec3(p[0], EYE, p[1]));
+  way[way.length - 1] = target;
+  const pts = [state.pos.clone(), ...way];
+  const lens = []; let total = 0;
+  for (let i = 1; i < pts.length; i++) { const l = pts[i].distance(pts[i - 1]); lens.push(l); total += l; }
   let yawT = state.yawT, pitchT = state.pitchT;
   if (lookAt) {
     const yp = yawPitchFrom(target, lookAt);
-    // shortest turn
     let dy = yp.yaw - state.yaw; dy = ((dy + 540) % 360) - 180;
     yawT = state.yaw + dy; pitchT = yp.pitch;
   }
-  state.glide = { from: state.pos.clone(), to: target, yawFrom: state.yaw, yawTo: yawT, pitchFrom: state.pitch, pitchTo: pitchT, t: 0, dur: Math.min(2.4, 0.6 + target.distance(state.pos) * 0.09), done, turn: !!lookAt };
+  const multi = pts.length > 2;
+  const dur = multi || total > 22 ? 1.4 + total / 8.5 : Math.min(2.4, 0.6 + total * 0.09);
+  state.glide = { pts, lens, total, from: state.pos.clone(), to: target, yawFrom: state.yaw, yawTo: yawT, pitchFrom: state.pitch, pitchTo: pitchT, lookAt: lookAt ? lookAt.clone() : null, t: 0, dur, done, turn: !!lookAt, multi };
+}
+function glidePoint(g, u, out) {
+  let d = u * g.total;
+  for (let i = 0; i < g.lens.length; i++) {
+    if (d <= g.lens[i] || i === g.lens.length - 1) { const f = g.lens[i] > 1e-6 ? Math.min(1, d / g.lens[i]) : 1; out.lerp(g.pts[i], g.pts[i + 1], f); return i; }
+    d -= g.lens[i];
+  }
+  out.copy(g.to); return g.lens.length - 1;
 }
 ui.onClose(() => { /* stay where we are */ });
+
+// ---------------------------------------------------------------- per-room mood (grading tint rgb + exposure)
+const MOODS = {
+  hall: [1, 1, 1, 0.9],
+  corridor: [1.02, 1.0, 0.97, 0.95],
+  dynasty: [0.98, 1.04, 0.97, 1.0],
+  radio: [1.05, 0.98, 0.94, 1.02],
+  terminal: [0.95, 1.0, 1.07, 1.05],
+  tokenlab: [1.0, 1.0, 1.02, 0.82],
+  founder: [1.05, 1.01, 0.95, 0.95]
+};
+const mood = { cur: MOODS.hall.slice(), target: MOODS.hall };
+let currentRoom = 'hall';
+const seenRooms = new Set();
+function khClamp(p) {
+  const y = p.y; NAV.clampWalk(p);
+  const r = NAV.ROOMS[NAV.roomAt(p.x, p.z)];
+  p.y = pc.math.clamp(y, 0.9, (r ? r.h : 6) - 0.7);
+}
 
 // ---------------------------------------------------------------- frame loop
 const tmpQ = new pc.Quat();
@@ -837,9 +1046,21 @@ app.on('update', (dt) => {
       const g = state.glide;
       g.t += dt / g.dur;
       const u = ease(Math.min(1, g.t));
-      state.pos.lerp(g.from, g.to, u);
-      if (g.turn) { state.yaw = state.yawT = pc.math.lerp(g.yawFrom, g.yawTo, u); state.pitch = state.pitchT = pc.math.lerp(g.pitchFrom, g.pitchTo, u); }
-      if (g.t >= 1) { const d = g.done; state.glide = null; if (d) d(); }
+      const seg = glidePoint(g, u, state.pos);
+      if (g.multi) {
+        collide(state.pos);
+        // face the way we travel, then settle on the destination view
+        const a = g.pts[seg], b = g.pts[seg + 1];
+        let want = Math.atan2(-(b.x - a.x), -(b.z - a.z)) * pc.math.RAD_TO_DEG, wantP = 0;
+        const lastLeg = seg === g.lens.length - 1 && g.lens[seg] < 9;
+        if (g.lookAt && (lastLeg || u > 0.86)) { const yp = yawPitchFrom(state.pos, g.lookAt); want = yp.yaw; wantP = yp.pitch; }
+        let dy = want - state.yawT; dy = ((dy + 540) % 360) - 180;
+        state.yawT += dy * Math.min(1, dt * 4); state.pitchT += (wantP - state.pitchT) * Math.min(1, dt * 3);
+      } else if (g.turn) { state.yaw = state.yawT = pc.math.lerp(g.yawFrom, g.yawTo, u); state.pitch = state.pitchT = pc.math.lerp(g.pitchFrom, g.pitchTo, u); }
+      if (g.t >= 1) {
+        if (g.multi && g.lookAt) { const yp = yawPitchFrom(state.pos, g.lookAt); let dy = yp.yaw - state.yawT; dy = ((dy + 540) % 360) - 180; state.yawT += dy; state.pitchT = yp.pitch; }
+        const d = g.done; state.glide = null; if (d) d();
+      }
     }
     // keyboard walk
     let fwd = 0, strafe = 0, turn = 0;
@@ -905,7 +1126,7 @@ app.on('update', (dt) => {
     if (prev < DUR + 1.5) {
       const prog = Math.min(1, state.ignite / DUR);
       const flash = Math.max(0, 1 - Math.abs(state.ignite - DUR) / 0.6);
-      T.drawMotto(mottoCanvas, prog, flash);
+      T.drawMotto(mottoCanvas, prog, flash, MOTTO_STACK);
       mottoTex.upload();
       mottoMat.emissiveIntensity = 1.4 + prog * 1.4 + flash * 1.6;
       mottoMat.update();
@@ -920,8 +1141,40 @@ app.on('update', (dt) => {
     }
   }
 
-  // floor mirror (after the camera moved this frame)
-  const tex = planar.frameUpdate();
+  // where are we, and what does the room sound and look like
+  const cp = camera.getPosition();
+  const room = state.mode === 'intro' ? 'hall' : NAV.roomAt(cp.x, cp.z);
+  if (room !== currentRoom) {
+    currentRoom = room;
+    audio.setRoom(room);
+    ui.setSub(room === 'hall' ? BRAND.sub : (room === 'corridor' ? HQ.wing : NAV.ROOMS[room].label));
+    mood.target = MOODS[room] || MOODS.hall;
+    if (!seenRooms.has(room) && room !== 'hall') {
+      seenRooms.add(room);
+      if (!ui.tourOpen() && !ui.isOpen()) ui.caption(NAV.ROOMS[room].label, 2600);
+    }
+    if (room === 'founder' && hq.igniteFounder()) audio.swell(2.6);
+  }
+  {
+    const tg = mood.target, k = 1 - Math.exp(-dt * 1.6);
+    let moved = 0;
+    for (let i = 0; i < 4; i++) { const d = (tg[i] - mood.cur[i]) * k; mood.cur[i] += d; moved += Math.abs(d); }
+    if (moved > 1e-4) {
+      cf.grading.tint.set(mood.cur[0], mood.cur[1], mood.cur[2], 1);
+      scene.exposure = mood.cur[3];
+      cf.update();
+    }
+  }
+  hq.update(t, dt, room);
+  const fwdV = camera.forward;
+  khephra.update(dt, t, cp, state.mode === 'intro' ? 0 : state.yaw, khClamp);
+  audio.tick(dt, cp, fwdV);
+  if (ui.roomsOpen()) ui.drawMap(cp, state.mode === 'intro' ? 0 : state.yaw, room);
+
+  // floor mirror (after the camera moved this frame); only worth rendering while the hall floor can be seen
+  const mirrorOn = room === 'hall' || (room === 'corridor' && cp.z > -50);
+  if (mirror.enabled !== mirrorOn) mirror.enabled = mirrorOn;
+  const tex = mirrorOn ? planar.frameUpdate() : null;
   if (tex) {
     if (floorMat.planarReflectionMap !== tex) { floorMat.planarReflectionMap = tex; }
     floorMat.planarReflectionMatrix = planar.viewProjectionMatrix;
@@ -949,5 +1202,19 @@ app.on('update', (dt) => {
 });
 
 app.start();
-window.__hall = { app, state, ignite, endIntro, pickables, castRay, click, glideTo, ui, PORTALS: portalObjs, tier };
+// deep link back from the newsroom (or any room): ?room=radio
+{
+  const want = params.get('room');
+  if (want && ROOM_VIEW[want] && !autoplayShots) {
+    endIntro(false);
+    state.blend = null; state.ignite = 3.6;
+    const v = ROOM_VIEW[want];
+    state.pos.set(...v.pos);
+    const yp = yawPitchFrom(v3(v.pos), v3(v.look));
+    state.yaw = state.yawT = yp.yaw; state.pitch = state.pitchT = yp.pitch;
+    khephra.place([v.pos[0] + 1, 2.2, v.pos[2]]);
+  }
+}
+window.__hall = { app, state, ignite, endIntro, pickables, castRay, click, glideTo, ui, PORTALS: portalObjs, tier,
+  hq, khephra, audio, NAV, mood, MOODS, openNewsroom, goRoom, openOfficeAt, greet, startTour, nextStop, endTour, tourState, ROOM_VIEW, camera, room: () => currentRoom };
 if (autoplayShots) window.__hall.ready = true;

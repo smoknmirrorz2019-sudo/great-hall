@@ -160,3 +160,67 @@ export function archPanel(device, halfW, jambH, steps = 32) {
   for (let i = 0; i < positions.length / 3; i++) normals.push(0, 0, 1);
   return meshFrom(device, { positions, uvs, indices: indices.filter((v) => v <= outline.length), normals });
 }
+
+// Fill between a round arch and the flat top of its rectangular opening (both faces, use cull none).
+// Facing +z, origin at the bottom center of the opening.
+export function spandrel(device, halfW, jambH, steps = 24) {
+  const positions = [], indices = [], uvs = [];
+  const top = jambH + halfW;
+  for (let i = 0; i <= steps; i++) {
+    const a = Math.PI - (i / steps) * Math.PI;
+    const x = Math.cos(a) * halfW, y = jambH + Math.sin(a) * halfW;
+    positions.push(x, y, 0, x, top, 0);
+    uvs.push(i / steps, 1, i / steps, 0);
+  }
+  for (let i = 0; i < steps; i++) {
+    const a = i * 2, b = a + 1, c = a + 2, d = a + 3;
+    indices.push(a, c, b, b, c, d);
+  }
+  const normals = [];
+  for (let i = 0; i < positions.length / 3; i++) normals.push(0, 0, 1);
+  return meshFrom(device, { positions, uvs, indices, normals });
+}
+
+// Many boxes merged into one mesh (one draw call). items: [{ c: [x,y,z], s: [sx,sy,sz] }]
+export function mergedBoxes(device, items) {
+  const positions = [], normals = [], uvs = [], indices = [];
+  const faces = [
+    [[1, 0, 0], [0, 0, -1], [0, 1, 0]], [[-1, 0, 0], [0, 0, 1], [0, 1, 0]],
+    [[0, 1, 0], [1, 0, 0], [0, 0, -1]], [[0, -1, 0], [1, 0, 0], [0, 0, 1]],
+    [[0, 0, 1], [1, 0, 0], [0, 1, 0]], [[0, 0, -1], [-1, 0, 0], [0, 1, 0]]
+  ];
+  for (const it of items) {
+    const [cx, cy, cz] = it.c, [sx, sy, sz] = it.s;
+    const h = [sx / 2, sy / 2, sz / 2];
+    for (const [n, u, v] of faces) {
+      const base = positions.length / 3;
+      for (const [su, sv] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) {
+        const p = [0, 1, 2].map((k) => (n[k] + u[k] * su + v[k] * sv) * h[k]);
+        positions.push(cx + p[0], cy + p[1], cz + p[2]);
+        normals.push(...n);
+        uvs.push((su + 1) / 2, (sv + 1) / 2);
+      }
+      indices.push(base, base + 1, base + 2, base, base + 2, base + 3);
+    }
+  }
+  return meshFrom(device, { positions, normals, uvs, indices });
+}
+
+// Concave curved screen: arc of radius r around the origin, centered on -x, spanning `span` radians,
+// from y0 to y1. Faces the origin. u runs left to right as seen from the origin.
+export function curvedPanel(device, r, span, y0, y1, segs = 40) {
+  const positions = [], uvs = [], indices = [], normals = [];
+  for (let i = 0; i <= segs; i++) {
+    const t = i / segs;
+    const a = Math.PI - span / 2 + span * t; // around -x
+    const x = Math.cos(a) * r, z = Math.sin(a) * r;
+    positions.push(x, y1, z, x, y0, z);
+    uvs.push(t, 0, t, 1);
+    normals.push(-Math.cos(a), 0, -Math.sin(a), -Math.cos(a), 0, -Math.sin(a));
+  }
+  for (let i = 0; i < segs; i++) {
+    const a = i * 2, b = a + 1, c = a + 2, d = a + 3;
+    indices.push(a, b, c, b, d, c);
+  }
+  return meshFrom(device, { positions, uvs, indices, normals });
+}

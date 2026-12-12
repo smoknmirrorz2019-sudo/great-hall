@@ -15,6 +15,8 @@ export const MOTTO_LINES = [
   'and Work Like a Slave.'
 ];
 
+export const MOTTO_STACK = ['I Create Like a God,', 'Command Like a King', 'and Work Like a Slave.'];
+
 export const BRAND = {
   name: 'SmoknMirrorz A.C.T. Publishing',
   sub: 'The Mothership \u00b7 Great Hall',
@@ -76,6 +78,6 @@ export const PORTALS = [
 ];
 
 export const HINTS = {
-  desktop: 'Drag to look \u00b7 WASD or arrows to walk \u00b7 Click the floor to glide \u00b7 Click a glowing door',
-  touch: 'Drag to look \u00b7 Pinch to walk \u00b7 Tap the floor to glide \u00b7 Tap a glowing door'
+  desktop: 'Drag to look \u00b7 WASD or arrows to walk \u00b7 Click the floor to glide \u00b7 Click a glowing door or Khephra',
+  touch: 'Drag to look \u00b7 Pinch to walk \u00b7 Tap the floor to glide \u00b7 Tap a glowing door or Khephra'
 };

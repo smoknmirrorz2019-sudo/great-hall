@@ -273,12 +273,13 @@ export function skyPaneCanvas(w, h) {
 
 // Motto banner. progress 0..1 lights letters left to right; the unlit engraving always shows faintly.
 let _litCache = null;
-export function drawMotto(canvas, progress, flash = 0) {
+export function drawMotto(canvas, progress, flash = 0, text = MOTTO_LINES) {
   const ctx = canvas.getContext('2d');
   const w = canvas.width, h = canvas.height;
-  const lines = [[MOTTO_LINES[0], h * 0.37], [MOTTO_LINES[1], h * 0.69]];
+  const n = text.length, gap = n === 2 ? 0.32 : 0.29;
+  const lines = text.map((t, i) => [t, h * (0.53 + (i - (n - 1) / 2) * gap)]);
   // fit the longest line to 90% of the banner, whatever serif the device has
-  let size = Math.round(h * 0.2);
+  let size = Math.round(h * (n === 2 ? 0.2 : 0.235));
   ctx.font = `600 ${size}px ${SERIF}`;
   const widest = Math.max(...lines.map(([t]) => ctx.measureText(t).width));
   if (widest > w * 0.9) size = Math.floor(size * (w * 0.9) / widest);
@@ -286,10 +287,10 @@ export function drawMotto(canvas, progress, flash = 0) {
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, w, h);
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.font = `600 ${size}px ${SERIF}`;
-  ctx.fillStyle = 'rgba(143,211,255,0.16)';
+  ctx.fillStyle = 'rgba(143,211,255,0.3)';
   for (const [t, y] of lines) ctx.fillText(t, w / 2, y);
   if (progress <= 0) return;
-  if (!_litCache || _litCache.width !== w) {
+  if (!_litCache || _litCache.width !== w || _litCache.height !== h) {
     _litCache = makeCanvas(w, h);
   }
   const lc = _litCache.getContext('2d');
@@ -385,7 +386,7 @@ export function plaqueCanvas(w, h, plaque) {
   return c;
 }
 
-function wrap(ctx, text, maxW) {
+export function wrap(ctx, text, maxW) {
   const words = text.split(/\s+/); const lines = []; let line = '';
   for (const wd of words) {
     const t = line ? line + ' ' + wd : wd;
