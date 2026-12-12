@@ -11,7 +11,10 @@ export const ROOMS = {
   radio:    { x0: 4.6, x1: 17, z0: -54, z1: -40, h: 6.6, label: 'DIRTTT NAP RADIO Studio' },
   terminal: { x0: -17, x1: -4.6, z0: -73, z1: -59, h: 6.6, label: 'Agentic Command Terminal' },
   tokenlab: { x0: 4.6, x1: 17, z0: -73, z1: -59, h: 6.6, label: 'Agent Token Lab' },
-  founder:  { x0: -10, x1: 10, z0: -96, z1: -80.6, h: 7.6, label: "Founder's Office" }
+  founder:  { x0: -10, x1: 10, z0: -96, z1: -80.6, h: 7.6, label: "Founder's Office" },
+  casbah:   { x0: -15, x1: 15, z0: 20.6, z1: 50, h: 12, label: 'Casbah Plaza Mall' },
+  rotunda:  { x0: -5, x1: 5, z0: 54.6, z1: 67.4, h: 8, label: 'Horizon Rotunda' },
+  organ:    { x0: 17.5, x1: 31.5, z0: -60, z1: -38, h: 20, label: 'The Organ Loft' }
 };
 
 // Doorways: opening volume, the two rooms they join, and approach points on each side.
@@ -22,7 +25,12 @@ export const DOORS = [
   { id: 'radio', a: 'corridor', b: 'radio', x0: 4, x1: 4.6, z0: -48.6, z1: -45.4, h: 5, pa: [2.0, -47], pb: [7.2, -47] },
   { id: 'terminal', a: 'corridor', b: 'terminal', x0: -4.6, x1: -4, z0: -67.6, z1: -64.4, h: 5, pa: [-2.0, -66], pb: [-7.2, -66] },
   { id: 'tokenlab', a: 'corridor', b: 'tokenlab', x0: 4, x1: 4.6, z0: -67.6, z1: -64.4, h: 5, pa: [2.0, -66], pb: [7.2, -66] },
-  { id: 'founder', a: 'corridor', b: 'founder', x0: -2, x1: 2, z0: -80.6, z1: -80, h: 6, pa: [0, -77.8], pb: [0, -83.2] }
+  { id: 'founder', a: 'corridor', b: 'founder', x0: -2, x1: 2, z0: -80.6, z1: -80, h: 6, pa: [0, -77.8], pb: [0, -83.2] },
+  // Casbah Plaza Mall wing, through the Great Hall's south arch
+  { id: 'casbah', a: 'hall', b: 'casbah', x0: -3.2, x1: 3.2, z0: 20, z1: 20.6, h: 9.7, pa: [0, 17.4], pb: [0, 23.6] },
+  { id: 'rotunda', a: 'casbah', b: 'rotunda', x0: -2.2, x1: 2.2, z0: 50, z1: 54.3, h: 4.5, pa: [0, 47.6], pb: [0, 57.2] },
+  // the Organ Loft, through the DIRTTT NAP RADIO studio's east wall
+  { id: 'organ', a: 'radio', b: 'organ', x0: 17, x1: 17.5, z0: -53.4, z1: -50.6, h: 3.6, pa: [15.4, -52], pb: [19.8, -52] }
 ];
 
 // Walkable rectangles: each room shrunk by PAD, each doorway stretched across the wall.

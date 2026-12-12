@@ -15,7 +15,10 @@ const MOODS = {
   radio:    { notes: ['E2', 'B2', 'G3', 'F#4'], cutoff: 1250, trem: 0.18 },
   terminal: { notes: ['A2', 'E3', 'B3', 'E4'], cutoff: 560, trem: 0.08 },
   tokenlab: { notes: ['D3', 'A3', 'E4', 'G#4'], cutoff: 1400, trem: 0 },
-  founder:  { notes: ['D3', 'F#3', 'A3', 'E4'], cutoff: 1100, trem: 0 }
+  founder:  { notes: ['D3', 'F#3', 'A3', 'E4'], cutoff: 1100, trem: 0 },
+  casbah:   { notes: ['D3', 'A3', 'D#4', 'F#4'], cutoff: 1000, trem: 0.06 },
+  rotunda:  { notes: ['C3', 'G3', 'D4', 'A4'], cutoff: 1150, trem: 0 },
+  organ:    { notes: ['F2', 'C3', 'A3', 'E4'], cutoff: 700, trem: 0.04 }
 };
 
 export function createAudio() {

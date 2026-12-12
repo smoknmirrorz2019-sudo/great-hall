@@ -7,6 +7,8 @@ import { ROOMS, DOORS } from './nav.js';
 import { OFFICES, HQ } from './hq-content.js';
 import { MOTTO_STACK, PLAQUE } from './content.js';
 import { buildDirtttNapStudio, BOOTH_WINDOW } from './rooms/dirttt-nap-radio/studio.js';
+import { createGallery } from './rooms/dirttt-nap-radio/frames.js';
+import { FOUNDER_ART, CORRIDOR_ART, TERMINAL_ART, FOUNDER_PORTRAITS, FOUNDER_NAMEPLATE } from './hq-art.js';
 
 export function buildHQ(ctx) {
   const { app, device, mat, std, hex, addMesh, box, boxMM, omni, boxMesh, sphereMesh, PALETTE, HIGH, EYE, aabbMM, vaultMat, tex } = ctx;
@@ -97,7 +99,7 @@ export function buildHQ(ctx) {
   // runner: two light-blue lines with branches to every office door in its colour
   const lineMat = glow(P.light, 2.4);
   for (const s of [-1, 1]) boxMM(s * 1.05 - 0.035, 0.002, -79.4, s * 1.05 + 0.035, 0.012, -37.7, lineMat, { cast: false, name: 'runner' });
-  const officeDoors = DOORS.filter((d) => d.id !== 'hq');
+  const officeDoors = DOORS.filter((d) => d.id !== 'hq' && office[d.id]); // HQ wing doors only
   for (const d of officeDoors) {
     const o = office[d.id];
     const m = glow(P[o.color], 2.8);
@@ -170,12 +172,15 @@ export function buildHQ(ctx) {
   omni([0, 9.5, -60], '#EAF4FF', 0.8, 16);
 
   // ----------------------------------------------------------------- office shell
-  function shell(id, { floorMat, wallMat, ceilMat, corridorSide, windows = [] }) {
+  function shell(id, { floorMat, wallMat, ceilMat, corridorSide, windows = [], eastOpenings = null }) {
     const r = ROOMS[id], t = 0.5;
     boxMM(r.x0 - t, -0.3, r.z0 - t, r.x1 + t, 0, r.z1 + t, floorMat, { name: id + 'Floor', cast: false });
     boxMM(r.x0 - t, r.h, r.z0 - t, r.x1 + t, r.h + 0.3, r.z1 + t, ceilMat, { name: id + 'Ceil' });
     if (corridorSide !== 'west') boxMM(r.x0 - t, 0, r.z0 - t, r.x0, r.h, r.z1 + t, wallMat, { name: id + 'W' });
-    if (corridorSide !== 'east') boxMM(r.x1, 0, r.z0 - t, r.x1 + t, r.h, r.z1 + t, wallMat, { name: id + 'E' });
+    if (corridorSide !== 'east') {
+      if (eastOpenings) wallAlongZ(r.z0 - t, r.z1 + t, r.x1, r.x1 + t, r.h, eastOpenings, wallMat);
+      else boxMM(r.x1, 0, r.z0 - t, r.x1 + t, r.h, r.z1 + t, wallMat, { name: id + 'E' });
+    }
     boxMM(r.x0, 0, r.z0 - t, r.x1, r.h, r.z0, wallMat, { name: id + 'N' });
     if (corridorSide !== 'south') boxMM(r.x0, 0, r.z1, r.x1, r.h, r.z1 + t, wallMat, { name: id + 'S' });
     // inner facing of the shared corridor wall, in this room's finish
@@ -278,7 +283,7 @@ export function buildHQ(ctx) {
   const studio = buildDirtttNapStudio({
     app, device, mat, std, hex, addMesh, box, boxMM, omni, boxMesh, sphereMesh, HIGH, EYE, aabbMM,
     shell, ceilingPanels, placed, quadMesh, glow, emissiveCanvasMat, cyl, torus, lacquer, canvasTex, block,
-    mergedBoxes: G.mergedBoxes, makeCanvas: T.makeCanvas
+    mergedBoxes: G.mergedBoxes, makeCanvas: T.makeCanvas, organDoor: true
   }, 'radio');
   office.radio.pick = studio.pick; office.radio.view = studio.view; office.radio.khephra = studio.khephra;
   office.radio.newsroomHref = studio.newsroomHref;
@@ -432,13 +437,16 @@ export function buildHQ(ctx) {
     const wy0 = 0.9, wy1 = 6.4;
     boxMM(r.x0, 0, r.z0 - t, r.x1 + t, wy0, r.z0, wallMat); boxMM(r.x0, wy1, r.z0 - t, r.x1 + t, r.h, r.z0, wallMat);
     boxMM(r.x0, wy0, r.z0 - t, -8, wy1, r.z0, wallMat); boxMM(8, wy0, r.z0 - t, r.x1 + t, wy1, r.z0, wallMat);
+    // the centre of the north window is now the founder's portrait wall (x -4.2..4.2); the skyline shows either side
+    boxMM(-4.2, wy0, r.z0 - t, 4.2, wy1, r.z0, wallMat, { name: 'portraitWall' });
     // east wall with a window (z -94.5..-82.5): the corner
     boxMM(r.x1, 0, r.z0, r.x1 + t, wy0, r.z1, wallMat); boxMM(r.x1, wy1, r.z0, r.x1 + t, r.h, r.z1, wallMat);
     boxMM(r.x1, wy0, r.z0, r.x1 + t, wy1, -94.5, wallMat); boxMM(r.x1, wy0, -82.5, r.x1 + t, wy1, r.z1, wallMat);
     // mullions and transoms in saffron
     const mull = [];
-    for (let x = -8; x <= 8.01; x += 2) mull.push({ c: [x, (wy0 + wy1) / 2, r.z0 - t / 2], s: [0.12, wy1 - wy0, 0.16] });
-    mull.push({ c: [0, 4.9, r.z0 - t / 2], s: [16, 0.1, 0.16] }, { c: [0, wy0 + 0.05, r.z0 - 0.1], s: [16.2, 0.1, 0.4] });
+    for (const x of [-8, -6.1, -4.2, 4.2, 6.1, 8]) mull.push({ c: [x, (wy0 + wy1) / 2, r.z0 - t / 2], s: [0.12, wy1 - wy0, 0.16] });
+    for (const s of [-1, 1]) mull.push({ c: [s * 6.1, 4.9, r.z0 - t / 2], s: [3.8, 0.1, 0.16] });
+    mull.push({ c: [0, wy0 + 0.05, r.z0 - 0.1], s: [16.2, 0.1, 0.4] });
     for (let z = -94.5; z <= -82.49; z += 2) mull.push({ c: [r.x1 + t / 2, (wy0 + wy1) / 2, z], s: [0.16, wy1 - wy0, 0.12] });
     mull.push({ c: [r.x1 + t / 2, 4.9, -88.5], s: [0.16, 0.1, 12] }, { c: [r.x1 + 0.1, wy0 + 0.05, -88.5], s: [0.4, 0.1, 12.2] });
     addMesh(G.mergedBoxes(device, mull), mat.saffron, { name: 'mullions' });
@@ -513,6 +521,112 @@ export function buildHQ(ctx) {
     office[id].khephra = [-1.9, 2.3, -88.0];
   }
 
+  // ================================================================= framed art: Founder's Office + corridor posters
+  // Textures load only once the visitor is in the wing, so the hall's first load stays as it was.
+  const gallery = createGallery({ app, device, mat, std, addMesh, quadMesh, glow, omni, aabbMM, mergedBoxes: G.mergedBoxes, HIGH });
+  {
+    const fr = ROOMS.founder;
+    const near = ['founder', 'corridor'];
+    // the poster on the west wall, in the corner between the motto and the north window
+    gallery.hang(FOUNDER_ART.poster, { pos: [fr.x0 + 0.005, 3.85, -94.35], yaw: 90, w: 1.75, style: 'gilded', rooms: near, glowAmt: 0.3 });
+    // the two golden vinyl vaults above the bookcases flanking the door
+    gallery.hang(FOUNDER_ART.vaultA, { pos: [-6.2, 4.85, fr.z1 - 0.005], yaw: 180, w: 3.0, style: 'gilded', rooms: near, glowAmt: 0.34 });
+    gallery.hang(FOUNDER_ART.vaultB, { pos: [6.2, 4.85, fr.z1 - 0.005], yaw: 180, w: 3.0, style: 'gilded', rooms: near, glowAmt: 0.34 });
+    // corridor: Bayou District / Neo-Rapture City posters between the pilasters
+    const wing = ['corridor', 'dynasty', 'radio', 'terminal', 'tokenlab', 'founder'];
+    const [p1, p2, p3] = CORRIDOR_ART;
+    gallery.hang(p1, { pos: [-4 + 0.005, 2.8, -59.35], yaw: 90, w: 3.5, style: 'gilded', rooms: wing, glowAmt: 0.28 });
+    gallery.hang(p2, { pos: [4 - 0.005, 2.8, -59.35], yaw: -90, w: 3.5, style: 'gilded', rooms: wing, glowAmt: 0.28 });
+    gallery.hang(p3, { pos: [-4 + 0.005, 2.8, -74.1], yaw: 90, w: 3.5, style: 'gilded', rooms: wing, glowAmt: 0.28 });
+  }
+  // ================================================================= the founder's portrait wall (north wall, behind the desk)
+  let smokeLoop = null;
+  {
+    const fr = ROOMS.founder, zf = fr.z0 + 0.045; // just proud of the dark backing panel
+    const near = ['founder', 'corridor'];
+    const P4 = FOUNDER_PORTRAITS;
+    // dark backing panel with a saffron edge, so the portraits read against the white marble
+    boxMM(-3.75, 1.0, fr.z0, 3.75, 6.3, fr.z0 + 0.04, std({ diffuse: C('#0B1230'), gloss: 0.55 }), { name: 'portraitBacking', cast: false });
+    addMesh(G.mergedBoxes(device, [
+      { c: [0, 6.3, fr.z0 + 0.03], s: [7.6, 0.06, 0.06] }, { c: [0, 1.0, fr.z0 + 0.03], s: [7.6, 0.06, 0.06] },
+      { c: [-3.77, 3.65, fr.z0 + 0.03], s: [0.06, 5.36, 0.06] }, { c: [3.77, 3.65, fr.z0 + 0.03], s: [0.06, 5.36, 0.06] }
+    ]), mat.saffron, { name: 'portraitBackingTrim', cast: false });
+    // centre: the hero; left column the gold-mirror tux over the moving smoke loop; right column the marble column over the grid
+    gallery.hang(P4.hero, { pos: [0, 3.65, zf], yaw: 0, w: 1.75, style: 'gilded', rooms: near, glowAmt: 0.34 });
+    gallery.hang(P4.mirror, { pos: [-2.85, 4.07, zf], yaw: 0, w: 0.95, style: 'gilded', rooms: near, glowAmt: 0.32, pool: false });
+    const smokeRoot = gallery.hang(P4.smoke, { pos: [-2.85, 1.9, zf], yaw: 0, w: 0.85, style: 'gilded', rooms: near, glowAmt: 0.36, pool: false });
+    gallery.hang(P4.marble, { pos: [2.85, 4.07, zf], yaw: 0, w: 0.95, style: 'gilded', rooms: near, glowAmt: 0.32, pool: false });
+    gallery.hang(P4.grid, { pos: [2.85, 1.9, zf], yaw: 0, w: 0.85, style: 'gilded', rooms: near, glowAmt: 0.32, pool: false });
+    // one soft wash per side column instead of a lamp per frame
+    omni([-2.85, 3.2, fr.z0 + 1.0], '#FFE6BE', HIGH ? 0.55 : 0.45, 3.4);
+    omni([2.85, 3.2, fr.z0 + 1.0], '#FFE6BE', HIGH ? 0.55 : 0.45, 3.4);
+    // gilded nameplate above the hero
+    const npc = T.makeCanvas(HIGH ? 1600 : 800, HIGH ? 240 : 120);
+    {
+      const g = npc.getContext('2d'), W = npc.width, Hh = npc.height, s = W / 1600;
+      const bg = g.createLinearGradient(0, 0, 0, Hh); bg.addColorStop(0, '#101A44'); bg.addColorStop(1, '#070C24');
+      g.fillStyle = bg; g.fillRect(0, 0, W, Hh);
+      g.strokeStyle = '#F2B632'; g.lineWidth = 6 * s; g.strokeRect(10 * s, 10 * s, W - 20 * s, Hh - 20 * s);
+      g.lineWidth = 2 * s; g.strokeRect(24 * s, 24 * s, W - 48 * s, Hh - 48 * s);
+      const gold = g.createLinearGradient(0, 40 * s, 0, 200 * s); gold.addColorStop(0, '#FFE7A3'); gold.addColorStop(0.5, '#F2B632'); gold.addColorStop(1, '#C8861B');
+      g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = gold;
+      g.font = `700 ${84 * s}px Georgia, 'Times New Roman', serif`;
+      g.fillText(FOUNDER_NAMEPLATE.name.toUpperCase(), W / 2, 98 * s);
+      g.font = `400 ${40 * s}px Georgia, 'Times New Roman', serif`;
+      g.fillText(FOUNDER_NAMEPLATE.line, W / 2, 175 * s);
+    }
+    const npW = 3.0, npH = npW * npc.height / npc.width;
+    boxMM(-npW / 2 - 0.06, 5.98 - npH / 2 - 0.06, fr.z0 + 0.04, npW / 2 + 0.06, 5.98 + npH / 2 + 0.06, fr.z0 + 0.09, mat.saffron, { name: 'nameplateFrame', cast: false });
+    addMesh(quadMesh(npW, npH), emissiveCanvasMat(npc, 1.1), { pos: [0, 5.98, fr.z0 + 0.095], cast: false, name: 'nameplate' });
+    // the smoke portrait moves: a muted looping video texture, desktop high quality only (phones keep the still poster)
+    const canVideo = HIGH && !(matchMedia('(pointer: coarse)').matches || /iPhone|iPad|Android/i.test(navigator.userAgent));
+    smokeLoop = { live: false, canVideo, video: null, tex: null, last: 0 };
+    if (canVideo) gallery.whenNear(['founder'], () => {
+      const v = document.createElement('video');
+      v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = true; v.crossOrigin = 'anonymous'; v.preload = 'auto';
+      v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+      const ok = (t) => v.canPlayType(t);
+      v.src = ok('video/webm; codecs="vp9"') || ok('video/webm') ? P4.smoke.wallLoop[0] : P4.smoke.wallLoop[1];
+      smokeLoop.video = v;
+      v.addEventListener('error', () => { console.warn('smoke loop stays a still'); smokeLoop.video = null; });
+      const p = v.play(); if (p && p.catch) p.catch(() => {}); // a refused autoplay just leaves the still poster
+    });
+    updaters.push((t, dt, room) => {
+      const L = smokeLoop, v = L.video;
+      if (!v) return;
+      if (room !== 'founder' && room !== 'corridor') { if (!v.paused) v.pause(); return; }
+      if (v.paused) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+      if (v.readyState < 2 || !v.videoWidth) return;
+      const now = performance.now(); if (now - L.last < 33) return; L.last = now;
+      if (!L.tex) {
+        L.tex = new pc.Texture(device, { name: 'smokeLoop', width: v.videoWidth, height: v.videoHeight, format: pc.PIXELFORMAT_SRGBA8, mipmaps: false,
+          minFilter: pc.FILTER_LINEAR, magFilter: pc.FILTER_LINEAR, addressU: pc.ADDRESS_CLAMP_TO_EDGE, addressV: pc.ADDRESS_CLAMP_TO_EDGE });
+        L.tex.setSource(v);
+      }
+      L.tex.upload();
+      if (!L.live) {
+        L.live = true;
+        const m = smokeRoot.picture; m._live = true;
+        m.diffuse = new pc.Color(1, 1, 1); m.diffuseMap = L.tex; m.emissive = new pc.Color(1, 1, 1); m.emissiveMap = L.tex; m.emissiveIntensity = 0.36; m.update();
+      }
+    });
+  }
+  // the Fuller Crown on the Agentic Command Terminal ceiling, facing down over the room
+  {
+    const tr = ROOMS.terminal, cx = -10.8, cz = (tr.z0 + tr.z1) / 2;
+    gallery.hang(TERMINAL_ART, { pos: [cx, tr.h - 0.005, cz], yaw: 0, pitch: 90, w: 2.6, style: 'gilded', rooms: ['terminal', 'corridor'], glowAmt: 0.75, light: false,
+      pickBox: aabbMM(cx - 1.6, tr.h - 0.45, cz - 2.6, cx + 1.6, tr.h, cz + 2.6) });
+    omni([cx, tr.h - 1.0, cz], '#9FD7FF', 0.5, 5);
+  }
+  updaters.push((t, dt, room) => gallery.update(t, dt, room));
+  for (const pk of [...gallery.picks, ...studio.artPicks]) pick.push(pk);
+  const art = {
+    pending: () => gallery.pending() + studio.gallery.pending(),
+    failed: () => gallery.failed() + studio.gallery.failed(),
+    loaded: () => gallery.loadedCount() + studio.gallery.loadedCount(),
+    smokeLive: () => smokeLoop.live, smokeCanVideo: () => smokeLoop.canVideo
+  };
+
   // pick volumes for each desk/console
   for (const o of Object.values(office)) if (o.pick) pick.push({ kind: 'office', obj: o, aabb: o.pick });
   for (const a of studio.pickExtra) pick.push({ kind: 'office', obj: office.radio, aabb: a });
@@ -538,5 +652,5 @@ export function buildHQ(ctx) {
   }
   function igniteFounder() { if (founderMotto.t < 0) { founderMotto.t = 0; return true; } return false; }
 
-  return { office, obstacles, pick, chimes, update, igniteFounder };
+  return { office, obstacles, pick, chimes, update, igniteFounder, art };
 }

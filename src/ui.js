@@ -25,6 +25,12 @@ export function createUI({ isTouch, hints, brand, plaque }) {
     card.classList.toggle('wide', !!o.wide);
     if (o.chip) { const c = el('span', 'chip', o.chip); pChip.appendChild(c); }
     if (o.lede) pBody.appendChild(el('p', 'lede', o.lede));
+    if (o.video) {
+      const v = el('video', 'art-view'); v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true; v.controls = true;
+      v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.poster = o.video.poster || '';
+      for (const u of o.video.srcs) { const s = el('source'); s.src = u; s.type = u.endsWith('.webm') ? 'video/webm' : 'video/mp4'; v.appendChild(s); }
+      pBody.appendChild(v); const p = v.play(); if (p && p.catch) p.catch(() => {});
+    } else if (o.image) { const im = el('img', 'art-view'); im.src = o.image.src; im.alt = o.image.alt || ''; im.decoding = 'async'; pBody.appendChild(im); }
     if (o.action) {
       const b = el('button', 'action', o.action.label); b.type = 'button';
       b.addEventListener('click', (e) => { e.stopPropagation(); actionCb(o.action.href); });
@@ -58,6 +64,7 @@ export function createUI({ isTouch, hints, brand, plaque }) {
   }
   function close() {
     if (!open) return;
+    for (const v of pBody.querySelectorAll('video')) v.pause();
     panel.classList.remove('open');
     panel.setAttribute('aria-hidden', 'true');
     open = false;
@@ -165,6 +172,9 @@ export function createUI({ isTouch, hints, brand, plaque }) {
     openPlaque() { show({ color: 'saffron', kicker: plaque.kicker, title: plaque.title, body: plaque.body, sign: plaque.sign, role: plaque.role }); },
     openOffice(o) {
       show({ wide: true, color: o.color, kicker: o.kicker, title: o.title, lede: o.lede, chip: o.status, sections: o.sections, credit: o.credit, sign: o.sign, role: o.role, action: o.action, closeLabel: 'Back to the room' });
+    },
+    openArt(a) {
+      show({ wide: true, color: 'saffron', kicker: a.kicker, title: a.title, image: { src: a.full || a.src, alt: a.title }, video: a.video ? { srcs: a.video, poster: a.src } : null, credit: a.credit, closeLabel: 'Back to the room' });
     },
     isOpen: () => open,
     close,

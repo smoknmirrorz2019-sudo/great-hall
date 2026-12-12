@@ -4,6 +4,10 @@ import { PALETTE, PORTALS, PLAQUE, HINTS, BRAND, MOTTO_STACK } from './content.j
 import { OFFICES, KHEPHRA, HQ } from './hq-content.js';
 import * as NAV from './nav.js';
 import { buildHQ } from './hq.js';
+import { buildCasbah, CASBAH_ROOMS } from './casbah/casbah.js';
+import { CASBAH } from './casbah/content.js';
+import { createIntro, introWanted } from './intro.js';
+import { buildOrgan, ORGAN_ROOM } from './organ/organ.js';
 import { buildKhephra } from './khephra.js';
 import { createAudio } from './audio.js';
 import * as T from './textures.js';
@@ -273,8 +277,16 @@ const HQD = { hw: 3, h: 7.8 };
   addMesh(G.sweep(device, G.archPath(HQD.hw - 0.32, HQD.h - HQD.hw, 40), 0.05, 0.82), mat.glowLight, { pos: [0, 0, HALL.zMin - 0.3], cast: false, name: 'hqGlow' });
   addMesh(sphereMesh, mat.glowSaffron, { pos: [0, HQD.h + 0.25, HALL.zMin + 0.12], scale: [0.24, 0.24, 0.24], cast: false, name: 'hqGem' });
 }
-// south wall
-boxMM(-12.6, 0, HALL.zMax + 0.6, 12.6, HALL.springY + HALL.vaultR + 0.6, HALL.zMax, mat.wall, { name: 'southWall' });
+// south wall, now with the grand arch into the Casbah Plaza Mall (opening x -3.2..3.2, arch top 9.7)
+const CSD = { hw: 3.2, jamb: 6.5 };
+{
+  const top = HALL.springY + HALL.vaultR + 0.6, z0 = HALL.zMax, z1 = HALL.zMax + 0.6, h = CSD.jamb + CSD.hw;
+  boxMM(-12.6, 0, z1, -CSD.hw, top, z0, mat.wall, { name: 'southWall' });
+  boxMM(CSD.hw, 0, z1, 12.6, top, z0, mat.wall, { name: 'southWall' });
+  boxMM(-CSD.hw, h, z1, CSD.hw, top, z0, mat.wall, { name: 'southWall' });
+  const fill = std({ diffuseMap: marbleSoft, diffuse: hex('#EEF3FF'), gloss: 0.45 }); fill.cull = pc.CULLFACE_NONE; fill.update();
+  addMesh(G.spandrel(device, CSD.hw, CSD.jamb), fill, { pos: [0, 0, z0 - 0.002], name: 'casbahSpandrelHall' });
+}
 // rose window above the banner
 const roseTex = T.toTexture(device, T.roseCanvas(HIGH ? 1024 : 512), { name: 'rose' });
 const roseMat = std({ diffuse: new pc.Color(0, 0, 0), emissiveMap: roseTex, emissive: new pc.Color(1, 1, 1), emissiveIntensity: 2.6, useLighting: false });
@@ -285,8 +297,16 @@ addMesh(roseRing, mat.saffron, { pos: [0, 19.3, HALL.zMin + 0.02], rot: [90, 0, 
 // south grand doors (decor)
 const doorArch = G.sweep(device, G.archPath(3.2, 6.5, 40), 0.6, 0.6);
 addMesh(doorArch, mat.saffron, { pos: [0, 0, HALL.zMax - 0.3], name: 'doorFrame' });
-addMesh(G.archPanel(device, 2.9, 6.5), mat.royal, { pos: [0, 0, HALL.zMax - 0.05], rot: [0, 180, 0], name: 'doorPanel' });
-box(0, 4.8, HALL.zMax - 0.1, 0.08, 9.4, 0.12, mat.saffron, { name: 'doorSeam' });
+addMesh(G.sweep(device, G.archPath(2.95, 6.5, 40), 0.05, 0.62), mat.glowSaffron, { pos: [0, 0, HALL.zMax - 0.3], cast: false, name: 'casbahGlow' });
+addMesh(sphereMesh, mat.glowSaffron, { pos: [0, 9.95, HALL.zMax - 0.62], scale: [0.24, 0.24, 0.24], cast: false, name: 'casbahGem' });
+{
+  const lc = T.labelCanvas(CASBAH.door, PALETTE.orange, HIGH ? 1024 : 512, HIGH ? 160 : 80);
+  const lt = T.toTexture(device, lc, { name: 'casbahLabel' });
+  const lm = new pc.StandardMaterial();
+  lm.diffuse = new pc.Color(0, 0, 0); lm.useLighting = false; lm.emissiveMap = lt; lm.emissive = new pc.Color(1, 1, 1); lm.emissiveIntensity = 3;
+  lm.opacityMap = lt; lm.opacityMapChannel = 'a'; lm.blendType = pc.BLEND_ADDITIVEALPHA; lm.depthWrite = false; lm.update();
+  addMesh(G.quad(device, 6.4, 1.0), lm, { pos: [0, 10.95, HALL.zMax - 0.66], rot: [0, 180, 0], cast: false, name: 'casbahLabel' });
+}
 
 // ---------------------------------------------------------------- motto banner
 const bannerW = 16, bannerH = 5.4, bannerY = 12.6, bannerZ = HALL.zMin + 0.35;
@@ -473,9 +493,19 @@ const hq = buildHQ({
   tex: { marbleTile, marblePlain, marbleSoft }
 });
 for (const pk of hq.pick) pickables.push(pk);
+// ---------------------------------------------------------------- Casbah Plaza Mall wing (through the south arch)
+const casbah = buildCasbah({ app, device, mat, std, hex, addMesh, box, boxMM, omni, boxMesh, sphereMesh, HIGH, EYE, aabbMM, toTexture: T.toTexture });
+for (const pk of casbah.pick) pickables.push(pk);
+Object.assign(hq.office, casbah.office);
+// ---------------------------------------------------------------- the Organ Loft (through the radio studio's east door)
+const organ = buildOrgan({ app, device, mat, std, hex, addMesh, box, boxMM, omni, sphereMesh, HIGH, EYE, aabbMM, vaultMat, tex: { marbleTile, marbleSoft }, toTexture: T.toTexture, roseCanvas: T.roseCanvas });
+for (const pk of organ.pick) pickables.push(pk);
+Object.assign(hq.office, organ.office);
+for (const b of organ.obstacles) hq.obstacles.push(b);
+pickables.push({ kind: 'officedoor', id: 'casbah', aabb: aabbMM(-CSD.hw, 0, HALL.zMax - 0.4, CSD.hw, CSD.jamb + CSD.hw, HALL.zMax + 0.7) });
 pickables.push({ kind: 'hqdoor', aabb: aabbMM(-HQD.hw, 0, HALL.zMin - 0.7, HQD.hw, HQD.h, HALL.zMin + 0.4) });
 for (const d of NAV.DOORS) {
-  if (d.id === 'hq') continue;
+  if (d.id === 'hq' || d.id === 'casbah') continue;
   const pad = 0.15;
   pickables.push({ kind: 'officedoor', id: d.id, aabb: aabbMM(d.x0 - pad, 0, d.z0 - pad, d.x1 + pad, d.h, d.z1 + pad) });
 }
@@ -493,6 +523,8 @@ pickables.push(khephraPick);
   let i = 0;
   audio.addChime('hq', [0, 3.2, HALL.zMin], notes[i++ % notes.length]);
   for (const c of hq.chimes) audio.addChime(c.id, c.pos, notes[i++ % notes.length]);
+  for (const c of casbah.chimes) audio.addChime(c.id, c.pos, notes[i++ % notes.length]);
+  audio.addChime(organ.chime.id, organ.chime.pos, notes[i++ % notes.length]);
   for (const p of PORTALS) audio.addChime(p.id, [p.side * HALL.halfW, 3, p.z], notes[i++ % notes.length]);
 }
 let soundFirstOnButton = false;
@@ -702,13 +734,16 @@ app.root.addChild(mirror);
 const ROOM_MENU = [
   { id: 'hall', label: 'The Great Hall', color: 'saffron' },
   { id: 'corridor', label: 'HQ Corridor', color: 'light' },
-  ...OFFICES.map((o) => ({ id: o.id, label: o.name, color: o.color }))
+  ...OFFICES.flatMap((o) => o.id === 'radio' ? [{ id: o.id, label: o.name, color: o.color }, { id: 'organ', label: ORGAN_ROOM.name, color: ORGAN_ROOM.color }] : [{ id: o.id, label: o.name, color: o.color }]),
+  ...CASBAH_ROOMS.map((o) => ({ id: o.id, label: o.name, color: o.color }))
 ];
 const ROOM_VIEW = {
   hall: { pos: [0, EYE, 13.5], look: [0, 7.6, -36] },
   corridor: { pos: [0, EYE, -40.5], look: [0, 3.2, -79] }
 };
 for (const o of OFFICES) ROOM_VIEW[o.id] = OFFICE_BY_ID[o.id].view;
+for (const o of CASBAH_ROOMS) ROOM_VIEW[o.id] = OFFICE_BY_ID[o.id].view;
+ROOM_VIEW.organ = OFFICE_BY_ID.organ.view;
 ui.buildRooms(ROOM_MENU, NAV.ROOMS);
 
 // ---------------------------------------------------------------- motion: arrival then free look
@@ -721,6 +756,8 @@ const PATH = [
   END_POSE
 ];
 const INTRO_LEN = 10.5;
+// optional hyperspace clip before the arrival flight (see intro.js for when it plays)
+const intro = createIntro({ enabled: introWanted({ params, high: HIGH, isTouch, shot: autoplayShots }), onDone: () => {} });
 const state = {
   mode: 'intro', t: 0,
   yaw: 0, pitch: 0, pos: END_POSE.pos.clone(),
@@ -754,6 +791,7 @@ function yawPitchFrom(pos, target) {
 
 function endIntro(skipped) {
   if (state.mode !== 'intro') return;
+  intro.cancel();
   state.mode = 'free';
   ui.introDone();
   if (skipped) {
@@ -774,6 +812,7 @@ function ignite() {
 // ---------------------------------------------------------------- input
 const keys = new Set();
 window.addEventListener('keydown', (e) => {
+  if (intro.active) { intro.skip(); return; }
   if (ui.isOpen()) { if (e.key === 'Escape') ui.close(); return; }
   if (e.key === 'Escape') { if (ui.roomsOpen()) { ui.closeRooms(); return; } if (ui.tourOpen()) { if (tourState.on) endTour(); else ui.hush(); return; } }
   if (state.mode === 'intro') { endIntro(true); return; }
@@ -831,7 +870,9 @@ function moveForward(amount) {
 }
 function collide(p) {
   NAV.clampWalk(p);
-  if (p.z > HALL.zMin - 0.5) {
+  if (p.z > HALL.zMax + 0.3) {
+    for (const b of casbah.obstacles) pushOutBox(p, b);
+  } else if (p.z > HALL.zMin - 0.5) {
     for (const c of columns) pushOut(p, c.x, c.z, 1.35);
     pushOut(p, PLAQ.x, PLAQ.z, 1.0);
     pushOut(p, 0, HALL.sealZ, 3.3);
@@ -900,6 +941,8 @@ function click(x, y) {
     ignite();
   } else if (h.kind === 'office') {
     openOfficeAt(h.obj.id);
+  } else if (h.kind === 'art') {
+    ui.openArt(h.obj.art());
   } else if (h.kind === 'newsroom') {
     openNewsroom();
   } else if (h.kind === 'officedoor') {
@@ -937,7 +980,7 @@ function openNewsroom() {
 ui.onAction((href) => { if (href.includes('newsroom')) { ui.close(); openNewsroom(); } });
 
 // ---------------------------------------------------------------- Khephra's tour
-const TOUR = ['corridor', ...OFFICES.map((o) => o.id)];
+const TOUR = ['corridor', ...OFFICES.flatMap((o) => o.id === 'radio' ? ['radio', 'organ'] : [o.id]), ...CASBAH_ROOMS.map((o) => o.id)];
 const tourState = { on: false, i: -1 };
 function greet() {
   ui.say({ line: KHEPHRA.greet, yes: KHEPHRA.yes, no: KHEPHRA.no, onYes: () => startTour(), onNo: () => { ui.hush(); } });
@@ -1012,7 +1055,10 @@ const MOODS = {
   radio: [1.05, 0.98, 0.94, 1.02],
   terminal: [0.95, 1.0, 1.07, 1.05],
   tokenlab: [1.0, 1.0, 1.02, 0.82],
-  founder: [1.05, 1.01, 0.95, 0.95]
+  founder: [1.05, 1.01, 0.95, 0.95],
+  casbah: [1.06, 1.0, 0.92, 0.92],
+  rotunda: [1.0, 1.0, 1.02, 1.0],
+  organ: [0.98, 0.97, 1.06, 1.0]
 };
 const mood = { cur: MOODS.hall.slice(), target: MOODS.hall };
 let currentRoom = 'hall';
@@ -1033,7 +1079,7 @@ app.on('update', (dt) => {
 
   // camera
   if (state.mode === 'intro') {
-    state.t += dt / INTRO_LEN;
+    if (!intro.active) state.t += dt / INTRO_LEN;
     const u = ease(Math.min(1, state.t));
     const pos = catmull(PATH, u, 'pos');
     const tgt = catmull(PATH, u, 'target');
@@ -1166,6 +1212,8 @@ app.on('update', (dt) => {
     }
   }
   hq.update(t, dt, room);
+  casbah.update(t, dt, room);
+  organ.update(t, dt, room);
   const fwdV = camera.forward;
   khephra.update(dt, t, cp, state.mode === 'intro' ? 0 : state.yaw, khClamp);
   audio.tick(dt, cp, fwdV);
@@ -1198,7 +1246,7 @@ app.on('update', (dt) => {
   }
 
   frames++;
-  if (first && frames > 2) { first = false; ui.ready(); }
+  if (first && frames > 2) { first = false; ui.ready(); if (state.mode === 'intro') intro.play(); }
 });
 
 app.start();
@@ -1216,5 +1264,5 @@ app.start();
   }
 }
 window.__hall = { app, state, ignite, endIntro, pickables, castRay, click, glideTo, ui, PORTALS: portalObjs, tier,
-  hq, khephra, audio, NAV, mood, MOODS, openNewsroom, goRoom, openOfficeAt, greet, startTour, nextStop, endTour, tourState, ROOM_VIEW, camera, room: () => currentRoom };
+  hq, casbah, organ, intro, khephra, audio, NAV, mood, MOODS, openNewsroom, goRoom, openOfficeAt, greet, startTour, nextStop, endTour, tourState, ROOM_VIEW, camera, room: () => currentRoom };
 if (autoplayShots) window.__hall.ready = true;

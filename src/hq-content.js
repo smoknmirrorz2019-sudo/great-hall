@@ -201,7 +201,7 @@ export const OFFICES = [
     ],
     sign: PLAQUE.sign,
     role: PLAQUE.role,
-    tour: 'And the Founder\'s Office, where the motto was lit first. The rest of the tour is yours.'
+    tour: 'The Founder\'s Office, where the motto was lit first. One more wing to go: the market through the Great Hall\'s south arch.'
   }
 ];
 

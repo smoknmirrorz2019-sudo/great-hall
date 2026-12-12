@@ -7,12 +7,16 @@
 //        block, mergedBoxes, makeCanvas }
 import * as pc from 'playcanvas';
 import { STATION, RADIO_OFFICE } from './content.js';
+import { createGallery } from './frames.js';
+import { STUDIO_SPIRITS, STUDIO_STAGE, STUDIO_GRAMOPHONE } from './art.js';
 import { P, foamCanvas, onAirCanvas, speakerCanvas, drawVU, logoCanvas, micFlagCanvas, windowDecalCanvas, makeCanvas } from './textures.js';
 
 export { STATION, RADIO_OFFICE };
 
 // The studio window onto the corridor (z range along the shared wall), so the host world can cut the opening.
 export const BOOTH_WINDOW = { c: -51.7, hw: 1.7, y0: 1.3, h: 3.7 };
+// Doorway in the studio's east wall into the Organ Loft (z centre, half width, height), so the host can cut it.
+export const ORGAN_DOOR = { c: -52, hw: 1.4, h: 3.6 };
 
 export function buildDirtttNapStudio(kit, id = 'radio') {
   const { app, mat, std, hex, addMesh, box, boxMM, omni, boxMesh, sphereMesh, HIGH, EYE, aabbMM,
@@ -26,8 +30,19 @@ export function buildDirtttNapStudio(kit, id = 'radio') {
     wallMat: std({ diffuseMap: foam, diffuseMapTiling: new pc.Vec2(5, 2.5), gloss: 0.15, ambient: new pc.Color(0.45, 0.45, 0.5) }),
     ceilMat: lacquer('#0F2E8C', 0.2, 0.4),
     corridorSide: 'west',
-    windows: [BOOTH_WINDOW]
+    windows: [BOOTH_WINDOW],
+    eastOpenings: kit.organDoor ? [ORGAN_DOOR] : null
   });
+  if (kit.organDoor) {
+    // brass frame and a sign over the doorway into the Organ Loft
+    const d = ORGAN_DOOR, x = r.x1 - 0.05;
+    const fr = [{ c: [x, d.h / 2, d.c - d.hw - 0.08], s: [0.12, d.h + 0.16, 0.16] }, { c: [x, d.h / 2, d.c + d.hw + 0.08], s: [0.12, d.h + 0.16, 0.16] }, { c: [x, d.h + 0.08, d.c], s: [0.12, 0.16, d.hw * 2 + 0.32] }];
+    addMesh(mergedBoxes(kit.device, fr), mat.saffron, { name: 'organDoorFrame' });
+    const lc = makeCanvas(HIGH ? 512 : 256, HIGH ? 96 : 48), g = lc.getContext('2d');
+    g.fillStyle = P.light; g.textAlign = 'center'; g.textBaseline = 'middle'; g.shadowColor = P.light; g.shadowBlur = lc.height * 0.2;
+    g.font = `600 ${Math.round(lc.height * 0.5)}px Georgia, serif`; g.fillText('ORGAN LOFT', lc.width / 2, lc.height / 2);
+    placed(quadMesh(2.6, 2.6 * lc.height / lc.width), emissiveCanvasMat(lc, 2.6, { alpha: true }), [r.x1 - 0.06, d.h + 0.55, d.c], -90, [0, 0, 0], [1, 1, 1], { cast: false });
+  }
   ceilingPanels(r, P.light, 1.2, 2);
   addMesh(cyl(2.6, 0.02, 48), lacquer('#163CB0', 0.15, 0.5), { pos: [10.4, 0.01, -47], cast: false, name: 'rug' });
   addMesh(torus(2.45, 0.05, 64), glow(P.orange, 1.6), { pos: [10.4, 0.03, -47], cast: false, name: 'rugRing' });
@@ -132,6 +147,19 @@ export function buildDirtttNapStudio(kit, id = 'radio') {
   box(9.0, 0.96, -53.0, 0.03, 0.03, 0.5, mat.saffron, { name: 'tonearm' });
   block(7.6, 9.6, -53.6, -52.6, 0.45);
 
+  // ---------------------------------------------------------------- wall art (Marshall's OpenArt pieces, loaded when the studio is near)
+  const gallery = createGallery(kit);
+  {
+    const near = [id, 'corridor'];
+    // north wall: the three speakeasy stage scenes in black lacquer with a gold fillet
+    STUDIO_STAGE.forEach((a, i) => gallery.hang(a, { pos: [7.3 + i * 3.3, 3.35, r.z0 + 0.005], yaw: 0, w: 2.6, style: 'lacquer', rooms: near, glowAmt: 0.36, lightColor: '#FFD9A8' }));
+    // south wall, left of the station logo: the gramophone in a gilded deco frame
+    gallery.hang(STUDIO_GRAMOPHONE, { pos: [6.35, 3.45, r.z1 - 0.005], yaw: 180, w: 2.2, style: 'gilded', rooms: near, glowAmt: 0.34 });
+    // south wall, right of the logo: a wall screen crossfading through the four turntable spirits
+    gallery.slideshow(STUDIO_SPIRITS, { pos: [14.05, 3.45, r.z1 - 0.005], yaw: 180, w: 3.4, rooms: near, every: 7 });
+  }
+  updaters.push((t, dt, room) => gallery.update(t, dt, room));
+
   // ---------------------------------------------------------------- animation
   let acc = 0;
   const rate = HIGH ? 1 / 20 : 1 / 10;
@@ -162,6 +190,8 @@ export function buildDirtttNapStudio(kit, id = 'radio') {
     // the wall screen, ON AIR sign and station logo open the reading; the console opens the newsroom
     pick: aabbMM(r.x1 - 0.5, 2.3, -49.5, r.x1, 5.4, -44.5),
     pickExtra: [aabbMM(7.9, 1.8, r.z1 - 0.4, 11.3, 5.2, r.z1)],
+    artPicks: gallery.picks,
+    gallery,
     newsroomPick: aabbMM(dx0 - 0.3, 0, dz0 - 0.2, dx1 + 0.2, 2.2, dz1 + 0.2),
     newsroomHref: './newsroom/index.html',
     view: { pos: [9.2, EYE, -47], look: [14.0, 1.2, -47] },
