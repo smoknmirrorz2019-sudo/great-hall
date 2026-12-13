@@ -75,6 +75,17 @@ export const PORTALS = [
     body: 'A bench where you sketch a piece, try it on and wear the tale it tells. Walk through the door and the studio opens around you.',
     status: 'Open',
     href: 'jewelry-studio/'
+  },
+  {
+    id: 'studio-alley',
+    name: 'Real to Reels Studio Alley',
+    color: 'orange',
+    side: 1,
+    z: 5.5,
+    kicker: 'The studio lot',
+    body: 'A movie studio district behind the east wall. Walk through the door and the lot gate rises.',
+    status: 'Stage 1 open',
+    href: 'studio-alley/'
   }
 ];
 
@@ -101,4 +112,16 @@ export const JEWELRY = {
     { id: 'forge-07', title: 'Tassel Pendant', w: 644, h: 800, src: 'jewelry-studio/showcase/07-tassel-pendant-photo-800.webp' },
     { id: 'forge-08', title: 'Coral and Silver Panel Bracelet', w: 644, h: 800, src: 'jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo-800.webp' }
   ]
+};
+
+// Real to Reels Studio Alley (east wall, the window bay at z 5.5): a movie studio district that opens full screen inside
+// the hall, like the Jewelry Studio. The lot lives beside the hall at great-hall/studio-alley/ (built with the hall).
+export const STUDIO_ALLEY = {
+  signTop: 'REAL TO REELS',
+  sign: 'STUDIO ALLEY',
+  href: 'studio-alley/',
+  stageHref: 'studio-alley/?stage=1',
+  title: 'Real to Reels Studio Alley',
+  back: 'Back to the Hall',
+  opening: 'The studio gate rises'
 };

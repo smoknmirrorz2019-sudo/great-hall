@@ -1,4 +1,4 @@
-// Full-screen in-world overlay that opens another page of the Mothership (the Jewelry Studio) in an iframe,
+// Full-screen in-world overlay that opens another page of the Mothership (the Jewelry Studio, Studio Alley) in an iframe,
 // with a large "Back to the Hall" button and Escape to close. The host pauses the hall while it is open.
 export function createStudioOverlay({ title, back, onOpen = () => {}, onClose = () => {} }) {
   const root = document.createElement('div');
@@ -35,13 +35,16 @@ export function createStudioOverlay({ title, back, onOpen = () => {}, onClose = 
     } catch { /* another origin: the Back button and the parent's Escape still work */ }
   }
 
-  function show(href) {
+  const titleEl = root.querySelector('.studio-title span:last-child');
+  function show(href, opts = {}) {
+    const t = opts.title || title;
+    titleEl.textContent = t; root.setAttribute('aria-label', t); wait.textContent = 'Opening the ' + t;
     lastFocus = document.activeElement;
     if (!frame || current !== href) {
       if (frame) frame.remove();
       frame = document.createElement('iframe');
-      frame.title = title;
-      frame.allow = 'fullscreen; clipboard-write';
+      frame.title = t;
+      frame.allow = 'fullscreen; clipboard-write; accelerometer; gyroscope; magnetometer';
       frame.setAttribute('allowfullscreen', '');
       frame.addEventListener('load', () => { wait.classList.add('gone'); hookFrameKeys(); });
       wait.classList.remove('gone');

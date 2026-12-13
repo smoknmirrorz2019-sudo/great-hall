@@ -528,3 +528,29 @@ export function piecePlateCanvas(title, w = 512, h = 96) {
   ctx.fillStyle = PALETTE.royalDeep; ctx.fillText(title, w / 2, h * 0.54);
   return c;
 }
+
+// Real to Reels Studio Alley marquee: royal-blue board, orange rim with saffron bulbs, two lines of type
+export function marqueeSignCanvas(top, main, w = 1024, h = 288) {
+  const c = makeCanvas(w, h);
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, w, h);
+  const rr = (x, y, ww, hh, r) => { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.lineTo(x + ww - r, y); ctx.quadraticCurveTo(x + ww, y, x + ww, y + r); ctx.lineTo(x + ww, y + hh - r); ctx.quadraticCurveTo(x + ww, y + hh, x + ww - r, y + hh); ctx.lineTo(x + r, y + hh); ctx.quadraticCurveTo(x, y + hh, x, y + hh - r); ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath(); };
+  ctx.fillStyle = PALETTE.orange; rr(0, 0, w, h, h * 0.14); ctx.fill();
+  const inset = h * 0.1;
+  const g = ctx.createLinearGradient(0, inset, 0, h - inset);
+  g.addColorStop(0, '#2B5DEB'); g.addColorStop(0.6, PALETTE.royal); g.addColorStop(1, '#1843C2');
+  ctx.fillStyle = g; rr(inset, inset, w - inset * 2, h - inset * 2, h * 0.08); ctx.fill();
+  // bulbs around the rim
+  const br = h * 0.028; ctx.fillStyle = PALETTE.saffron; ctx.shadowColor = PALETTE.saffron; ctx.shadowBlur = br * 3;
+  const n = 22;
+  for (let i = 0; i <= n; i++) { const x = inset * 0.5 + (w - inset) * i / n; for (const y of [inset * 0.5, h - inset * 0.5]) { ctx.beginPath(); ctx.arc(x, y, br, 0, Math.PI * 2); ctx.fill(); } }
+  for (let i = 1; i < 5; i++) { const y = inset * 0.5 + (h - inset) * i / 5; for (const x of [inset * 0.5, w - inset * 0.5]) { ctx.beginPath(); ctx.arc(x, y, br, 0, Math.PI * 2); ctx.fill(); } }
+  ctx.shadowBlur = 0;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const room = w - inset * 4;
+  const fit = (txt, size, weight) => { let fs = size; ctx.font = `${weight} ${fs}px ${SERIF}`; const tw = ctx.measureText(txt).width; if (tw > room) { fs = Math.floor(fs * room / tw); ctx.font = `${weight} ${fs}px ${SERIF}`; } };
+  fit(top, Math.round(h * 0.2), 600); ctx.fillStyle = PALETTE.saffron; ctx.fillText(top, w / 2, h * 0.33);
+  fit(main, Math.round(h * 0.34), 700); ctx.shadowColor = PALETTE.orange; ctx.shadowBlur = h * 0.06; ctx.fillStyle = '#FFFFFF';
+  ctx.fillText(main, w / 2, h * 0.64); ctx.shadowBlur = 0; ctx.fillText(main, w / 2, h * 0.64);
+  return c;
+}

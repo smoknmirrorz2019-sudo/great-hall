@@ -14,7 +14,8 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
-        newsroom: resolve(import.meta.dirname, 'newsroom/index.html')
+        newsroom: resolve(import.meta.dirname, 'newsroom/index.html'),
+        alley: resolve(import.meta.dirname, 'studio-alley/index.html')
       }
     }
   }

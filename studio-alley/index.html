@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#1F4FD8" />
+  <meta name="description" content="Real to Reels Studio Alley: Marshall Robertson's movie studio lot. Stage 1 is a previs stage for blocking scenes, keyframing action and flying a virtual camera." />
+  <title>Real to Reels Studio Alley · SmoknMirrorz A.C.T.</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='14' width='52' height='36' rx='6' fill='%231F4FD8'/%3E%3Ccircle cx='22' cy='32' r='9' fill='none' stroke='%23F4C430' stroke-width='4'/%3E%3Ccircle cx='42' cy='32' r='9' fill='none' stroke='%23FF7A1A' stroke-width='4'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <main id="lot" hidden>
+    <a id="to-hall" class="pill ghost" href="../" hidden>&larr; Back to the Great Hall</a>
+    <header class="gate">
+      <div class="marquee" role="img" aria-label="Real to Reels Studio Alley marquee">
+        <div class="bulbs" aria-hidden="true"></div>
+        <div class="m-top">REAL TO REELS</div>
+        <div class="m-main">STUDIO ALLEY</div>
+        <div class="m-sub">A SmoknMirrorz A.C.T. studio lot</div>
+      </div>
+      <div class="gate-posts" aria-hidden="true"><span></span><span></span></div>
+      <p class="gate-line">Welcome to the lot. One soundstage has its lights hot today; the others are still pouring concrete. Pick a door.</p>
+    </header>
+
+    <section class="map-wrap" aria-labelledby="map-h">
+      <h2 id="map-h">Lot map</h2>
+      <div class="lotmap">
+        <div class="street" aria-hidden="true"><span>STUDIO ALLEY</span></div>
+        <a class="stage open" id="stage-1" href="?stage=1">
+          <span class="num">1</span>
+          <span class="s-name">Stage 1 &middot; The Previs Stage</span>
+          <span class="s-blurb">Build a street set, block the action, keyframe it and fly a virtual camera, with your phone as the camera if you like.</span>
+          <span class="badge go">Lights hot &middot; Open</span>
+        </a>
+        <div class="stage closed" aria-disabled="true">
+          <span class="num">2</span>
+          <span class="s-name">Stage 2</span>
+          <span class="s-blurb">Not built yet. Nothing behind this door works.</span>
+          <span class="badge wip">Under construction</span>
+        </div>
+        <div class="stage closed" aria-disabled="true">
+          <span class="num">3</span>
+          <span class="s-name">Stage 3</span>
+          <span class="s-blurb">Not built yet. Nothing behind this door works.</span>
+          <span class="badge wip">Under construction</span>
+        </div>
+        <div class="stage closed" aria-disabled="true">
+          <span class="num">4</span>
+          <span class="s-name">Stage 4</span>
+          <span class="s-blurb">Not built yet. Nothing behind this door works.</span>
+          <span class="badge wip">Under construction</span>
+        </div>
+      </div>
+      <p class="fine">Built from scratch for this lot, from public descriptions of how previs tools behave. Everything runs in your browser; scenes stay on this device unless you download them.</p>
+    </section>
+  </main>
+
+  <div id="stage" hidden></div>
+  <script type="module" src="./lot.js"></script>
+</body>
+</html>

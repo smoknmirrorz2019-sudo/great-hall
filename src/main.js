@@ -1,6 +1,6 @@
 import * as pc from 'playcanvas';
 import { PlanarRenderer } from 'playcanvas/scripts/esm/planar-renderer.mjs';
-import { PALETTE, PORTALS, PLAQUE, HINTS, BRAND, MOTTO_STACK, JEWELRY } from './content.js';
+import { PALETTE, PORTALS, PLAQUE, HINTS, BRAND, MOTTO_STACK, JEWELRY, STUDIO_ALLEY } from './content.js';
 import { createStudioOverlay } from './studio-overlay.js';
 import { OFFICES, KHEPHRA, HQ } from './hq-content.js';
 import * as NAV from './nav.js';
@@ -29,6 +29,9 @@ const HALL = { halfW: 12, zMax: 20, zMin: -37, sealZ: -8.5, colX: 8, springY: 15
 const COL_Z = [16, 9, 2, -5, -12, -19, -26, -33];
 const BAYS = [12.5, 5.5, -1.5, -8.5, -15.5, -22.5, -29.5];
 const PORTAL_BAYS = new Set([-8.5, -22.5]);
+// the east window bay at z 5.5 is the Real to Reels Studio Alley door
+const ALLEY_Z = 5.5;
+const isPortalBay = (side, bz) => PORTAL_BAYS.has(bz) || (side > 0 && bz === ALLEY_Z);
 const EYE = 1.75;
 const EMB_Y = 2.85;
 
@@ -44,9 +47,10 @@ const audio = createAudio();
 const studio = createStudioOverlay({
   title: JEWELRY.title, back: JEWELRY.back,
   onOpen: () => { app.autoRender = false; keys.clear(); state.glide = null; pointers.clear(); audio.pause(true); },
-  onClose: () => { app.autoRender = true; app.renderNextFrame = true; audio.pause(false); jewelTrig.armed = false; }
+  onClose: () => { app.autoRender = true; app.renderNextFrame = true; audio.pause(false); jewelTrig.armed = false; alleyTrig.armed = false; }
 });
 const jewelTrig = { armed: true };
+const alleyTrig = { armed: true };
 
 // ---------------------------------------------------------------- app
 const canvas = document.getElementById('app');
@@ -255,7 +259,7 @@ for (const side of [-1, 1]) {
   }
   let zCursor = HALL.zMax;
   for (const bz of BAYS) {
-    const isPortal = PORTAL_BAYS.has(bz);
+    const isPortal = isPortalBay(side, bz);
     if (isPortal) continue;
     if (side < 0 && bz === TECHD.z) {
       boxMM(xi, 0, zCursor, xo, wallTop, bz + TECHD.hw, mat.wall, { name: 'wall' });
@@ -277,7 +281,8 @@ for (const side of [-1, 1]) {
   boxMM(xi, 0, zCursor, xo, wallTop, HALL.zMin, mat.wall, { name: 'wall' });
 }
 // portal bays were skipped above; make sure their wall is solid
-for (const side of [-1, 1]) for (const bz of PORTAL_BAYS) {
+for (const side of [-1, 1]) for (const bz of [...PORTAL_BAYS, ALLEY_Z]) {
+  if (!isPortalBay(side, bz)) continue;
   boxMM(side * HALL.halfW, 0, bz + WIN.hw, side * (HALL.halfW + 0.6), wallTop, bz - WIN.hw, mat.wall, { name: 'portalWall' });
 }
 // the Tech Complex doorway: arch fill both faces, saffron frame and a light-blue glow line
@@ -475,21 +480,21 @@ for (const p of PORTALS) {
   addMesh(portalSurface, sm, { parent: root, pos: [0, 0, 0.12], cast: false, name: 'surface' });
   addMesh(portalFrame, mat.saffron, { parent: root, pos: [0, 0, 0.3], name: 'frame' });
   // keystone gem
-  const isJewel = p.id === 'jewelry';
-  const gemMat = std({ diffuse: new pc.Color(0, 0, 0), emissive: isJewel ? hex(PALETTE.saffron) : color, emissiveIntensity: 5, useLighting: false });
+  const isJewel = p.id === 'jewelry', isAlley = p.id === 'studio-alley';
+  const gemMat = std({ diffuse: new pc.Color(0, 0, 0), emissive: isJewel || isAlley ? hex(PALETTE.saffron) : color, emissiveIntensity: 5, useLighting: false });
   addMesh(sphereMesh, gemMat, { parent: root, pos: [0, 7.15 + 0.05, 0.55], scale: [0.2, 0.2, 0.2], cast: false, name: 'gem' });
   // label above
   // the Jewelry Studio door carries a solid royal-blue sign (white letters, saffron glow); the others a glowing label
-  const lc = isJewel ? T.studioSignCanvas(JEWELRY.sign, HIGH ? 1024 : 768, HIGH ? 192 : 144) : T.labelCanvas(p.name.toUpperCase(), colorOf(p.color), HIGH ? 1024 : 512, HIGH ? 192 : 96);
+  const lc = isAlley ? T.marqueeSignCanvas(STUDIO_ALLEY.signTop, STUDIO_ALLEY.sign, HIGH ? 1024 : 768, HIGH ? 288 : 216) : isJewel ? T.studioSignCanvas(JEWELRY.sign, HIGH ? 1024 : 768, HIGH ? 192 : 144) : T.labelCanvas(p.name.toUpperCase(), colorOf(p.color), HIGH ? 1024 : 512, HIGH ? 192 : 96);
   const lt = T.toTexture(device, lc, { name: 'label' });
   const lm = new pc.StandardMaterial();
   lm.diffuse = new pc.Color(0, 0, 0); lm.useLighting = false;
-  lm.emissiveMap = lt; lm.emissive = new pc.Color(1, 1, 1); lm.emissiveIntensity = isJewel ? 1.25 : 3.2;
+  lm.emissiveMap = lt; lm.emissive = new pc.Color(1, 1, 1); lm.emissiveIntensity = isJewel || isAlley ? 1.25 : 3.2;
   lm.opacityMap = lt; lm.opacityMapChannel = 'a';
-  if (isJewel) { lm.blendType = pc.BLEND_NORMAL; lm.alphaTest = 0.02; } else { lm.blendType = pc.BLEND_ADDITIVEALPHA; lm.depthWrite = false; }
+  if (isJewel || isAlley) { lm.blendType = pc.BLEND_NORMAL; lm.alphaTest = 0.02; } else { lm.blendType = pc.BLEND_ADDITIVEALPHA; lm.depthWrite = false; }
   lm.update();
   const signW = isJewel ? 5.4 : 6.2;
-  addMesh(G.quad(device, signW, signW * (lc.height / lc.width)), lm, { parent: root, pos: [0, 8.4, 0.35], cast: false, name: isJewel ? 'studioSign' : 'label' });
+  addMesh(G.quad(device, signW, signW * (lc.height / lc.width)), lm, { parent: root, pos: [0, 8.4, 0.35], cast: false, name: isAlley ? 'alleySign' : isJewel ? 'studioSign' : 'label' });
   // threshold step
   addMesh(boxMesh, mat.saffron, { parent: root, pos: [0, 0.06, 0.9], scale: [4.9, 0.12, 1.3], name: 'step' });
   const lc2 = hex(colorOf(p.color)); lc2.lerp(lc2, new pc.Color(1, 1, 1), 0.35);
@@ -872,6 +877,7 @@ app.root.addChild(mirror);
 const ROOM_MENU = [
   { id: 'hall', label: 'The Great Hall', color: 'saffron' },
   { id: 'jewelry', label: JEWELRY.title, color: 'royal' },
+  { id: 'studio-alley', label: STUDIO_ALLEY.title, color: 'orange' },
   { id: 'corridor', label: 'HQ Corridor', color: 'light' },
   ...OFFICES.flatMap((o) => o.id === 'radio' ? [{ id: o.id, label: o.name, color: o.color }, { id: 'organ', label: ORGAN_ROOM.name, color: ORGAN_ROOM.color }] : [{ id: o.id, label: o.name, color: o.color }]),
   ...CASBAH_ROOMS.map((o) => ({ id: o.id, label: o.name, color: o.color })),
@@ -880,7 +886,8 @@ const ROOM_MENU = [
 const ROOM_VIEW = {
   hall: { pos: [0, EYE, 13.5], look: [0, 7.6, -36] },
   corridor: { pos: [0, EYE, -40.5], look: [0, 3.2, -79] },
-  jewelry: { pos: [HALL.halfW - (innerHeight > innerWidth ? 10.5 : 5.8), EYE, PORTALS.find((p) => p.id === 'jewelry').z], look: [HALL.halfW, 3.6, PORTALS.find((p) => p.id === 'jewelry').z] }
+  jewelry: { pos: [HALL.halfW - (innerHeight > innerWidth ? 10.5 : 5.8), EYE, PORTALS.find((p) => p.id === 'jewelry').z], look: [HALL.halfW, 3.6, PORTALS.find((p) => p.id === 'jewelry').z] },
+  'studio-alley': { pos: [HALL.halfW - (innerHeight > innerWidth ? 10.5 : 5.8), EYE, ALLEY_Z], look: [HALL.halfW, 3.6, ALLEY_Z] }
 };
 for (const o of OFFICES) ROOM_VIEW[o.id] = OFFICE_BY_ID[o.id].view;
 for (const o of CASBAH_ROOMS) ROOM_VIEW[o.id] = OFFICE_BY_ID[o.id].view;
@@ -1077,7 +1084,9 @@ function click(x, y) {
   if (state.mode !== 'free') return;
   const h = castRay(x, y);
   if (!h) return;
-  if (h.kind === 'portal' && h.obj.id === 'jewelry') {
+  if (h.kind === 'portal' && h.obj.id === 'studio-alley') {
+    openAlley(STUDIO_ALLEY.href);
+  } else if (h.kind === 'portal' && h.obj.id === 'jewelry') {
     openJewelry(JEWELRY.href);
   } else if (h.kind === 'jewelpiece') {
     openJewelry(JEWELRY.showcaseHref);
@@ -1124,7 +1133,7 @@ function openOfficeAt(id) {
   if (here) { ui.openOffice(o); return; }
   glideTo(v3(v.pos), v3(v.look), () => ui.openOffice(o));
 }
-ui.onGo((id) => { if (id === 'jewelry') openJewelry(JEWELRY.href); else goRoom(id); });
+ui.onGo((id) => { if (id === 'jewelry') openJewelry(JEWELRY.href); else if (id === 'studio-alley') openAlley(STUDIO_ALLEY.href); else goRoom(id); });
 
 function openJewelry(href = JEWELRY.href) {
   if (state.mode === 'intro') endIntro(true);
@@ -1133,6 +1142,16 @@ function openJewelry(href = JEWELRY.href) {
   const go = () => { audio.blip(1567.98); studio.open(href); };
   if (state.pos.distance(v3(v.pos)) < 0.8 || (currentRoom === 'hall' && state.pos.x > JX - 6.0 && Math.abs(state.pos.z - JZ) < 2.4)) { go(); return; }
   ui.caption(JEWELRY.opening, 1800);
+  glideTo(v3(v.pos), v3(v.look), go);
+}
+// Real to Reels Studio Alley: glide to the east door at z 5.5, then open the studio lot full screen
+function openAlley(href = STUDIO_ALLEY.href) {
+  if (state.mode === 'intro') endIntro(true);
+  ui.close();
+  const v = ROOM_VIEW['studio-alley'];
+  const go = () => { audio.blip(1174.66); studio.open(href, { title: STUDIO_ALLEY.title }); };
+  if (state.pos.distance(v3(v.pos)) < 0.8 || (currentRoom === 'hall' && state.pos.x > HALL.halfW - 6.0 && Math.abs(state.pos.z - ALLEY_Z) < 2.4)) { go(); return; }
+  ui.caption(STUDIO_ALLEY.opening, 1800);
   glideTo(v3(v.pos), v3(v.look), go);
 }
 function openNewsroom() {
@@ -1338,6 +1357,10 @@ app.on('update', (dt) => {
     const inDoor = inHall && state.pos.x > JX - 1.45 && Math.abs(state.pos.z - JZ) < 1.9;
     if (!inDoor && (state.pos.x < JX - 2.4 || Math.abs(state.pos.z - JZ) > 2.6)) jewelTrig.armed = true;
     if (inDoor && jewelTrig.armed && !state.glide && !ui.isOpen()) { jewelTrig.armed = false; openJewelry(JEWELRY.href); }
+    // the Studio Alley door works the same way
+    const inAlley = inHall && state.pos.x > HALL.halfW - 1.45 && Math.abs(state.pos.z - ALLEY_Z) < 1.9;
+    if (!inAlley && (state.pos.x < HALL.halfW - 2.4 || Math.abs(state.pos.z - ALLEY_Z) > 2.6)) alleyTrig.armed = true;
+    if (inAlley && alleyTrig.armed && !state.glide && !ui.isOpen()) { alleyTrig.armed = false; openAlley(STUDIO_ALLEY.href); }
   }
 
   // portals
@@ -1447,9 +1470,10 @@ app.start();
     state.yaw = state.yawT = yp.yaw; state.pitch = state.pitchT = yp.pitch;
     khephra.place(want === 'jewelry' ? [v.pos[0] - 1.2, 2.5, v.pos[2] + 2.6] : [v.pos[0] + 1, 2.2, v.pos[2]]);
     if (want === 'jewelry') { loadJewelPieces(); studio.open(JEWELRY.href); }
+    if (want === 'studio-alley') studio.open(params.get('stage') === '1' ? STUDIO_ALLEY.stageHref : STUDIO_ALLEY.href, { title: STUDIO_ALLEY.title });
   }
 }
 window.__hall = { app, state, ignite, endIntro, pickables, castRay, click, glideTo, ui, PORTALS: portalObjs, tier,
   hq, casbah, organ, hangar, TOUR, intro, khephra, audio, NAV, mood, MOODS, openNewsroom, goRoom, openOfficeAt, greet, startTour, nextStop, endTour, tourState, ROOM_VIEW, camera, room: () => currentRoom,
-  studio, openJewelry, JEWEL, jewelTrig, loadJewelPieces };
+  studio, openJewelry, JEWEL, jewelTrig, loadJewelPieces, openAlley, alleyTrig };
 if (autoplayShots) window.__hall.ready = true;
