@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>SmoknMirrorz Jewelry Studio</title>
   <meta name="theme-color" content="#1f4fd1" />
-  <script type="module" crossorigin src="./assets/index-D0vYTXM3.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B5pw25bl.css">
+  <script type="module" crossorigin src="./assets/index-d5zZ1FC0.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CD2VBfDV.css">
 </head>
 <body>
   <header class="topbar">
     <div class="brand"><span class="mark">◆</span> SmoknMirrorz <b>Jewelry Studio</b></div>
+    <nav class="modes" aria-label="Mode">
+      <button class="mode" data-mode="studio" aria-pressed="true">Studio</button>
+      <button class="mode" data-mode="forge" aria-pressed="false">Forge</button>
+    </nav>
     <div class="top-actions">
       <button id="btnShotTop" class="btn orange">Studio Shot</button>
     </div>
@@ -27,8 +31,10 @@
       </div>
       <div class="loading" id="loading">Loading studio lighting…</div>
       <div class="hint">Drag to orbit · pinch or scroll to zoom</div>
+      <div class="forge-stage" id="forgeStage" hidden><img id="forgeImg" alt="Forge photo of your piece"></div>
     </section>
     <aside class="panel" id="panel"></aside>
+    <aside class="panel forge" id="forgePanel" hidden></aside>
   </main>
   <div class="modal" id="shotModal" hidden>
     <div class="modal-card">
