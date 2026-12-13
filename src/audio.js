@@ -188,6 +188,8 @@ export function createAudio() {
     blip,
     toggle() { if (!started) start(); muted = !muted; applyMute(); emit(); return muted; },
     isMuted: () => muted,
+    // hush the hall while another page (the Jewelry Studio overlay) is open, and bring it back after
+    pause(on) { if (!ctx) return; if (on) ctx.suspend(); else if (!muted && !document.hidden) ctx.resume(); },
     isStarted: () => started,
     onChange(f) { listeners.add(f); f({ muted, started }); },
     debug: () => ({ state: ctx ? ctx.state : 'none', muted, started, room, chimes: chimes.length })

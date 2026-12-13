@@ -1,6 +1,7 @@
 import * as pc from 'playcanvas';
 import { PlanarRenderer } from 'playcanvas/scripts/esm/planar-renderer.mjs';
-import { PALETTE, PORTALS, PLAQUE, HINTS, BRAND, MOTTO_STACK } from './content.js';
+import { PALETTE, PORTALS, PLAQUE, HINTS, BRAND, MOTTO_STACK, JEWELRY } from './content.js';
+import { createStudioOverlay } from './studio-overlay.js';
 import { OFFICES, KHEPHRA, HQ } from './hq-content.js';
 import * as NAV from './nav.js';
 import { buildHQ } from './hq.js';
@@ -36,6 +37,16 @@ const colorOf = (k) => PALETTE[k] || PALETTE.white;
 
 const ui = createUI({ isTouch, hints: HINTS, brand: BRAND, plaque: PLAQUE });
 const audio = createAudio();
+
+// ---------------------------------------------------------------- the Jewelry Studio overlay
+// Walking into the door, clicking it (or a framed piece), the Rooms menu, the tour or ?room=jewelry opens the studio
+// full screen inside the hall. While it is open the hall stops drawing and its sound rests.
+const studio = createStudioOverlay({
+  title: JEWELRY.title, back: JEWELRY.back,
+  onOpen: () => { app.autoRender = false; keys.clear(); state.glide = null; pointers.clear(); audio.pause(true); },
+  onClose: () => { app.autoRender = true; app.renderNextFrame = true; audio.pause(false); jewelTrig.armed = false; }
+});
+const jewelTrig = { armed: true };
 
 // ---------------------------------------------------------------- app
 const canvas = document.getElementById('app');
@@ -464,17 +475,21 @@ for (const p of PORTALS) {
   addMesh(portalSurface, sm, { parent: root, pos: [0, 0, 0.12], cast: false, name: 'surface' });
   addMesh(portalFrame, mat.saffron, { parent: root, pos: [0, 0, 0.3], name: 'frame' });
   // keystone gem
-  const gemMat = std({ diffuse: new pc.Color(0, 0, 0), emissive: color, emissiveIntensity: 5, useLighting: false });
+  const isJewel = p.id === 'jewelry';
+  const gemMat = std({ diffuse: new pc.Color(0, 0, 0), emissive: isJewel ? hex(PALETTE.saffron) : color, emissiveIntensity: 5, useLighting: false });
   addMesh(sphereMesh, gemMat, { parent: root, pos: [0, 7.15 + 0.05, 0.55], scale: [0.2, 0.2, 0.2], cast: false, name: 'gem' });
   // label above
-  const lc = T.labelCanvas(p.name.toUpperCase(), colorOf(p.color), HIGH ? 1024 : 512, HIGH ? 192 : 96);
+  // the Jewelry Studio door carries a solid royal-blue sign (white letters, saffron glow); the others a glowing label
+  const lc = isJewel ? T.studioSignCanvas(JEWELRY.sign, HIGH ? 1024 : 768, HIGH ? 192 : 144) : T.labelCanvas(p.name.toUpperCase(), colorOf(p.color), HIGH ? 1024 : 512, HIGH ? 192 : 96);
   const lt = T.toTexture(device, lc, { name: 'label' });
   const lm = new pc.StandardMaterial();
   lm.diffuse = new pc.Color(0, 0, 0); lm.useLighting = false;
-  lm.emissiveMap = lt; lm.emissive = new pc.Color(1, 1, 1); lm.emissiveIntensity = 3.2;
-  lm.opacityMap = lt; lm.opacityMapChannel = 'a'; lm.blendType = pc.BLEND_ADDITIVEALPHA; lm.depthWrite = false;
+  lm.emissiveMap = lt; lm.emissive = new pc.Color(1, 1, 1); lm.emissiveIntensity = isJewel ? 1.25 : 3.2;
+  lm.opacityMap = lt; lm.opacityMapChannel = 'a';
+  if (isJewel) { lm.blendType = pc.BLEND_NORMAL; lm.alphaTest = 0.02; } else { lm.blendType = pc.BLEND_ADDITIVEALPHA; lm.depthWrite = false; }
   lm.update();
-  addMesh(G.quad(device, 6.2, 6.2 * (lc.height / lc.width)), lm, { parent: root, pos: [0, 8.4, 0.35], cast: false, name: 'label' });
+  const signW = isJewel ? 5.4 : 6.2;
+  addMesh(G.quad(device, signW, signW * (lc.height / lc.width)), lm, { parent: root, pos: [0, 8.4, 0.35], cast: false, name: isJewel ? 'studioSign' : 'label' });
   // threshold step
   addMesh(boxMesh, mat.saffron, { parent: root, pos: [0, 0.06, 0.9], scale: [4.9, 0.12, 1.3], name: 'step' });
   const lc2 = hex(colorOf(p.color)); lc2.lerp(lc2, new pc.Color(1, 1, 1), 0.35);
@@ -491,6 +506,101 @@ function aabbMM(x0, y0, z0, x1, y1, z1) {
   return new pc.BoundingBox(c, h);
 }
 pickables.push({ kind: 'motto', aabb: aabbMM(-bannerW / 2, bannerY - bannerH / 2, bannerZ - 0.3, bannerW / 2, bannerY + bannerH / 2, bannerZ + 0.5) });
+
+// ---------------------------------------------------------------- Jewelry Studio door: three Forge pieces framed beside it
+// Two freestanding gallery stands flank the door, turned toward the approach; the third piece crowns the wall above the sign.
+// Pictures are the studio's own showcase WebPs (same-origin, relative paths) and load only when the visitor nears the door.
+const JDOOR = PORTALS.find((p) => p.id === 'jewelry');
+const JX = HALL.halfW, JZ = JDOOR.z;
+const JEWEL = { stands: [], crest: null, pieces: [], loaded: false, pending: 0, failed: 0, near: false };
+{
+  const [brooch, pendant, bracelet] = JEWELRY.pieces;
+  const backMat = std({ diffuse: hex(PALETTE.royal), gloss: 0.55 });
+  const whiteMat = std({ diffuse: hex(PALETTE.white), gloss: 0.6 });
+  function pictureMat() {
+    const m = new pc.StandardMaterial();
+    m.useMetalness = true; m.metalness = 0; m.gloss = 0.25;
+    m.diffuse = new pc.Color(0.06, 0.1, 0.3); m.emissive = new pc.Color(0, 0, 0); m.emissiveIntensity = 0;
+    m.update(); return m;
+  }
+  function plateMat(title) {
+    const c = T.piecePlateCanvas(title, HIGH ? 512 : 384, HIGH ? 96 : 72);
+    const t = T.toTexture(device, c, { name: 'plate' });
+    const m = std({ diffuse: new pc.Color(0, 0, 0), emissiveMap: t, emissive: new pc.Color(1, 1, 1), emissiveIntensity: 0.95, useLighting: false });
+    return { m, aspect: c.height / c.width };
+  }
+  // a framed piece in root-local space, facing +z: royal-blue mat, saffron frame, white title plate below
+  function framed(root, item, w, plate = true) {
+    const h = w * item.h / item.w, bw = 0.08, matW = 0.1;
+    addMesh(boxMesh, backMat, { parent: root, pos: [0, 0, 0.02], scale: [w + matW * 2 + bw * 2, h + matW * 2 + bw * 2, 0.04], name: 'pieceMat' });
+    addMesh(G.mergedBoxes(device, [
+      { c: [0, h / 2 + matW + bw / 2, 0.06], s: [w + matW * 2 + bw * 2, bw, 0.07] }, { c: [0, -h / 2 - matW - bw / 2, 0.06], s: [w + matW * 2 + bw * 2, bw, 0.07] },
+      { c: [-w / 2 - matW - bw / 2, 0, 0.06], s: [bw, h + matW * 2, 0.07] }, { c: [w / 2 + matW + bw / 2, 0, 0.06], s: [bw, h + matW * 2, 0.07] }
+    ]), mat.saffron, { parent: root, name: 'pieceFrame' });
+    const pm = pictureMat();
+    addMesh(G.quad(device, w, h), pm, { parent: root, pos: [0, 0, 0.045], cast: false, name: 'piece' });
+    if (plate) {
+      const { m, aspect } = plateMat(item.title);
+      const pw = Math.min(w + 0.25, 1.5);
+      addMesh(G.quad(device, pw, pw * aspect), m, { parent: root, pos: [0, -h / 2 - matW - bw - 0.04 - pw * aspect / 2, 0.05], cast: false, name: 'piecePlate' });
+    }
+    JEWEL.pieces.push({ item, m: pm, fade: -1 });
+    return { w: w + matW * 2 + bw * 2, h: h + matW * 2 + bw * 2 };
+  }
+  // freestanding stands: white marble base, saffron post, the framed piece at eye level
+  const standAt = [
+    { item: brooch, x: JX - 1.45, z: JZ - 3.15 },
+    { item: bracelet, x: JX - 1.45, z: JZ + 3.15 }
+  ];
+  for (const sd of standAt) {
+    const root = new pc.Entity('jewel-stand-' + sd.item.id);
+    root.setPosition(sd.x, 0, sd.z);
+    // face the approach to the door, a little inside the nave
+    const yaw = Math.atan2(JX - 7.5 - sd.x, (JZ + (sd.z - JZ) * 0.35) - sd.z) * pc.math.RAD_TO_DEG;
+    root.setEulerAngles(0, yaw, 0);
+    app.root.addChild(root);
+    addMesh(boxMesh, mat.marble, { parent: root, pos: [0, 0.09, 0], scale: [1.0, 0.18, 0.6], name: 'standBase' });
+    addMesh(boxMesh, mat.saffron, { parent: root, pos: [0, 0.2, 0], scale: [1.04, 0.04, 0.64], name: 'standBaseTrim' });
+    addMesh(boxMesh, mat.saffron, { parent: root, pos: [0, 0.75, -0.06], scale: [0.09, 1.2, 0.09], name: 'standPost' });
+    const fr = new pc.Entity('jewel-frame'); fr.setLocalPosition(0, 2.2, 0); fr.setLocalEulerAngles(-4, 0, 0); root.addChild(fr);
+    const size = framed(fr, sd.item, 1.25);
+    omni([sd.x + Math.sin(yaw * pc.math.DEG_TO_RAD) * 1.1, 2.6, sd.z + Math.cos(yaw * pc.math.DEG_TO_RAD) * 1.1], '#FFF2D8', HIGH ? 0.5 : 0.42, 3.0);
+    JEWEL.stands.push({ id: sd.item.id, x: sd.x, z: sd.z, yaw, root });
+    const hw = 0.75;
+    pickables.push({ kind: 'jewelpiece', obj: sd.item, aabb: aabbMM(sd.x - hw, 0.9, sd.z - hw, sd.x + hw, 2.2 + size.h / 2 + 0.1, sd.z + hw) });
+  }
+  // the crest: the tassel pendant above the sign, on the wall
+  {
+    const root = new pc.Entity('jewel-crest');
+    root.setPosition(JX - 0.04, 11.0, JZ);
+    root.setEulerAngles(0, -90, 0);
+    app.root.addChild(root);
+    const size = framed(root, pendant, 1.55, false);
+    omni([JX - 1.6, 11.0, JZ], '#FFF2D8', HIGH ? 0.7 : 0.55, 4.0);
+    JEWEL.crest = { root, y: 11.0, size };
+    pickables.push({ kind: 'jewelpiece', obj: pendant, aabb: aabbMM(JX - 0.4, 11.0 - size.h / 2, JZ - size.w / 2, JX, 11.0 + size.h / 2, JZ + size.w / 2) });
+  }
+}
+function loadJewelPieces() {
+  if (JEWEL.loaded) return;
+  JEWEL.loaded = true;
+  for (const pz of JEWEL.pieces) {
+    JEWEL.pending++;
+    const img = new Image();
+    img.decoding = 'async';
+    img.onload = () => {
+      JEWEL.pending--;
+      const tex = new pc.Texture(device, { name: 'jewel', width: img.naturalWidth, height: img.naturalHeight, format: pc.PIXELFORMAT_SRGBA8,
+        mipmaps: true, minFilter: pc.FILTER_LINEAR_MIPMAP_LINEAR, magFilter: pc.FILTER_LINEAR,
+        addressU: pc.ADDRESS_CLAMP_TO_EDGE, addressV: pc.ADDRESS_CLAMP_TO_EDGE, anisotropy: HIGH ? 8 : 4 });
+      tex.setSource(img);
+      pz.m.diffuseMap = tex; pz.m.emissiveMap = tex; pz.m.emissive = new pc.Color(1, 1, 1); pz.m.update();
+      pz.fade = 0;
+    };
+    img.onerror = () => { JEWEL.pending--; JEWEL.failed++; console.warn('jewelry piece did not load', pz.item.src); };
+    img.src = pz.item.src;
+  }
+}
 
 // ---------------------------------------------------------------- founder plaque
 const PLAQ = { x: 3.4, z: 10.2 };
@@ -761,6 +871,7 @@ app.root.addChild(mirror);
 // ---------------------------------------------------------------- room menu
 const ROOM_MENU = [
   { id: 'hall', label: 'The Great Hall', color: 'saffron' },
+  { id: 'jewelry', label: JEWELRY.title, color: 'royal' },
   { id: 'corridor', label: 'HQ Corridor', color: 'light' },
   ...OFFICES.flatMap((o) => o.id === 'radio' ? [{ id: o.id, label: o.name, color: o.color }, { id: 'organ', label: ORGAN_ROOM.name, color: ORGAN_ROOM.color }] : [{ id: o.id, label: o.name, color: o.color }]),
   ...CASBAH_ROOMS.map((o) => ({ id: o.id, label: o.name, color: o.color })),
@@ -768,7 +879,8 @@ const ROOM_MENU = [
 ];
 const ROOM_VIEW = {
   hall: { pos: [0, EYE, 13.5], look: [0, 7.6, -36] },
-  corridor: { pos: [0, EYE, -40.5], look: [0, 3.2, -79] }
+  corridor: { pos: [0, EYE, -40.5], look: [0, 3.2, -79] },
+  jewelry: { pos: [HALL.halfW - (innerHeight > innerWidth ? 10.5 : 5.8), EYE, PORTALS.find((p) => p.id === 'jewelry').z], look: [HALL.halfW, 3.6, PORTALS.find((p) => p.id === 'jewelry').z] }
 };
 for (const o of OFFICES) ROOM_VIEW[o.id] = OFFICE_BY_ID[o.id].view;
 for (const o of CASBAH_ROOMS) ROOM_VIEW[o.id] = OFFICE_BY_ID[o.id].view;
@@ -842,6 +954,7 @@ function ignite() {
 // ---------------------------------------------------------------- input
 const keys = new Set();
 window.addEventListener('keydown', (e) => {
+  if (studio.isOpen()) return; // the overlay handles its own keys (Escape closes it)
   if (intro.active) { intro.skip(); return; }
   if (ui.isOpen()) { if (e.key === 'Escape') ui.close(); return; }
   if (e.key === 'Escape') { if (ui.roomsOpen()) { ui.closeRooms(); return; } if (ui.tourOpen()) { if (tourState.on) endTour(); else ui.hush(); return; } }
@@ -908,6 +1021,7 @@ function collide(p) {
     for (const c of columns) pushOut(p, c.x, c.z, 1.35);
     pushOut(p, PLAQ.x, PLAQ.z, 1.0);
     pushOut(p, 0, HALL.sealZ, 3.3);
+    for (const st of JEWEL.stands) pushOut(p, st.x, st.z, 0.8);
   } else {
     for (const b of hq.obstacles) pushOutBox(p, b);
   }
@@ -963,7 +1077,11 @@ function click(x, y) {
   if (state.mode !== 'free') return;
   const h = castRay(x, y);
   if (!h) return;
-  if (h.kind === 'portal') {
+  if (h.kind === 'portal' && h.obj.id === 'jewelry') {
+    openJewelry(JEWELRY.href);
+  } else if (h.kind === 'jewelpiece') {
+    openJewelry(JEWELRY.showcaseHref);
+  } else if (h.kind === 'portal') {
     const o = h.obj;
     const target = new pc.Vec3(o.side * (HALL.halfW - 4.6), EYE, o.z);
     glideTo(target, new pc.Vec3(o.side * HALL.halfW, 3.6, o.z), () => ui.openPortal(o));
@@ -1006,7 +1124,17 @@ function openOfficeAt(id) {
   if (here) { ui.openOffice(o); return; }
   glideTo(v3(v.pos), v3(v.look), () => ui.openOffice(o));
 }
-ui.onGo((id) => goRoom(id));
+ui.onGo((id) => { if (id === 'jewelry') openJewelry(JEWELRY.href); else goRoom(id); });
+
+function openJewelry(href = JEWELRY.href) {
+  if (state.mode === 'intro') endIntro(true);
+  ui.close();
+  const v = ROOM_VIEW.jewelry;
+  const go = () => { audio.blip(1567.98); studio.open(href); };
+  if (state.pos.distance(v3(v.pos)) < 0.8 || (currentRoom === 'hall' && state.pos.x > JX - 6.0 && Math.abs(state.pos.z - JZ) < 2.4)) { go(); return; }
+  ui.caption(JEWELRY.opening, 1800);
+  glideTo(v3(v.pos), v3(v.look), go);
+}
 function openNewsroom() {
   const o = OFFICE_BY_ID.radio;
   const go = () => { ui.caption('Opening the Dirttt Nap News desk', 2000); audio.blip(987.77); setTimeout(() => { location.href = o.newsroomHref; }, 650); };
@@ -1016,7 +1144,9 @@ function openNewsroom() {
 ui.onAction((href) => { if (href.includes('newsroom')) { ui.close(); openNewsroom(); } });
 
 // ---------------------------------------------------------------- Khephra's tour
-const TOUR = ['corridor', ...OFFICES.flatMap((o) => o.id === 'radio' ? ['radio', 'organ'] : [o.id]), ...CASBAH_ROOMS.map((o) => o.id), 'hangar'];
+const TOUR = ['corridor', ...OFFICES.flatMap((o) => o.id === 'radio' ? ['radio', 'organ'] : [o.id]), ...CASBAH_ROOMS.map((o) => o.id), 'jewelry', 'hangar'];
+// the Jewelry Studio stop: Khephra hovers by the door; "Open the studio" opens the overlay
+const JEWEL_STOP = { id: 'jewelry', name: JEWELRY.title, khephra: [JX - 3.2, 2.7, JZ + 1.6], tour: JEWELRY.tour, jewelry: true };
 const tourState = { on: false, i: -1 };
 function greet() {
   ui.say({ line: KHEPHRA.greet, yes: KHEPHRA.yes, no: KHEPHRA.no, onYes: () => startTour(), onNo: () => { ui.hush(); } });
@@ -1032,7 +1162,7 @@ function nextStop() {
   tourState.i++;
   if (tourState.i >= TOUR.length) { endTour(); return; }
   const id = TOUR[tourState.i];
-  const o = OFFICE_BY_ID[id];
+  const o = id === 'jewelry' ? JEWEL_STOP : OFFICE_BY_ID[id];
   const view = ROOM_VIEW[id];
   const spot = o ? o.khephra : [0, 2.6, -44];
   const step = `${tourState.i + 1} of ${TOUR.length}`;
@@ -1047,7 +1177,7 @@ function nextStop() {
     const last = tourState.i === TOUR.length - 1;
     ui.say({
       line, step,
-      read: o ? 'Read this room' : null, onRead: () => { ui.hush(); openOfficeAt(id); },
+      read: o ? (o.jewelry ? JEWELRY.read : 'Read this room') : null, onRead: () => { if (o && o.jewelry) { openJewelry(JEWELRY.href); return; } ui.hush(); openOfficeAt(id); },
       yes: last ? null : 'Next room', onYes: () => nextStop(),
       no: 'End tour', onNo: () => endTour()
     });
@@ -1112,6 +1242,8 @@ const tmpQ = new pc.Quat();
 let first = true, frames = 0, perfAcc = 0, perfN = 0, downgraded = false;
 app.on('update', (dt) => {
   dt = Math.min(dt, 0.05);
+  // the Jewelry Studio overlay is open: the hall holds still and draws nothing until it closes
+  if (studio.isOpen()) { frames++; if (first && frames > 2) { first = false; ui.ready(); } return; }
   state.time += dt;
   const t = state.time;
 
@@ -1182,6 +1314,7 @@ app.on('update', (dt) => {
     }
   }
 
+  const cpEarly = camera.getPosition();
   // emblem
   ringA.setLocalEulerAngles(t * 9, t * 14, 0);
   ringB.setLocalEulerAngles(0, t * -22, t * 11);
@@ -1193,6 +1326,19 @@ app.on('update', (dt) => {
   emblemLight.light.intensity = 1.0 + pulse * 0.3;
   beamMat.setParameter('uTime', t);
   shaftMat.setParameter('uTime', t);
+
+  // Jewelry Studio door: load the framed pieces when the visitor nears it, fade them in, and open the studio on walking in
+  {
+    const inHall = state.mode === 'free' && NAV.roomAt(state.pos.x, state.pos.z) === 'hall';
+    if (!JEWEL.loaded && inHall && Math.hypot(cpEarly.x - (JX - 2), cpEarly.z - JZ) < 17) loadJewelPieces();
+    for (const pz of JEWEL.pieces) if (pz.fade >= 0 && pz.fade < 1) {
+      pz.fade = Math.min(1, pz.fade + dt / 0.8); const k = pz.fade * pz.fade * (3 - 2 * pz.fade);
+      pz.m.diffuse = new pc.Color(0.06 + 0.94 * k, 0.1 + 0.9 * k, 0.3 + 0.7 * k); pz.m.emissiveIntensity = 0.3 * k; pz.m.update();
+    }
+    const inDoor = inHall && state.pos.x > JX - 1.45 && Math.abs(state.pos.z - JZ) < 1.9;
+    if (!inDoor && (state.pos.x < JX - 2.4 || Math.abs(state.pos.z - JZ) > 2.6)) jewelTrig.armed = true;
+    if (inDoor && jewelTrig.armed && !state.glide && !ui.isOpen()) { jewelTrig.armed = false; openJewelry(JEWELRY.href); }
+  }
 
   // portals
   for (const o of portalObjs) {
@@ -1299,9 +1445,11 @@ app.start();
     state.pos.set(...v.pos);
     const yp = yawPitchFrom(v3(v.pos), v3(v.look));
     state.yaw = state.yawT = yp.yaw; state.pitch = state.pitchT = yp.pitch;
-    khephra.place([v.pos[0] + 1, 2.2, v.pos[2]]);
+    khephra.place(want === 'jewelry' ? [v.pos[0] - 1.2, 2.5, v.pos[2] + 2.6] : [v.pos[0] + 1, 2.2, v.pos[2]]);
+    if (want === 'jewelry') { loadJewelPieces(); studio.open(JEWELRY.href); }
   }
 }
 window.__hall = { app, state, ignite, endIntro, pickables, castRay, click, glideTo, ui, PORTALS: portalObjs, tier,
-  hq, casbah, organ, hangar, TOUR, intro, khephra, audio, NAV, mood, MOODS, openNewsroom, goRoom, openOfficeAt, greet, startTour, nextStop, endTour, tourState, ROOM_VIEW, camera, room: () => currentRoom };
+  hq, casbah, organ, hangar, TOUR, intro, khephra, audio, NAV, mood, MOODS, openNewsroom, goRoom, openOfficeAt, greet, startTour, nextStop, endTour, tourState, ROOM_VIEW, camera, room: () => currentRoom,
+  studio, openJewelry, JEWEL, jewelTrig, loadJewelPieces };
 if (autoplayShots) window.__hall.ready = true;

@@ -68,16 +68,37 @@ export const PORTALS = [
   {
     id: 'jewelry',
     name: 'Jewelry Studio',
-    color: 'green',
+    color: 'royal',
     side: 1,
     z: -22.5,
     kicker: 'Design, try on, own the story',
-    body: 'A bench where you sketch a piece, try it on and wear the tale it tells. The stones are still being cut and the mirrors polished to tell the truth.',
-    status: 'Being set'
+    body: 'A bench where you sketch a piece, try it on and wear the tale it tells. Walk through the door and the studio opens around you.',
+    status: 'Open',
+    href: 'jewelry-studio/'
   }
 ];
 
 export const HINTS = {
   desktop: 'Drag to look \u00b7 WASD or arrows to walk \u00b7 Click the floor to glide \u00b7 Click a glowing door or Khephra',
   touch: 'Drag to look \u00b7 Pinch to walk \u00b7 Tap the floor to glide \u00b7 Tap a glowing door or Khephra'
+};
+
+// The Jewelry Studio door (east wall, z -22.5): opens the studio in a full-screen overlay inside the hall.
+// Paths are relative to the hall's page; on GitHub Pages the studio lives at great-hall/jewelry-studio/.
+export const JEWELRY = {
+  sign: 'JEWELRY STUDIO',
+  href: 'jewelry-studio/',
+  showcaseHref: 'jewelry-studio/#showcase',
+  title: 'Jewelry Studio',
+  back: 'Back to the Hall',
+  opening: 'The Jewelry Studio opens',
+  tour: 'The Jewelry Studio, where metal learns its manners and every stone keeps a secret worth wearing. Three pieces from the Forge stand watch at the door.',
+  read: 'Open the studio',
+  credit: 'From the Forge, Marshall Robertson\u2019s Jewelry Studio.',
+  // three Forge pieces, framed beside the door (files already live in the studio's showcase folder)
+  pieces: [
+    { id: 'forge-03', title: 'Winged Brooch with Pearl Drop', w: 644, h: 800, src: 'jewelry-studio/showcase/03-winged-brooch-pearl-drop-photo-800.webp' },
+    { id: 'forge-07', title: 'Tassel Pendant', w: 644, h: 800, src: 'jewelry-studio/showcase/07-tassel-pendant-photo-800.webp' },
+    { id: 'forge-08', title: 'Coral and Silver Panel Bracelet', w: 644, h: 800, src: 'jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo-800.webp' }
+  ]
 };

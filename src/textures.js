@@ -481,3 +481,50 @@ export function roseCanvas(size) {
   for (const r of [0.25, 0.82, 0.985]) { ctx.beginPath(); ctx.arc(cx, cx, R * r, 0, Math.PI * 2); ctx.stroke(); }
   return c;
 }
+
+// Jewelry Studio door sign: a royal-blue board with rounded ends, white lettering with a saffron glow,
+// and a saffron diamond at each end. No border lines. Alpha outside the board.
+export function studioSignCanvas(text, w = 1024, h = 192) {
+  const c = makeCanvas(w, h);
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, w, h);
+  const r = h * 0.5;
+  const g = ctx.createLinearGradient(0, 0, 0, h);
+  g.addColorStop(0, '#2B5DEB'); g.addColorStop(0.55, PALETTE.royal); g.addColorStop(1, '#1843C2');
+  ctx.fillStyle = g;
+  ctx.beginPath();
+  ctx.moveTo(r, 0); ctx.lineTo(w - r, 0); ctx.arc(w - r, r, r, -Math.PI / 2, Math.PI / 2); ctx.lineTo(r, h); ctx.arc(r, r, r, Math.PI / 2, Math.PI * 1.5);
+  ctx.closePath(); ctx.fill();
+  // soft top sheen
+  const s = ctx.createLinearGradient(0, 0, 0, h * 0.5);
+  s.addColorStop(0, 'rgba(255,255,255,0.18)'); s.addColorStop(1, 'rgba(255,255,255,0)');
+  ctx.fillStyle = s; ctx.fill();
+  // saffron diamonds
+  const dia = (x) => { const d = h * 0.17; ctx.beginPath(); ctx.moveTo(x, h / 2 - d); ctx.lineTo(x + d * 0.75, h / 2); ctx.lineTo(x, h / 2 + d); ctx.lineTo(x - d * 0.75, h / 2); ctx.closePath(); ctx.fill(); };
+  ctx.shadowColor = PALETTE.saffron; ctx.shadowBlur = h * 0.12; ctx.fillStyle = PALETTE.saffron;
+  dia(h * 0.62); dia(w - h * 0.62);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  let fs = Math.round(h * 0.46);
+  ctx.font = `600 ${fs}px ${SERIF}`;
+  const room = w - h * 1.9;
+  const tw = ctx.measureText(text).width;
+  if (tw > room) { fs = Math.floor(fs * room / tw); ctx.font = `600 ${fs}px ${SERIF}`; }
+  ctx.shadowColor = PALETTE.saffron; ctx.shadowBlur = h * 0.14;
+  ctx.fillStyle = '#FFFFFF'; ctx.fillText(text, w / 2, h * 0.53);
+  ctx.shadowBlur = 0; ctx.fillText(text, w / 2, h * 0.53);
+  return c;
+}
+
+// Small white title plate for a framed piece: royal-blue serif title on white, saffron dot.
+export function piecePlateCanvas(title, w = 512, h = 96) {
+  const c = makeCanvas(w, h);
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = PALETTE.white; ctx.fillRect(0, 0, w, h);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  let fs = Math.round(h * 0.36);
+  ctx.font = `600 ${fs}px ${SERIF}`;
+  const tw = ctx.measureText(title).width;
+  if (tw > w * 0.86) { fs = Math.floor(fs * (w * 0.86) / tw); ctx.font = `600 ${fs}px ${SERIF}`; }
+  ctx.fillStyle = PALETTE.royalDeep; ctx.fillText(title, w / 2, h * 0.54);
+  return c;
+}
