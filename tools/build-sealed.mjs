@@ -8,7 +8,8 @@ import sharp from 'sharp';
 sharp.concurrency(1);
 const deployment = '4a7c9bd1befa21622f47fbff24abc762b165dada';
 const root = path.resolve('dist-sealed');
-execFileSync('npm', ['run', 'build'], { stdio: 'inherit' });
+// A globally configured hybrid origin must never leak into the sealed edition.
+execFileSync('npm', ['run', 'build'], { stdio: 'inherit', env: { ...process.env, GH_MEDIA_ORIGIN: '' } });
 await fs.rm(root, { recursive: true, force: true });
 await fs.cp('dist', root, { recursive: true });
 const tmp = await fs.mkdtemp(path.join(os.tmpdir(), 'great-hall-sealed-'));
