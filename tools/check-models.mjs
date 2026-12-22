@@ -1,0 +1,5 @@
+import {chromium} from 'playwright';import fs from 'node:fs/promises';
+await fs.mkdir('shots',{recursive:true});
+const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||chromium.executablePath(),args:['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});const p=await b.newPage({viewport:{width:800,height:800}});const result=[];for(const file of ['G04-iris.glb','G14-owl-of-the-castles.glb','G20-mosaic-lady.glb'])for(const edition of ['.baseline-site','dist-sealed']){const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:4173/tools/fixtures/model-compare.html?'+new URLSearchParams({edition,file}));await p.waitForFunction(()=>window.comparisonReady,null,{timeout:120000,polling:200});await p.screenshot({path:'shots/'+edition.replace('.','')+'-'+file+'.png',timeout:120000});result.push({file,edition,errors,state:await p.evaluate(()=>window.comparisonReady)});console.log(edition,file,errors);}await b.close();await fs.writeFile('docs/size-audit/model-browser-check.json',JSON.stringify(result,null,2)+'\n');
+
+if(result.some(r=>r.errors.length))process.exitCode=1;

@@ -35,11 +35,17 @@ The origin must end in `/`, expose the full edition's exact paths, and permit CO
 
 ```sh
 # Reference must be an extracted copy of the pinned gh-pages tree.
+mkdir -p .baseline-site
+curl -fL https://codeload.github.com/smoknmirrorz2019-sudo/great-hall/tar.gz/4a7c9bd1befa21622f47fbff24abc762b165dada -o /tmp/great-hall-reference.tar.gz
+tar xzf /tmp/great-hall-reference.tar.gz -C .baseline-site --strip-components=1
 node tools/check-sealed.mjs .baseline-site dist-sealed
 npx playwright install chromium
 python3 -m http.server 4173 --bind 127.0.0.1
 # In a second terminal; CHROMIUM_PATH can select a system Chromium.
+node tools/check-routes.mjs .baseline-site before
 node tools/check-routes.mjs dist-sealed after
+node tools/check-route-results.mjs
+node tools/check-models.mjs
 ```
 
 The structural check decodes optimized textures, compares all geometry buffers and scene/material definitions, and checks artwork dimensions and animated frame metadata. The browser check exercises room deep links and records requested raw local file bytes and screenshots. Raw room requests overlap; do not sum them into an upload budget. Static per-wing allocation is in `docs/size-audit/rooms.json` and sums exactly to the package total. Normal Web2 builds still use `npm run build`; they do not fetch Jewelry Studio or apply packaging changes.

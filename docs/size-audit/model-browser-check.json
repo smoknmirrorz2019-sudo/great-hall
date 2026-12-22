@@ -1,0 +1,80 @@
+[
+  {
+    "file": "G04-iris.glb",
+    "edition": ".baseline-site",
+    "errors": [],
+    "state": {
+      "bounds": [
+        0.31002586845023505,
+        1.1659152228063383,
+        0.2903492243035337
+      ],
+      "meshes": 1
+    }
+  },
+  {
+    "file": "G04-iris.glb",
+    "edition": "dist-sealed",
+    "errors": [],
+    "state": {
+      "bounds": [
+        0.31002586845023505,
+        1.1659152228063383,
+        0.2903492243035337
+      ],
+      "meshes": 1
+    }
+  },
+  {
+    "file": "G14-owl-of-the-castles.glb",
+    "edition": ".baseline-site",
+    "errors": [],
+    "state": {
+      "bounds": [
+        0.7193996097605909,
+        1.137782146517572,
+        0.11903201857250129
+      ],
+      "meshes": 1
+    }
+  },
+  {
+    "file": "G14-owl-of-the-castles.glb",
+    "edition": "dist-sealed",
+    "errors": [],
+    "state": {
+      "bounds": [
+        0.7193996097605909,
+        1.137782146517572,
+        0.11903201857250129
+      ],
+      "meshes": 1
+    }
+  },
+  {
+    "file": "G20-mosaic-lady.glb",
+    "edition": ".baseline-site",
+    "errors": [],
+    "state": {
+      "bounds": [
+        0.5318488247422989,
+        1.094048151129062,
+        0.1016354059589102
+      ],
+      "meshes": 1
+    }
+  },
+  {
+    "file": "G20-mosaic-lady.glb",
+    "edition": "dist-sealed",
+    "errors": [],
+    "state": {
+      "bounds": [
+        0.5318488247422989,
+        1.094048151129062,
+        0.1016354059589102
+      ],
+      "meshes": 1
+    }
+  }
+]

@@ -1,6 +1,6 @@
 # Great Hall: IPFS upload size report
 
-Checked 2026-12-22 (UTC). Branch: `comma/1234432000`. Base: `main`. PR: PR_URL_PENDING.
+Checked 2026-12-22 (UTC). Branch: `comma/1234432000`. Base: `main`. PR: https://github.com/smoknmirrorz2019-sudo/great-hall/pull/1.
 
 ## Recommendation for Marshall
 
@@ -97,7 +97,7 @@ These are **exclusive physical asset groups**, not standalone sites or cold-load
 | Radio Studio | 1,423,874 | 1,232,498 |
 | HQ art (shared offices) | 1,452,382 | 1,262,312 |
 
-Hall, corridor, dynasty, terminal and tokenlab use the shared engine/procedural geometry plus shared HQ art as they approach it; they do not have separate large on-disk media trees. `newsroom/` and `studio-alley/` are real entry routes, and the hall also supports `?room=...` deep links. Exact cold-route request measurements and their settings appear in the verification section when the browser run is complete.
+Hall, corridor, dynasty, terminal and tokenlab use the shared engine/procedural geometry plus shared HQ art as they approach it; they do not have separate large on-disk media trees. `newsroom/` and `studio-alley/` are real entry routes, and the hall also supports `?room=...` deep links. Exact cold-route request measurements and their settings appear in the verification section.
 
 ## Stack and existing optimizations
 
@@ -119,7 +119,41 @@ Per-file originals, optimized sizes and encoder settings are saved in `docs/size
 
 ## Verification and limits
 
-VALIDATION_PENDING
+- Production Vite build, complete sealed build and hybrid build succeeded. Full inventories were measured from the generated directories.
+- Structural/media checks passed for **63 GLBs, 214 WebP files and 15 animations**. All geometry, material/scene definitions and normal-map bytes remain intact; every optimized texture decodes, and artwork/animation dimensions and timing match the reference.
+- **32 cold-route visits** (16 routes × before/after) completed with **zero missing local assets or uncaught JavaScript errors**. Both editions loaded **all 57 Hangar vehicles** with zero fleet failures and displayed **all 15 Organ Loft animations**. Hall entry fetched no fleet, organ-loop or jewelry-case media, confirming the existing deferral behavior.
+- Requested bytes below are unique raw local files per visit, including subframes, with a new browser context per route. Intros are disabled; `q=low` is used except `q=high` for the Organ Loft. The headless runner pauses continuous hall rendering after initialization while assets settle, then renders a screenshot. These are reproducible scenario measurements, not whole-site upload budgets, exhaustive interaction coverage, or HTTP-compressed transfer totals. Visiting a painting/case can request more than a cold-room entry. The isolated jewelry checks below explicitly exercise the large models beyond the default room view.
+- The **three largest jewelry GLBs** (Iris, Owl of the Castles, Mosaic Lady) were rendered before/after in an isolated Three.js viewer under identical HDR lighting, with matching bounds and no page errors. Visual inspection of the 800px Iris comparison shows closely matching shape, color and detail. This is a focused texture/model comparison, not a claim that every UI action was exhaustively tested.
+- Three full-resolution art samples measured SSIM **0.995274** (Casbah panorama), **0.985568** (Founder hero), and **0.988683** (Velvet Note). These sample metrics support the fidelity check but do not prove perceptual identity across all imagery.
+- All **156 remote media paths** referenced by the default hybrid’s hall code returned **HTTP 200** with `Access-Control-Allow-Origin: *` on 2026-12-22. Separately opened the hybrid lot and Stage 1 in the browser, opened Set tools and added a Box successfully. The custom IPFS-gateway hybrid remains untested.
+- `shots/online-hybrid.zip` is an optional delivery artifact: **1,073,858 bytes compressed**, **3,759,609 bytes extracted**, with `index.html` at its root. Its external dependency is intentional. ZIP integrity was checked; its compressed size must not be substituted for an extracted-directory quota.
+- **Unstoppable’s authenticated live upload/pin flow was not tested.** Neither a domain launch nor an IPFS pin nor a merge was performed.
+
+### Cold-route requested bytes
+
+| Route / room | Before bytes | Optimized bytes |
+|---|---:|---:|
+| `hall` | 2,589,650 | 2,587,915 |
+| `corridor` | 3,470,578 | 3,417,257 |
+| `dynasty` | 2,741,776 | 2,731,967 |
+| `radio` | 3,507,122 | 3,465,677 |
+| `terminal` | 2,802,772 | 2,791,657 |
+| `tokenlab` | 2,741,776 | 2,731,967 |
+| `founder` | 3,009,164 | 2,980,109 |
+| `casbah` | 3,333,550 | 3,313,981 |
+| `rotunda` | 3,333,550 | 3,313,981 |
+| `organ` | 13,464,858 | 13,454,447 |
+| `tech` | 2,589,650 | 2,587,915 |
+| `hangar` | 17,489,047 | 16,532,928 |
+| `jewelry` | 5,586,110 | 5,496,201 |
+| `studio-alley` | 2,604,990 | 2,603,255 |
+| `stage` | 753,870 | 752,932 |
+| `newsroom` | 260,028 | 257,745 |
+
+The Jewelry cold route loads the default studio view and lighting, not every optional showcase model. Stage 1 is measured as its standalone `studio-alley/?stage=1` route. Full request manifests and observed room/fleet/animation states are preserved in `docs/size-audit/routes-before.json` and `routes-after.json`.
+
+Visual evidence: [hall comparison](docs/size-audit/hall-comparison.jpg) and [Iris model comparison](docs/size-audit/iris-comparison.jpg). Browser model metadata is in `docs/size-audit/model-browser-check.json`.
+
 
 ## Floor and alternatives
 
