@@ -316,21 +316,21 @@ export function buildHangar(ctx) {
     }
   });
 
-  let loading = false, pending = 0, done = 0, failed = 0, bytes = 0;
+  let loading = false, decoderReady = false, pending = 0, done = 0, failed = 0, bytes = 0;
   const urlOf = (file) => new URL(`./glb/${file}`, import.meta.url).href;
-  async function loadFleet() {
-    loading = true;
-    try {
-      const { MeshoptDecoder } = await import('meshoptimizer/decoder');
-      pc.meshoptInitialize({ decoder: MeshoptDecoder });
-    } catch (e) {
-      console.warn('meshopt decoder unavailable; the fleet stays parked', e && e.message);
-      failed = slots.length; return;
-    }
-    const queue = slots.slice();
-    const MAX = HIGH ? 6 : 4;
-    const next = () => {
-      const s = queue.shift(); if (!s) return;
+  // The fleet streams in by proximity on phones and ?q=low: the flight line, the hovercraft and the depot row behind
+  // them (14 or 15 vehicles, about 5.2 MB, the whole entrance vista) load while the visitor is near the entrance, then
+  // the rest of the depot and the motor pool load as they walk down the aisle.
+  // Desktops (high) still pull all 57 at once. Every vehicle ends up in the same place at full fidelity; a click on a
+  // vehicle that has not arrived yet asks for it straight away.
+  const MAX = HIGH ? 6 : 4;
+  const NEAR = HIGH ? Infinity : 50;
+  const KIND_ORDER = { flyer: 0, hover: 1, heavy: 2, car: 3 };
+  const queue = [], asked = new Set();
+  function enqueue(s) { if (s.loaded || s.failed || asked.has(s)) return; asked.add(s); queue.push(s); }
+  function next() {
+    while (pending < MAX && queue.length) {
+      const s = queue.shift();
       pending++;
       const asset = new pc.Asset('veh-' + s.v.id, 'container', { url: urlOf(s.v.file) });
       asset.once('load', (a) => {
@@ -355,8 +355,32 @@ export function buildHangar(ctx) {
       });
       asset.once('error', (err) => { s.failed = true; failed++; pending--; console.warn('vehicle failed to load', s.v.id, err); next(); });
       app.assets.add(asset); app.assets.load(asset);
-    };
-    for (let k = 0; k < MAX; k++) next();
+    }
+  }
+  function requestNear(cam) {
+    if (!decoderReady || !cam) return;
+    if (HIGH) { for (const s of slots) enqueue(s); next(); return; }
+    const want = [];
+    for (const s of slots) {
+      if (asked.has(s) || s.loaded || s.failed) continue;
+      const d = Math.hypot(s.v.x - cam.x, s.v.z - cam.z);
+      if (d <= NEAR) want.push([d, s]);
+    }
+    if (!want.length) return;
+    want.sort((p, q) => (KIND_ORDER[p[1].v.kind] - KIND_ORDER[q[1].v.kind]) || (p[0] - q[0]));
+    for (const [, s] of want) enqueue(s);
+    next();
+  }
+  async function loadFleet() {
+    loading = true;
+    try {
+      const { MeshoptDecoder } = await import('meshoptimizer/decoder');
+      pc.meshoptInitialize({ decoder: MeshoptDecoder });
+    } catch (e) {
+      console.warn('meshopt decoder unavailable; the fleet stays parked', e && e.message);
+      failed = slots.length; return;
+    }
+    decoderReady = true;
   }
 
   // ----------------------------------------------------------------- click a vehicle: its name floats above it
@@ -385,6 +409,7 @@ export function buildHangar(ctx) {
   const KIND = { flyer: 'Flyer', hover: 'Hovercraft', heavy: 'Depot', car: 'Motor pool' };
   function select(slot) {
     const v = slot.v;
+    if (!slot.loaded && !slot.failed) { enqueue(slot); if (decoderReady) next(); }
     drawLabel(v.name, `${KIND[v.kind]} \u00b7 ${v.id.toUpperCase()}`);
     const w = Math.min(7, Math.max(3.6, v.L * 0.55));
     labelQuad.setLocalScale(w, w, w);
@@ -409,9 +434,11 @@ export function buildHangar(ctx) {
   app.root.addChild(lobbyG); app.root.addChild(hangarG);
   hangarG.enabled = false;
   updaters.unshift((t, dt, room) => { const on = room === 'tech' || room === 'hangar'; if (hangarG.enabled !== on) hangarG.enabled = on; });
-  updaters.push((t, dt, room) => {
+  updaters.push((t, dt, room, cam) => {
     if (!floorBuilt && (room === 'tech' || room === 'hangar')) buildFloor();
-    if (!loading && room === 'hangar') loadFleet();
+    if (room !== 'hangar') return;
+    if (!loading) loadFleet();
+    requestNear(cam);
   });
 
   office.tech.view = { pos: [-14.4, EYE, 5.5], look: [-30, 3.2, 5.5] };
@@ -425,6 +452,7 @@ export function buildHangar(ctx) {
     update: (t, dt, room, cam) => { for (const u of updaters) u(t, dt, room, cam); },
     fleet: {
       total: slots.length, started: () => loading, pending: () => pending, loaded: () => done, failed: () => failed, bytes: () => bytes,
+      near: () => NEAR, requested: () => asked.size,
       label: () => (label.root.enabled && label.slot ? label.slot.v.name : null)
     }
   };
