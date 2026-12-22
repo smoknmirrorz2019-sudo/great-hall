@@ -1,0 +1,6 @@
+{
+  "models": 63,
+  "images": 214,
+  "animations": 15,
+  "result": "PASS: geometry, normal maps, artwork dimensions and animation timing preserved; all optimized textures decode"
+}

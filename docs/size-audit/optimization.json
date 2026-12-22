@@ -1,0 +1,1525 @@
+{
+  "deployment": "4a7c9bd1befa21622f47fbff24abc762b165dada",
+  "settings": {
+    "webpQuality": 75,
+    "alphaQuality": 100,
+    "effort": 4,
+    "max3DTexture": 1024,
+    "normalMaps": "unchanged",
+    "geometry": "unchanged",
+    "artworkDimensions": "unchanged",
+    "animationFrames": "unchanged"
+  },
+  "files": [
+    {
+      "file": "assets/alley--Gz7AjVu.css",
+      "before": 10876,
+      "after": 10876
+    },
+    {
+      "file": "assets/alley-5VfVcfQA.js",
+      "before": 875,
+      "after": 875
+    },
+    {
+      "file": "assets/atrium-5bd24d-CjpywAyP.webp",
+      "before": 128606,
+      "after": 113338
+    },
+    {
+      "file": "assets/atrium-5bd24d-sm-D4ZejEax.webp",
+      "before": 37272,
+      "after": 36124
+    },
+    {
+      "file": "assets/atrium-a82695-Dl3ElhYi.webp",
+      "before": 173650,
+      "after": 157180
+    },
+    {
+      "file": "assets/atrium-a82695-sm-DWAhtWSH.webp",
+      "before": 51328,
+      "after": 50234
+    },
+    {
+      "file": "assets/b03_limo_van_mirage-gJtIzrlz.glb",
+      "before": 219332,
+      "after": 205948
+    },
+    {
+      "file": "assets/b05_air_taxi_winged-CZOZhnhD.glb",
+      "before": 160884,
+      "after": 137808
+    },
+    {
+      "file": "assets/b06_amphib_car_teal-C9_KjRVU.glb",
+      "before": 309476,
+      "after": 294760
+    },
+    {
+      "file": "assets/b09_sedan_blue_open-DKs0Jjgg.glb",
+      "before": 237952,
+      "after": 224684
+    },
+    {
+      "file": "assets/b10_hovercraft_maroon_dome_hero-CsnXqehI.glb",
+      "before": 993636,
+      "after": 954240
+    },
+    {
+      "file": "assets/b11_wagon_maroon_open-JS-pp3GP.glb",
+      "before": 249896,
+      "after": 237320
+    },
+    {
+      "file": "assets/b12_cargo_van_grey_a-DNQwjVfI.glb",
+      "before": 235300,
+      "after": 226600
+    },
+    {
+      "file": "assets/b13_coupe_cream-Cw8NMdoj.glb",
+      "before": 103796,
+      "after": 93328
+    },
+    {
+      "file": "assets/b14_minivan_cream_open-Dcwa8mzu.glb",
+      "before": 279888,
+      "after": 263404
+    },
+    {
+      "file": "assets/b15_minivan_micro_open-DM7Yvcmh.glb",
+      "before": 262672,
+      "after": 250000
+    },
+    {
+      "file": "assets/b16_hovercraft_cream_ramp-B0fI9Yq6.glb",
+      "before": 308868,
+      "after": 294588
+    },
+    {
+      "file": "assets/b17_wagon_teal_hatch-DS-u2UXk.glb",
+      "before": 137104,
+      "after": 124140
+    },
+    {
+      "file": "assets/b21_sedan_cream-Bke-Tt-k.glb",
+      "before": 145896,
+      "after": 131480
+    },
+    {
+      "file": "assets/b22_sedan_silver-BYS2HbDM.glb",
+      "before": 90416,
+      "after": 81652
+    },
+    {
+      "file": "assets/b23_evtol_quad-DP1MQgwV.glb",
+      "before": 222156,
+      "after": 204224
+    },
+    {
+      "file": "assets/b25_mini_maroon-Dy4qDDjU.glb",
+      "before": 150492,
+      "after": 139624
+    },
+    {
+      "file": "assets/b26_mini_propeller-HH4pt4Yk.glb",
+      "before": 224300,
+      "after": 209228
+    },
+    {
+      "file": "assets/b27_wagon_blue_open-zClQSWyc.glb",
+      "before": 232676,
+      "after": 215468
+    },
+    {
+      "file": "assets/b28_sedan_yellow-CPcxt7nh.glb",
+      "before": 139024,
+      "after": 121240
+    },
+    {
+      "file": "assets/b29_cargo_van_grey_b-CoPz8hM1.glb",
+      "before": 227660,
+      "after": 216980
+    },
+    {
+      "file": "assets/b31_convertible_mint-kq-j-mJp.glb",
+      "before": 211952,
+      "after": 200436
+    },
+    {
+      "file": "assets/b33_convertible_pink-Q7mkysNJ.glb",
+      "before": 213624,
+      "after": 201124
+    },
+    {
+      "file": "assets/b34_hovercraft_whisper-D021M9Ax.glb",
+      "before": 186068,
+      "after": 175400
+    },
+    {
+      "file": "assets/b35_minivan_maroon_open-QyjSeTCU.glb",
+      "before": 236724,
+      "after": 225144
+    },
+    {
+      "file": "assets/b36_evtol_winged_maroon-BIz3FywF.glb",
+      "before": 158212,
+      "after": 138572
+    },
+    {
+      "file": "assets/b37_minivan_white_open-CE81Z8UO.glb",
+      "before": 215404,
+      "after": 199564
+    },
+    {
+      "file": "assets/b40_vintage_pink_open-D5qZs70m.glb",
+      "before": 249428,
+      "after": 233872
+    },
+    {
+      "file": "assets/b41_wagon_cream_hatch-JMUIrAvs.glb",
+      "before": 149428,
+      "after": 131472
+    },
+    {
+      "file": "assets/b42_hovercraft_long_ramp_hero-D9ETlwZF.glb",
+      "before": 1098452,
+      "after": 1051696
+    },
+    {
+      "file": "assets/b43_minibus_cream-BB7MPkkc.glb",
+      "before": 115776,
+      "after": 103672
+    },
+    {
+      "file": "assets/b46_egg_caravan-CvALD9I2.glb",
+      "before": 252036,
+      "after": 239868
+    },
+    {
+      "file": "assets/b47_egg_motorhome-7_zPXA7o.glb",
+      "before": 143356,
+      "after": 133480
+    },
+    {
+      "file": "assets/b49_mini_pink-C_EALcoV.glb",
+      "before": 122588,
+      "after": 110484
+    },
+    {
+      "file": "assets/b51_sedan_blue-D0GBJ2Gm.glb",
+      "before": 99284,
+      "after": 89636
+    },
+    {
+      "file": "assets/b52_wagon_pink-BByyPte8.glb",
+      "before": 135360,
+      "after": 118476
+    },
+    {
+      "file": "assets/b53_coach_maroon_cream-D0eHRQdl.glb",
+      "before": 108396,
+      "after": 99732
+    },
+    {
+      "file": "assets/b54_vintage_limo-B_nLQ1pv.glb",
+      "before": 187464,
+      "after": 174048
+    },
+    {
+      "file": "assets/b55_cabover_hauler_grey-D551o6CR.glb",
+      "before": 138736,
+      "after": 123120
+    },
+    {
+      "file": "assets/b58_flying_car_pod-MhMcxLk9.glb",
+      "before": 151316,
+      "after": 137988
+    },
+    {
+      "file": "assets/bayou-028eba-G8Bnsjcd.webp",
+      "before": 132620,
+      "after": 110004
+    },
+    {
+      "file": "assets/bayou-028eba-sm-DbklUNjL.webp",
+      "before": 46396,
+      "after": 44784
+    },
+    {
+      "file": "assets/bayou-2c0687-CZoTLWAi.webp",
+      "before": 198288,
+      "after": 165690
+    },
+    {
+      "file": "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+      "before": 51090,
+      "after": 47820
+    },
+    {
+      "file": "assets/bayou-6efd50-C2ysNxXJ.webp",
+      "before": 95774,
+      "after": 78472
+    },
+    {
+      "file": "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+      "before": 54640,
+      "after": 51448
+    },
+    {
+      "file": "assets/contact-grid-DvCug2YG.webp",
+      "before": 108396,
+      "after": 88992
+    },
+    {
+      "file": "assets/contact-grid-sm-COt6yKWQ.webp",
+      "before": 28360,
+      "after": 27040
+    },
+    {
+      "file": "assets/female-creatives-95ed6f-BAZFgEh9.webp",
+      "before": 126710,
+      "after": 106374
+    },
+    {
+      "file": "assets/female-creatives-95ed6f-sm-DPHTydWo.webp",
+      "before": 43010,
+      "after": 41480
+    },
+    {
+      "file": "assets/fuller-crown-ce0af1-6Co3accM.webp",
+      "before": 168614,
+      "after": 152768
+    },
+    {
+      "file": "assets/fuller-crown-ce0af1-sm-ZNrQaWU0.webp",
+      "before": 60996,
+      "after": 59690
+    },
+    {
+      "file": "assets/gramophone-0102a0-BlTA3sSl.webp",
+      "before": 105006,
+      "after": 85230
+    },
+    {
+      "file": "assets/gramophone-0102a0-sm-C8TMafrA.webp",
+      "before": 37538,
+      "after": 35368
+    },
+    {
+      "file": "assets/hero-smoke-crown-sm-Kra6G0uH.webp",
+      "before": 13534,
+      "after": 12516
+    },
+    {
+      "file": "assets/hero-smoke-crown-sscrsFw0.webp",
+      "before": 75712,
+      "after": 37184
+    },
+    {
+      "file": "assets/hydroponic-e00bf1-KJ-AEhyC.webp",
+      "before": 177794,
+      "after": 161530
+    },
+    {
+      "file": "assets/hydroponic-e00bf1-sm-3JktIfV5.webp",
+      "before": 63980,
+      "after": 62354
+    },
+    {
+      "file": "assets/hyperspace-0d4W7lGB.mp4",
+      "before": 1046605,
+      "after": 1046605
+    },
+    {
+      "file": "assets/main-B9iEmpQn.js",
+      "before": 2567823,
+      "after": 2567823
+    },
+    {
+      "file": "assets/main-uqgOVhbY.css",
+      "before": 14085,
+      "after": 14085
+    },
+    {
+      "file": "assets/maker-620055-CayXi1Cm.webp",
+      "before": 180222,
+      "after": 161126
+    },
+    {
+      "file": "assets/maker-620055-sm-CEJp3es-.webp",
+      "before": 55402,
+      "after": 54784
+    },
+    {
+      "file": "assets/maker-f3ace9-BjI9lxOV.webp",
+      "before": 172408,
+      "after": 155172
+    },
+    {
+      "file": "assets/maker-f3ace9-sm-DoExfJfD.webp",
+      "before": 51900,
+      "after": 50552
+    },
+    {
+      "file": "assets/meshopt_decoder-CdCkxjyB.js",
+      "before": 26241,
+      "after": 26241
+    },
+    {
+      "file": "assets/newsroom-Bn82lCkV.css",
+      "before": 26957,
+      "after": 26957
+    },
+    {
+      "file": "assets/newsroom-CsaQmHzj.js",
+      "before": 228929,
+      "after": 228929
+    },
+    {
+      "file": "assets/night-dome-38fc7c-qhsuMusC.webp",
+      "before": 136380,
+      "after": 120716
+    },
+    {
+      "file": "assets/night-dome-38fc7c-sm-BRXKeMcD.webp",
+      "before": 40360,
+      "after": 39174
+    },
+    {
+      "file": "assets/night-dome-411157-C78bLgi_.webp",
+      "before": 162780,
+      "after": 145826
+    },
+    {
+      "file": "assets/night-dome-411157-sm-v47-wWkF.webp",
+      "before": 49730,
+      "after": 48798
+    },
+    {
+      "file": "assets/night-dome-56ad70-DY_zqB_l.webp",
+      "before": 161198,
+      "after": 144756
+    },
+    {
+      "file": "assets/night-dome-56ad70-sm-BLW9jhXG.webp",
+      "before": 47988,
+      "after": 46918
+    },
+    {
+      "file": "assets/organ-19-DpczxPQ1.webp",
+      "before": 928462,
+      "after": 928462
+    },
+    {
+      "file": "assets/organ-19-still-B1HLeA-H.webp",
+      "before": 30812,
+      "after": 30802
+    },
+    {
+      "file": "assets/organ-20-BNeVi8RG.webp",
+      "before": 362124,
+      "after": 362124
+    },
+    {
+      "file": "assets/organ-20-still-BAYbW9-G.webp",
+      "before": 12314,
+      "after": 12168
+    },
+    {
+      "file": "assets/organ-21-Dpxm_NVB.webp",
+      "before": 747478,
+      "after": 747478
+    },
+    {
+      "file": "assets/organ-21-still-CbWp8y8U.webp",
+      "before": 26560,
+      "after": 25806
+    },
+    {
+      "file": "assets/organ-22-Blp-bn9n.webp",
+      "before": 589384,
+      "after": 589384
+    },
+    {
+      "file": "assets/organ-22-still-DcAxX1bC.webp",
+      "before": 20502,
+      "after": 19930
+    },
+    {
+      "file": "assets/organ-23-Ca0E8DNf.webp",
+      "before": 580562,
+      "after": 580562
+    },
+    {
+      "file": "assets/organ-23-still-CKThn0um.webp",
+      "before": 19822,
+      "after": 19418
+    },
+    {
+      "file": "assets/organ-24-D0Xk1WHk.webp",
+      "before": 816930,
+      "after": 816930
+    },
+    {
+      "file": "assets/organ-24-still-DAmPK7x4.webp",
+      "before": 28152,
+      "after": 27374
+    },
+    {
+      "file": "assets/organ-25-BRxCpvmp.webp",
+      "before": 846750,
+      "after": 846750
+    },
+    {
+      "file": "assets/organ-25-still-DGiKFZEg.webp",
+      "before": 29288,
+      "after": 28630
+    },
+    {
+      "file": "assets/organ-26-DIt9kg5T.webp",
+      "before": 583710,
+      "after": 583710
+    },
+    {
+      "file": "assets/organ-26-still-DAILIdYm.webp",
+      "before": 20700,
+      "after": 20012
+    },
+    {
+      "file": "assets/organ-27-D6DnwTFV.webp",
+      "before": 692356,
+      "after": 692356
+    },
+    {
+      "file": "assets/organ-27-still-wj5po7gr.webp",
+      "before": 24378,
+      "after": 23888
+    },
+    {
+      "file": "assets/organ-28-still-uwGXyGPv.webp",
+      "before": 26846,
+      "after": 26330
+    },
+    {
+      "file": "assets/organ-28-wQhtrr2o.webp",
+      "before": 774508,
+      "after": 774508
+    },
+    {
+      "file": "assets/organ-29-DTs0rysC.webp",
+      "before": 548028,
+      "after": 548028
+    },
+    {
+      "file": "assets/organ-29-still-BdZuridt.webp",
+      "before": 19602,
+      "after": 18300
+    },
+    {
+      "file": "assets/organ-30-By6wjbhH.webp",
+      "before": 485728,
+      "after": 485728
+    },
+    {
+      "file": "assets/organ-30-still-nylRHO_m.webp",
+      "before": 17324,
+      "after": 16216
+    },
+    {
+      "file": "assets/organ-31-OSuQ0Jks.webp",
+      "before": 561620,
+      "after": 561620
+    },
+    {
+      "file": "assets/organ-31-still-DhZiQ6_7.webp",
+      "before": 19560,
+      "after": 19064
+    },
+    {
+      "file": "assets/organ-32-CdqyCFkN.webp",
+      "before": 1456882,
+      "after": 1456882
+    },
+    {
+      "file": "assets/organ-32-still-DE2OrV17.webp",
+      "before": 50848,
+      "after": 50764
+    },
+    {
+      "file": "assets/organ-33-C08iLAWT.webp",
+      "before": 535758,
+      "after": 535758
+    },
+    {
+      "file": "assets/organ-33-still-DLJt7l3G.webp",
+      "before": 18220,
+      "after": 17550
+    },
+    {
+      "file": "assets/panorama-7e106e-DkBTxu41.webp",
+      "before": 194090,
+      "after": 177458
+    },
+    {
+      "file": "assets/panorama-7e106e-sm-DD-DfRv7.webp",
+      "before": 74966,
+      "after": 70736
+    },
+    {
+      "file": "assets/poster-casbah-e73ce1-BLsYPBAJ.webp",
+      "before": 202246,
+      "after": 180676
+    },
+    {
+      "file": "assets/poster-casbah-e73ce1-sm-t1714Xvt.webp",
+      "before": 68416,
+      "after": 66996
+    },
+    {
+      "file": "assets/poster-comfort-873c9b-B6WlwzCx.webp",
+      "before": 215770,
+      "after": 198340
+    },
+    {
+      "file": "assets/poster-comfort-873c9b-sm-CwPvOZIA.webp",
+      "before": 70896,
+      "after": 69768
+    },
+    {
+      "file": "assets/poster-hilltown-b22b01-DTWqnG4t.webp",
+      "before": 187354,
+      "after": 170138
+    },
+    {
+      "file": "assets/poster-hilltown-b22b01-sm-Do-0Ruix.webp",
+      "before": 63100,
+      "after": 61838
+    },
+    {
+      "file": "assets/poster-transit-7e8733-CS_10xYD.webp",
+      "before": 199228,
+      "after": 177456
+    },
+    {
+      "file": "assets/poster-transit-7e8733-sm-Pzsiz-3_.webp",
+      "before": 68562,
+      "after": 67790
+    },
+    {
+      "file": "assets/preload-helper-zXA_Xm6D.js",
+      "before": 1861,
+      "after": 1861
+    },
+    {
+      "file": "assets/rolldown-runtime-BLXQ4ufn.js",
+      "before": 779,
+      "after": 779
+    },
+    {
+      "file": "assets/smoke-portrait-JJq5a14S.webm",
+      "before": 304511,
+      "after": 304511
+    },
+    {
+      "file": "assets/smoke-portrait-still-BU2iRlgB.webp",
+      "before": 19104,
+      "after": 16836
+    },
+    {
+      "file": "assets/smoke-portrait-wP9xA7h0.mp4",
+      "before": 334048,
+      "after": 334048
+    },
+    {
+      "file": "assets/speakeasy-25480e-7fjxvi5c.webp",
+      "before": 78924,
+      "after": 67474
+    },
+    {
+      "file": "assets/speakeasy-25480e-sm-Bet6NV-U.webp",
+      "before": 32348,
+      "after": 30362
+    },
+    {
+      "file": "assets/spirit-1eb960-CnuP2y5x.webp",
+      "before": 209838,
+      "after": 175458
+    },
+    {
+      "file": "assets/spirit-1eb960-sm-TNlsXTPe.webp",
+      "before": 78334,
+      "after": 73706
+    },
+    {
+      "file": "assets/spirit-3e4a17-sm-BUzW60fc.webp",
+      "before": 67554,
+      "after": 64090
+    },
+    {
+      "file": "assets/spirit-3e4a17-xvkIwIDp.webp",
+      "before": 169666,
+      "after": 143174
+    },
+    {
+      "file": "assets/spirit-8d29b1-BzgnXHir.webp",
+      "before": 135272,
+      "after": 114266
+    },
+    {
+      "file": "assets/spirit-8d29b1-sm-DGADLzGr.webp",
+      "before": 53426,
+      "after": 50470
+    },
+    {
+      "file": "assets/spirit-b967dd-DD9TJdhA.webp",
+      "before": 173814,
+      "after": 142692
+    },
+    {
+      "file": "assets/spirit-b967dd-sm-BELwj5JI.webp",
+      "before": 70808,
+      "after": 66610
+    },
+    {
+      "file": "assets/stage-CXWP4Pl-.js",
+      "before": 734952,
+      "after": 734952
+    },
+    {
+      "file": "assets/tux-marble-8qAjIIWs.webp",
+      "before": 20640,
+      "after": 15506
+    },
+    {
+      "file": "assets/tux-mirror-CS5EcSbU.webp",
+      "before": 55616,
+      "after": 44162
+    },
+    {
+      "file": "assets/tux-mirror-sm-CzJyDD6-.webp",
+      "before": 19778,
+      "after": 18394
+    },
+    {
+      "file": "assets/v01_flatbed_truck-C_khAgvm.glb",
+      "before": 438400,
+      "after": 385836
+    },
+    {
+      "file": "assets/v02_limo_van-C7UgcdnN.glb",
+      "before": 167424,
+      "after": 150404
+    },
+    {
+      "file": "assets/v03_gold_minivan-DdVJ_ArY.glb",
+      "before": 98628,
+      "after": 89192
+    },
+    {
+      "file": "assets/v04_tow_truck_hero-CKtmHeVd.glb",
+      "before": 1239964,
+      "after": 1177252
+    },
+    {
+      "file": "assets/v05_pickup_a-DSkUY9cu.glb",
+      "before": 275860,
+      "after": 264072
+    },
+    {
+      "file": "assets/v06_pickup_b-DqLKmFfV.glb",
+      "before": 224884,
+      "after": 214072
+    },
+    {
+      "file": "assets/v07_navy_coach-j22v4IOz.glb",
+      "before": 132808,
+      "after": 120356
+    },
+    {
+      "file": "assets/v08_popup_camper-C-6ZX1k9.glb",
+      "before": 215296,
+      "after": 198892
+    },
+    {
+      "file": "assets/v09_school_bus-BAJlNJZh.glb",
+      "before": 248868,
+      "after": 235412
+    },
+    {
+      "file": "assets/v10_landyacht_rv-BupN9aJm.glb",
+      "before": 145004,
+      "after": 129840
+    },
+    {
+      "file": "assets/v11_box_truck-CkXVlyvm.glb",
+      "before": 189220,
+      "after": 175596
+    },
+    {
+      "file": "assets/v12_green_sedan-DEtRnp1o.glb",
+      "before": 178344,
+      "after": 165368
+    },
+    {
+      "file": "assets/v13_night_bus_glow-8H7xiYO8.glb",
+      "before": 244816,
+      "after": 233104
+    },
+    {
+      "file": "assets/v14_night_bus-DRLy80n1.glb",
+      "before": 179584,
+      "after": 165456
+    },
+    {
+      "file": "assets/v15_expandable_rv-CEmfbgjp.glb",
+      "before": 297804,
+      "after": 277716
+    },
+    {
+      "file": "assets/v16_silver_van-CJ20XYTH.glb",
+      "before": 166980,
+      "after": 158668
+    },
+    {
+      "file": "assets/v17_streamline_bus_hero-CYN2oQWa.glb",
+      "before": 1112644,
+      "after": 1063484
+    },
+    {
+      "file": "assets/v18_maroon_coach-B08ZcLBE.glb",
+      "before": 211552,
+      "after": 199552
+    },
+    {
+      "file": "assets/velvet-note-c50720-h0GNz4Ia.webp",
+      "before": 85082,
+      "after": 71328
+    },
+    {
+      "file": "assets/velvet-note-c50720-sm-YAR0w1hc.webp",
+      "before": 33102,
+      "after": 30930
+    },
+    {
+      "file": "assets/vinyl-vault-3c37eb-Cs4QLEJc.webp",
+      "before": 189714,
+      "after": 153342
+    },
+    {
+      "file": "assets/vinyl-vault-3c37eb-sm-D_koew73.webp",
+      "before": 64000,
+      "after": 61002
+    },
+    {
+      "file": "assets/vinyl-vault-f46df5-Bzipdt83.webp",
+      "before": 161568,
+      "after": 134070
+    },
+    {
+      "file": "assets/vinyl-vault-f46df5-sm-D34y12eX.webp",
+      "before": 58962,
+      "after": 55368
+    },
+    {
+      "file": "assets/wall-loop-BcMpcyns.webm",
+      "before": 149365,
+      "after": 149365
+    },
+    {
+      "file": "assets/wall-loop-DAVF37lg.mp4",
+      "before": 211959,
+      "after": 211959
+    },
+    {
+      "file": "assets/whispering-den-46f058-Bv-pyNsr.webp",
+      "before": 65854,
+      "after": 55418
+    },
+    {
+      "file": "assets/whispering-den-46f058-sm-DZrvD1mI.webp",
+      "before": 27308,
+      "after": 25922
+    },
+    {
+      "file": "index.html",
+      "before": 3367,
+      "after": 3367
+    },
+    {
+      "file": "jewelry-studio/assets/index-BxYN-VF-.js",
+      "before": 993987,
+      "after": 993987
+    },
+    {
+      "file": "jewelry-studio/assets/index-DakEvv3T.css",
+      "before": 19698,
+      "after": 19698
+    },
+    {
+      "file": "jewelry-studio/forge-mock/clean.jpg",
+      "before": 71287,
+      "after": 71287
+    },
+    {
+      "file": "jewelry-studio/forge-mock/piece.glb",
+      "before": 2286496,
+      "after": 2286496
+    },
+    {
+      "file": "jewelry-studio/forge-mock/render-1.jpg",
+      "before": 234661,
+      "after": 234661
+    },
+    {
+      "file": "jewelry-studio/forge-mock/render-2.jpg",
+      "before": 235602,
+      "after": 235602
+    },
+    {
+      "file": "jewelry-studio/hdr/studio_small_09_1k.hdr",
+      "before": 1615248,
+      "after": 1615248
+    },
+    {
+      "file": "jewelry-studio/index.html",
+      "before": 2439,
+      "after": 2439
+    },
+    {
+      "file": "jewelry-studio/showcase/01-renaissance-figural-pendant-sheet-thumb.webp",
+      "before": 20542,
+      "after": 19434
+    },
+    {
+      "file": "jewelry-studio/showcase/01-renaissance-figural-pendant-sheet.webp",
+      "before": 129128,
+      "after": 114070
+    },
+    {
+      "file": "jewelry-studio/showcase/02-gothic-reliquary-pendant-sheet-thumb.webp",
+      "before": 41400,
+      "after": 39382
+    },
+    {
+      "file": "jewelry-studio/showcase/02-gothic-reliquary-pendant-sheet.webp",
+      "before": 139128,
+      "after": 122766
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-photo-800.webp",
+      "before": 58748,
+      "after": 44046
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-photo.webp",
+      "before": 202268,
+      "after": 145068
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-sheet-thumb.webp",
+      "before": 16594,
+      "after": 15848
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-sheet.webp",
+      "before": 46270,
+      "after": 40976
+    },
+    {
+      "file": "jewelry-studio/showcase/04-filigree-scroll-bar-sheet-thumb.webp",
+      "before": 17628,
+      "after": 16774
+    },
+    {
+      "file": "jewelry-studio/showcase/04-filigree-scroll-bar-sheet.webp",
+      "before": 72208,
+      "after": 63774
+    },
+    {
+      "file": "jewelry-studio/showcase/05-quatrefoil-pearl-blue-stone-brooch-sheet-thumb.webp",
+      "before": 22002,
+      "after": 20960
+    },
+    {
+      "file": "jewelry-studio/showcase/05-quatrefoil-pearl-blue-stone-brooch-sheet.webp",
+      "before": 69878,
+      "after": 61880
+    },
+    {
+      "file": "jewelry-studio/showcase/06-quatrefoil-red-stone-brooch-sheet-thumb.webp",
+      "before": 23864,
+      "after": 22768
+    },
+    {
+      "file": "jewelry-studio/showcase/06-quatrefoil-red-stone-brooch-sheet.webp",
+      "before": 67292,
+      "after": 60254
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-photo-800.webp",
+      "before": 55170,
+      "after": 41772
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-photo.webp",
+      "before": 184664,
+      "after": 132458
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-sheet-thumb.webp",
+      "before": 18192,
+      "after": 17476
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-sheet.webp",
+      "before": 58622,
+      "after": 52110
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo-800.webp",
+      "before": 51992,
+      "after": 40500
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo.webp",
+      "before": 153300,
+      "after": 113466
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-sheet-thumb.webp",
+      "before": 9468,
+      "after": 9056
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-sheet.webp",
+      "before": 70770,
+      "after": 62064
+    },
+    {
+      "file": "jewelry-studio/showcase/09-head-and-neck-jewelry-woman-sheet-thumb.webp",
+      "before": 18832,
+      "after": 18004
+    },
+    {
+      "file": "jewelry-studio/showcase/09-head-and-neck-jewelry-woman-sheet.webp",
+      "before": 68744,
+      "after": 60674
+    },
+    {
+      "file": "jewelry-studio/showcase/10-bangle-stack-woman-sheet-thumb.webp",
+      "before": 17388,
+      "after": 16490
+    },
+    {
+      "file": "jewelry-studio/showcase/10-bangle-stack-woman-sheet.webp",
+      "before": 70010,
+      "after": 61950
+    },
+    {
+      "file": "jewelry-studio/showcase/11-bead-necklace-earrings-man-sheet-thumb.webp",
+      "before": 18128,
+      "after": 17316
+    },
+    {
+      "file": "jewelry-studio/showcase/11-bead-necklace-earrings-man-sheet.webp",
+      "before": 66310,
+      "after": 59062
+    },
+    {
+      "file": "jewelry-studio/showcase/12-s-scroll-cuff-sheet-thumb.webp",
+      "before": 18210,
+      "after": 17228
+    },
+    {
+      "file": "jewelry-studio/showcase/12-s-scroll-cuff-sheet.webp",
+      "before": 109306,
+      "after": 96908
+    },
+    {
+      "file": "jewelry-studio/showcase/13-twisted-torc-spiral-terminal-sheet-thumb.webp",
+      "before": 13318,
+      "after": 12776
+    },
+    {
+      "file": "jewelry-studio/showcase/13-twisted-torc-spiral-terminal-sheet.webp",
+      "before": 49542,
+      "after": 43814
+    },
+    {
+      "file": "jewelry-studio/showcase/14-coiled-armlet-pyramid-stud-sheet-thumb.webp",
+      "before": 20064,
+      "after": 19160
+    },
+    {
+      "file": "jewelry-studio/showcase/14-coiled-armlet-pyramid-stud-sheet.webp",
+      "before": 74858,
+      "after": 66028
+    },
+    {
+      "file": "jewelry-studio/showcase/15-openwork-disc-fibula-sheet-thumb.webp",
+      "before": 13132,
+      "after": 12530
+    },
+    {
+      "file": "jewelry-studio/showcase/15-openwork-disc-fibula-sheet.webp",
+      "before": 58630,
+      "after": 51732
+    },
+    {
+      "file": "jewelry-studio/showcase/16-knitted-chain-collar-ring-sheet-thumb.webp",
+      "before": 16940,
+      "after": 16198
+    },
+    {
+      "file": "jewelry-studio/showcase/16-knitted-chain-collar-ring-sheet.webp",
+      "before": 70852,
+      "after": 62408
+    },
+    {
+      "file": "jewelry-studio/showcase/17-triple-spiral-ring-sheet-thumb.webp",
+      "before": 13586,
+      "after": 13004
+    },
+    {
+      "file": "jewelry-studio/showcase/17-triple-spiral-ring-sheet.webp",
+      "before": 46142,
+      "after": 40888
+    },
+    {
+      "file": "jewelry-studio/showcase/18-spiral-clasp-detail-sheet-thumb.webp",
+      "before": 15250,
+      "after": 14554
+    },
+    {
+      "file": "jewelry-studio/showcase/18-spiral-clasp-detail-sheet.webp",
+      "before": 48508,
+      "after": 43064
+    },
+    {
+      "file": "jewelry-studio/showcase/19-braided-torc-animal-head-sheet-thumb.webp",
+      "before": 16338,
+      "after": 15570
+    },
+    {
+      "file": "jewelry-studio/showcase/19-braided-torc-animal-head-sheet.webp",
+      "before": 56758,
+      "after": 50474
+    },
+    {
+      "file": "jewelry-studio/showcase/20-crescent-boss-pendant-sheet-thumb.webp",
+      "before": 17626,
+      "after": 16800
+    },
+    {
+      "file": "jewelry-studio/showcase/20-crescent-boss-pendant-sheet.webp",
+      "before": 71352,
+      "after": 62900
+    },
+    {
+      "file": "jewelry-studio/showcase/21-double-coil-knob-bracelet-sheet-thumb.webp",
+      "before": 16514,
+      "after": 15726
+    },
+    {
+      "file": "jewelry-studio/showcase/21-double-coil-knob-bracelet-sheet.webp",
+      "before": 56728,
+      "after": 50076
+    },
+    {
+      "file": "jewelry-studio/showcase/22-spiral-arm-ring-sheet-thumb.webp",
+      "before": 10946,
+      "after": 10446
+    },
+    {
+      "file": "jewelry-studio/showcase/22-spiral-arm-ring-sheet.webp",
+      "before": 46032,
+      "after": 40696
+    },
+    {
+      "file": "jewelry-studio/showcase/23-open-cuff-dotted-terminals-sheet-thumb.webp",
+      "before": 13154,
+      "after": 12486
+    },
+    {
+      "file": "jewelry-studio/showcase/23-open-cuff-dotted-terminals-sheet.webp",
+      "before": 41084,
+      "after": 36460
+    },
+    {
+      "file": "jewelry-studio/showcase/24-animal-head-armlet-sheet-thumb.webp",
+      "before": 16620,
+      "after": 15886
+    },
+    {
+      "file": "jewelry-studio/showcase/24-animal-head-armlet-sheet.webp",
+      "before": 61372,
+      "after": 54346
+    },
+    {
+      "file": "jewelry-studio/showcase/25-engraved-arm-ring-sheet-thumb.webp",
+      "before": 18616,
+      "after": 17712
+    },
+    {
+      "file": "jewelry-studio/showcase/25-engraved-arm-ring-sheet.webp",
+      "before": 73958,
+      "after": 65224
+    },
+    {
+      "file": "jewelry-studio/showcase/26-spiral-disc-brooch-sheet-thumb.webp",
+      "before": 17884,
+      "after": 17020
+    },
+    {
+      "file": "jewelry-studio/showcase/26-spiral-disc-brooch-sheet.webp",
+      "before": 73648,
+      "after": 64646
+    },
+    {
+      "file": "jewelry-studio/showcase/27-twisted-neck-ring-pendant-sheet-thumb.webp",
+      "before": 15524,
+      "after": 14854
+    },
+    {
+      "file": "jewelry-studio/showcase/27-twisted-neck-ring-pendant-sheet.webp",
+      "before": 54358,
+      "after": 48778
+    },
+    {
+      "file": "jewelry-studio/showcase/28-horse-bard-motif-sheet-thumb.webp",
+      "before": 11998,
+      "after": 11446
+    },
+    {
+      "file": "jewelry-studio/showcase/28-horse-bard-motif-sheet.webp",
+      "before": 45862,
+      "after": 40522
+    },
+    {
+      "file": "jewelry-studio/showcase/29-ornate-shoe-motif-sheet-thumb.webp",
+      "before": 15334,
+      "after": 14584
+    },
+    {
+      "file": "jewelry-studio/showcase/29-ornate-shoe-motif-sheet.webp",
+      "before": 60532,
+      "after": 53564
+    },
+    {
+      "file": "jewelry-studio/showcase/30-ornate-boot-motif-sheet-thumb.webp",
+      "before": 17756,
+      "after": 16844
+    },
+    {
+      "file": "jewelry-studio/showcase/30-ornate-boot-motif-sheet.webp",
+      "before": 74172,
+      "after": 65294
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-photo-1-800.webp",
+      "before": 66898,
+      "after": 48020
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-photo-1.webp",
+      "before": 132788,
+      "after": 83130
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-photo-2-800.webp",
+      "before": 132280,
+      "after": 102576
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-photo-2.webp",
+      "before": 255016,
+      "after": 176364
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-sheet-thumb.webp",
+      "before": 19628,
+      "after": 18724
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-sheet.webp",
+      "before": 86122,
+      "after": 76114
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/32-serpent-crown-josephine.glb",
+      "before": 2524344,
+      "after": 1830384
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G04-iris.glb",
+      "before": 3706896,
+      "after": 2059732
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G09-horse-cameo-collar.glb",
+      "before": 2197956,
+      "after": 1734424
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G14-owl-of-the-castles.glb",
+      "before": 3303860,
+      "after": 2364404
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G20-mosaic-lady.glb",
+      "before": 3009216,
+      "after": 2146976
+    },
+    {
+      "file": "jewelry-studio/showcase/G04-iris-original-800.webp",
+      "before": 38104,
+      "after": 28282
+    },
+    {
+      "file": "jewelry-studio/showcase/G04-iris-original.webp",
+      "before": 120488,
+      "after": 83150
+    },
+    {
+      "file": "jewelry-studio/showcase/G09-horse-cameo-collar-original-800.webp",
+      "before": 61812,
+      "after": 46326
+    },
+    {
+      "file": "jewelry-studio/showcase/G09-horse-cameo-collar-original.webp",
+      "before": 189688,
+      "after": 131744
+    },
+    {
+      "file": "jewelry-studio/showcase/G14-owl-of-the-castles-original-800.webp",
+      "before": 105810,
+      "after": 82160
+    },
+    {
+      "file": "jewelry-studio/showcase/G14-owl-of-the-castles-original.webp",
+      "before": 320874,
+      "after": 226220
+    },
+    {
+      "file": "jewelry-studio/showcase/G20-mosaic-lady-original-800.webp",
+      "before": 107120,
+      "after": 80096
+    },
+    {
+      "file": "jewelry-studio/showcase/G20-mosaic-lady-original.webp",
+      "before": 307712,
+      "after": 211358
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/0666f1-thumb.webp",
+      "before": 36388,
+      "after": 32832
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/0666f1.webp",
+      "before": 141478,
+      "after": 115376
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/0a928f-thumb.webp",
+      "before": 31956,
+      "after": 28350
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/0a928f.webp",
+      "before": 129302,
+      "after": 99112
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/3faaef-thumb.webp",
+      "before": 33064,
+      "after": 29096
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/3faaef.webp",
+      "before": 141232,
+      "after": 111212
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/41f8cd-thumb.webp",
+      "before": 37118,
+      "after": 33988
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/41f8cd.webp",
+      "before": 153548,
+      "after": 124752
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/68d1d7-thumb.webp",
+      "before": 29516,
+      "after": 25568
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/68d1d7.webp",
+      "before": 115840,
+      "after": 90204
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/71330a-thumb.webp",
+      "before": 35490,
+      "after": 31982
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/71330a.webp",
+      "before": 141886,
+      "after": 116698
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/88ebde-thumb.webp",
+      "before": 30360,
+      "after": 27772
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/88ebde.webp",
+      "before": 115368,
+      "after": 94580
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/9d8346-thumb.webp",
+      "before": 30502,
+      "after": 26966
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/9d8346.webp",
+      "before": 125820,
+      "after": 98274
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/be736f-thumb.webp",
+      "before": 34970,
+      "after": 31976
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/be736f.webp",
+      "before": 142774,
+      "after": 116408
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/croc-hippo-figurine-thumb.webp",
+      "before": 23880,
+      "after": 20994
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/croc-hippo-figurine.webp",
+      "before": 142302,
+      "after": 116224
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/croc-hippo-yinyang-thumb.webp",
+      "before": 40704,
+      "after": 36920
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/croc-hippo-yinyang.webp",
+      "before": 196290,
+      "after": 163926
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/domed-china-case-thumb.webp",
+      "before": 32410,
+      "after": 29276
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/domed-china-case.webp",
+      "before": 139712,
+      "after": 109784
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/drama-mosaic-pendant-thumb.webp",
+      "before": 82890,
+      "after": 78082
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/drama-mosaic-pendant.webp",
+      "before": 215672,
+      "after": 182440
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/library-cabinet-thumb.webp",
+      "before": 30326,
+      "after": 26746
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/library-cabinet.webp",
+      "before": 127644,
+      "after": 97790
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/parlor-sofa-thumb.webp",
+      "before": 35202,
+      "after": 31316
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/parlor-sofa.webp",
+      "before": 169568,
+      "after": 130794
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/spider-web-necklace-thumb.webp",
+      "before": 23030,
+      "after": 20690
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/spider-web-necklace.webp",
+      "before": 116974,
+      "after": 98680
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/trunk-pineapple-bracelet-thumb.webp",
+      "before": 38418,
+      "after": 34750
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/trunk-pineapple-bracelet.webp",
+      "before": 109900,
+      "after": 87036
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/trunk-pineapple-necklace-thumb.webp",
+      "before": 21344,
+      "after": 19482
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/trunk-pineapple-necklace.webp",
+      "before": 58676,
+      "after": 45150
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/vip-lounge-thumb.webp",
+      "before": 33256,
+      "after": 30140
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/vip-lounge.webp",
+      "before": 157184,
+      "after": 122106
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/vortex-wave-chain-thumb.webp",
+      "before": 25220,
+      "after": 23336
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/vortex-wave-chain.webp",
+      "before": 149284,
+      "after": 119334
+    },
+    {
+      "file": "newsroom/index.html",
+      "before": 1080,
+      "after": 1080
+    },
+    {
+      "file": "studio-alley/index.html",
+      "before": 3589,
+      "after": 3589
+    }
+  ]
+}

@@ -2,7 +2,14 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { resolve } from 'node:path';
 
+const mediaOrigin = process.env.GH_MEDIA_ORIGIN;
 export default defineConfig({
+  experimental: mediaOrigin ? {
+    renderBuiltUrl(filename) {
+      return /\.(webp|glb|mp4|webm|jpg|hdr)$/i.test(filename)
+        ? new URL(filename, mediaOrigin).href : { relative: true };
+    }
+  } : undefined,
   base: './',
   plugins: [react()],
   build: {
