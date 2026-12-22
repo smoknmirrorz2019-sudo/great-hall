@@ -1,5 +1,7 @@
 // Tech Complex + Hangar test: hall loads no fleet, the lobby loads no fleet, the hangar loads all 57 vehicles,
 // views, rooms menu / route / tour / deep link, and a real click on a vehicle shows its name label.
+// On low (phones) the fleet streams in by proximity: the flight line and hovercraft at the entrance, the rest as the
+// visitor walks down the aisle; high (desktop) still pulls all 57 at the entrance.
 // usage: node tools/hangar-shots.mjs <q> <W> <H> [halldoor,lobby,entrance,wide,flyers,depot,motorpool,back,checks,click,deeplink] [outdir]
 process.env.PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS = '1';
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
@@ -44,10 +46,16 @@ const view = async (pos, look, room) => page.evaluate(({ pos, look, room }) => {
 const shot = async (name) => { await page.screenshot({ path: path.join(out, name), timeout: 180000 }); console.log('shot', path.join(outDir, name)); };
 const res = [];
 const check = (ok, msg) => { res.push(ok); console.log((ok ? 'PASS ' : 'FAIL ') + msg); };
-const fleetDone = async () => {
-  await page.waitForFunction(() => { const f = window.__hall.hangar.fleet; return f.started() && f.pending() === 0 && f.loaded() + f.failed() === f.total; }, null, { timeout: 300000, polling: 500 });
+const lowTier = q === 'low';
+const fleetIdle = async () => {
+  await page.waitForFunction(() => { const f = window.__hall.hangar.fleet; return f.started() && f.pending() === 0 && window.__hall.app.frame > 5; }, null, { timeout: 300000, polling: 500 });
   await frames(6);
 };
+const fleetDone = async () => {
+  await page.waitForFunction(() => { const f = window.__hall.hangar.fleet; return f.started() && f.pending() === 0 && f.requested() === f.total && f.loaded() + f.failed() === f.total; }, null, { timeout: 300000, polling: 500 });
+  await frames(6);
+};
+const fleetState = () => page.evaluate(() => { const f = window.__hall.hangar.fleet; return { total: f.total, requested: f.requested(), loaded: f.loaded(), failed: f.failed(), near: Number.isFinite(f.near()) ? f.near() : 'all' }; });
 if (first !== 'deeplink') {
   await frames(4);
   check(reqs.length === 0, 'hall first load fetched no fleet GLB and no meshopt decoder (' + reqs.length + ')');
@@ -67,15 +75,34 @@ for (const [name, pos, look, room] of views) {
   if (!want.has(name)) continue;
   await view(pos, look, room); await frames(4);
   if (name === 'halldoor' || name === 'lobby') check(!reqs.some((u) => u.endsWith('.glb')), `${name}: still no fleet GLB requested (${reqs.filter((u) => u.endsWith('.glb')).length})`);
-  if (room === 'hangar') await fleetDone();
+  if (room === 'hangar') { if (lowTier) await fleetIdle(); else await fleetDone(); }
   await shot(`70-hangar-${name}-${q}.png`);
 }
 if (want.has('checks') || want.has('click')) {
-  await view([-33.6, 1.75, 5.5], [-80, 8.5, 5.5], 'hangar'); await frames(3); await fleetDone();
-  const f = await page.evaluate(() => { const f = window.__hall.hangar.fleet; return { total: f.total, loaded: f.loaded(), failed: f.failed() }; });
-  check(f.total === 57 && f.loaded === 57 && f.failed === 0, 'fleet loaded inside the hangar: ' + JSON.stringify(f));
-  const glbs = reqs.filter((u) => u.endsWith('.glb'));
-  check(glbs.length === 57, `57 GLB files requested (${glbs.length}), ${(glbBytes / 1048576).toFixed(2)} MB`);
+  await view([-33.6, 1.75, 5.5], [-80, 8.5, 5.5], 'hangar'); await frames(3);
+  if (lowTier) {
+    await fleetIdle();
+    const f = await fleetState();
+    const glbs = reqs.filter((u) => u.endsWith('.glb'));
+    check(f.near === 50 && f.loaded === f.requested && f.loaded > 0 && f.loaded < f.total, 'low tier streams only the near vehicles at the entrance: ' + JSON.stringify(f));
+    check(glbs.length === f.loaded, `entrance requested only ${glbs.length} GLB files (${f.loaded} of ${f.total})`);
+    // walk down the aisle: each stop brings in the vehicles around it
+    const stops = [[-48.5, 2.4, 5.5, [-60, 1.2, -6]], [-68, 3.0, 5.5, [-96, 1.6, 16]], [-101, 2.4, 5.5, [-126, 0.6, 1]]];
+    let prev = f.loaded, grew = 0;
+    for (const [px, py, pz, lk] of stops) { await view([px, py, pz], lk, 'hangar'); await frames(3); await fleetIdle(); const n = (await fleetState()).loaded; if (n > prev) grew++; prev = n; }
+    await fleetDone();
+    const g = await fleetState();
+    check(g.loaded === 57 && g.failed === 0 && g.requested === 57, 'the whole fleet arrives as the visitor walks down the aisle: ' + JSON.stringify(g));
+    check(grew === stops.length, `every stop along the aisle loaded more vehicles (${grew} of ${stops.length}), then all 57 at the motor pool`);
+    const glbs2 = reqs.filter((u) => u.endsWith('.glb'));
+    check(glbs2.length === 57, `57 GLB files requested once the walk is done (${glbs2.length})`);
+  } else {
+    await fleetDone();
+    const f = await fleetState();
+    check(f.total === 57 && f.loaded === 57 && f.failed === 0, 'fleet loaded inside the hangar: ' + JSON.stringify(f));
+    const glbs = reqs.filter((u) => u.endsWith('.glb'));
+    check(glbs.length === 57, `57 GLB files requested (${glbs.length}), ${(glbBytes / 1048576).toFixed(2)} MB`);
+  }
 }
 if (want.has('checks')) {
   const r = await page.evaluate(() => {
@@ -100,7 +127,7 @@ if (want.has('checks')) {
   console.log('sizes', r.sizes.map((s) => `${s.id}:${s.sx}x${s.sz}/${s.fx}x${s.fz}`).join(' '));
 }
 if (want.has('click')) {
-  await view([-33.6, 1.75, 5.5], [-44, 2.0, 14.8], 'hangar'); await frames(4);
+  await view([-33.6, 1.75, 5.5], [-44, 2.0, 14.8], 'hangar'); await frames(4); await fleetIdle();
   const pt = await page.evaluate(() => { const h = window.__hall; const s = h.hangar.slots.find((x) => x.v.id === 'b23'); const p = s.root.getPosition().clone(); p.y += 0.6; const sc = h.camera.camera.worldToScreen(p); return [sc.x, sc.y]; });
   await page.mouse.click(pt[0], pt[1]);
   await frames(6);
@@ -112,9 +139,15 @@ if (want.has('deeplink')) {
   await frames(4);
   const r = await page.evaluate(() => ({ room: window.__hall.room() }));
   check(r.room === 'hangar', '?room=hangar deep link lands in the hangar: ' + JSON.stringify(r));
+  if (lowTier) {
+    await fleetIdle();
+    const start = await fleetState();
+    check(start.loaded > 0 && start.loaded < 57, 'deep link on low tier starts with the near vehicles: ' + JSON.stringify(start));
+    await view([-101, 2.4, 5.5], [-126, 0.6, 1], 'hangar'); await frames(3);
+  }
   await fleetDone();
-  const f = await page.evaluate(() => window.__hall.hangar.fleet.loaded());
-  check(f === 57, 'deep link loads the fleet: ' + f);
+  const f = await fleetState();
+  check(f.loaded === 57 && f.failed === 0 && f.requested === 57, 'deep link loads the fleet: ' + JSON.stringify(f));
 }
 console.log('fleet requests', reqs.length, 'glb MB', (glbBytes / 1048576).toFixed(2));
 console.log('ERRORS:', errors.length ? errors.join('\n') : 'none');
