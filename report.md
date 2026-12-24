@@ -115,13 +115,13 @@ The existing code already minifies/tree-shakes production JS, splits Stage 1 and
 - `npm run build:hybrid` uses Vite’s asset URL rendering hook to put media at an explicit HTTP(S) origin. Default: the live GitHub Pages site, with original workshop media. It retains local hall/Alley/Newsroom code and three small jewelry wall images, and loads Jewelry Studio against the remote base. `GH_MEDIA_ORIGIN` can point at the complete edition on a pinned IPFS gateway. That custom-gateway configuration is untested. The default Pages origin is mutable and must not be represented as immutable storage.
 - `fallback/index.html` is an explicitly labeled manual doorway; it does not pretend the full hall is locally packaged.
 
-Per-file originals, optimized sizes and encoder settings are saved in `docs/size-audit/optimization.json`. Full type/file inventories are in `deployed.json`, `sealed.json` and `hybrid.json` in that directory. `tools/audit-size.mjs`, `tools/room-budgets.mjs`, `tools/check-sealed.mjs` and `tools/check-routes.mjs` make the audit and checks repeatable. See `docs/SEALED-BUILD.md` for commands.
+Snapshots were regenerated after merging main (including PR #2); a second `npm run audit:snapshots` run reproduced every committed JSON byte-for-byte. Per-file originals, optimized sizes and encoder settings are saved in `docs/size-audit/optimization.json`. Full type/file inventories are in `deployed.json`, `sealed.json` and `hybrid.json` in that directory. `tools/audit-size.mjs`, `tools/room-budgets.mjs`, `tools/check-sealed.mjs` and `tools/check-routes.mjs` make the audit and checks repeatable. See `docs/SEALED-BUILD.md` for commands.
 
 ## Verification and limits
 
 - Production Vite build, complete sealed build and hybrid build succeeded. Full inventories were measured from the generated directories.
 - Structural/media checks passed for **63 GLBs, 214 WebP files and 15 animations**. All geometry, material/scene definitions and normal-map bytes remain intact; every optimized texture decodes, and artwork/animation dimensions and timing match the reference.
-- **32 cold-route visits** (16 routes × before/after) completed with **zero missing local assets or uncaught JavaScript errors**. Both editions loaded **all 57 Hangar vehicles** with zero fleet failures and displayed **all 15 Organ Loft animations**. Hall entry fetched no fleet, organ-loop or jewelry-case media, confirming the existing deferral behavior.
+- **32 cold-route visits** (16 routes × before/after) completed with **zero missing local assets or uncaught JavaScript errors**. The updated build visits the Hangar at `?q=low`, where since PR #2 it loads the **entrance vista only (15 of 57 vehicles)** and streams the rest as the visitor walks; the reference edition still loads **57 of 57** on entry. Zero fleet failures in both, and **all 15 Organ Loft animations** displayed in both. Hall entry fetched no fleet, organ-loop or jewelry-case media, confirming the existing deferral behavior.
 - Requested bytes below are unique raw local files per visit, including subframes, with a new browser context per route. Intros are disabled; `q=low` is used except `q=high` for the Organ Loft. The headless runner pauses continuous hall rendering after initialization while assets settle, then renders a screenshot. These are reproducible scenario measurements, not whole-site upload budgets, exhaustive interaction coverage, or HTTP-compressed transfer totals. Visiting a painting/case can request more than a cold-room entry. The isolated jewelry checks below explicitly exercise the large models beyond the default room view.
 - The **three largest jewelry GLBs** (Iris, Owl of the Castles, Mosaic Lady) were rendered before/after in an isolated Three.js viewer under identical HDR lighting, with matching bounds and no page errors. Visual inspection of the 800px Iris comparison shows closely matching shape, color and detail. This is a focused texture/model comparison, not a claim that every UI action was exhaustively tested.
 - Three full-resolution art samples measured SSIM **0.995274** (Casbah panorama), **0.985568** (Founder hero), and **0.988683** (Velvet Note). These sample metrics support the fidelity check but do not prove perceptual identity across all imagery.
@@ -133,22 +133,22 @@ Per-file originals, optimized sizes and encoder settings are saved in `docs/size
 
 | Route / room | Before bytes | Optimized bytes |
 |---|---:|---:|
-| `hall` | 2,589,650 | 2,587,915 |
-| `corridor` | 3,470,578 | 3,417,257 |
-| `dynasty` | 2,741,776 | 2,731,967 |
-| `radio` | 3,507,122 | 3,465,677 |
-| `terminal` | 2,802,772 | 2,791,657 |
-| `tokenlab` | 2,741,776 | 2,731,967 |
-| `founder` | 3,009,164 | 2,980,109 |
-| `casbah` | 3,333,550 | 3,313,981 |
-| `rotunda` | 3,333,550 | 3,313,981 |
-| `organ` | 13,464,858 | 13,454,447 |
-| `tech` | 2,589,650 | 2,587,915 |
-| `hangar` | 17,489,047 | 16,532,928 |
-| `jewelry` | 5,586,110 | 5,496,201 |
-| `studio-alley` | 2,604,990 | 2,603,255 |
-| `stage` | 753,870 | 752,932 |
-| `newsroom` | 260,028 | 257,745 |
+| `hall` | 2,589,650 | 2,590,177 |
+| `corridor` | 3,470,578 | 3,419,519 |
+| `dynasty` | 2,741,776 | 2,734,229 |
+| `radio` | 3,507,122 | 3,467,939 |
+| `terminal` | 2,802,772 | 2,793,919 |
+| `tokenlab` | 2,741,776 | 2,734,229 |
+| `founder` | 3,009,164 | 2,982,371 |
+| `casbah` | 3,333,550 | 3,316,243 |
+| `rotunda` | 3,333,550 | 3,316,243 |
+| `organ` | 13,464,858 | 13,456,709 |
+| `tech` | 2,589,650 | 2,590,177 |
+| `hangar` | 17,489,047 | 7,785,742 |
+| `jewelry` | 5,586,110 | 5,498,463 |
+| `studio-alley` | 2,604,990 | 2,605,517 |
+| `stage` | 753,870 | 753,870 |
+| `newsroom` | 260,028 | 260,028 |
 
 The Jewelry cold route loads the default studio view and lighting, not every optional showcase model. Stage 1 is measured as its standalone `studio-alley/?stage=1` route. Full request manifests and observed room/fleet/animation states are preserved in `docs/size-audit/routes-before.json` and `routes-after.json`.
 
