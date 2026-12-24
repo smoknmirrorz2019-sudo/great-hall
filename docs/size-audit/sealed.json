@@ -1,0 +1,1308 @@
+{
+  "root": "dist-sealed",
+  "total": 58666726,
+  "count": 302,
+  "types": {
+    ".js": 4560961,
+    ".glb": 26341188,
+    ".hdr": 1615248,
+    ".webp": 23479200,
+    ".mp4": 1592612,
+    ".webm": 453876,
+    ".jpg": 541550,
+    ".css": 71616,
+    ".html": 10475
+  },
+  "top20": [
+    {
+      "file": "assets/main-CoMz4QWm.js",
+      "bytes": 2570068
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G14-owl-of-the-castles.glb",
+      "bytes": 2364404
+    },
+    {
+      "file": "jewelry-studio/forge-mock/piece.glb",
+      "bytes": 2286496
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G20-mosaic-lady.glb",
+      "bytes": 2146976
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G04-iris.glb",
+      "bytes": 2059732
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/32-serpent-crown-josephine.glb",
+      "bytes": 1830384
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G09-horse-cameo-collar.glb",
+      "bytes": 1734424
+    },
+    {
+      "file": "jewelry-studio/hdr/studio_small_09_1k.hdr",
+      "bytes": 1615248
+    },
+    {
+      "file": "assets/organ-32-CdqyCFkN.webp",
+      "bytes": 1456882
+    },
+    {
+      "file": "assets/v04_tow_truck_hero-CKtmHeVd.glb",
+      "bytes": 1177252
+    },
+    {
+      "file": "assets/v17_streamline_bus_hero-CYN2oQWa.glb",
+      "bytes": 1063484
+    },
+    {
+      "file": "assets/b42_hovercraft_long_ramp_hero-D9ETlwZF.glb",
+      "bytes": 1051696
+    },
+    {
+      "file": "assets/hyperspace-0d4W7lGB.mp4",
+      "bytes": 1046605
+    },
+    {
+      "file": "jewelry-studio/assets/index-BxYN-VF-.js",
+      "bytes": 993987
+    },
+    {
+      "file": "assets/b10_hovercraft_maroon_dome_hero-CsnXqehI.glb",
+      "bytes": 954240
+    },
+    {
+      "file": "assets/organ-19-DpczxPQ1.webp",
+      "bytes": 928462
+    },
+    {
+      "file": "assets/organ-25-BRxCpvmp.webp",
+      "bytes": 846750
+    },
+    {
+      "file": "assets/organ-24-D0Xk1WHk.webp",
+      "bytes": 816930
+    },
+    {
+      "file": "assets/organ-28-wQhtrr2o.webp",
+      "bytes": 774508
+    },
+    {
+      "file": "assets/organ-21-Dpxm_NVB.webp",
+      "bytes": 747478
+    }
+  ],
+  "files": [
+    {
+      "file": "assets/main-CoMz4QWm.js",
+      "bytes": 2570068
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G14-owl-of-the-castles.glb",
+      "bytes": 2364404
+    },
+    {
+      "file": "jewelry-studio/forge-mock/piece.glb",
+      "bytes": 2286496
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G20-mosaic-lady.glb",
+      "bytes": 2146976
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G04-iris.glb",
+      "bytes": 2059732
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/32-serpent-crown-josephine.glb",
+      "bytes": 1830384
+    },
+    {
+      "file": "jewelry-studio/showcase/3d/G09-horse-cameo-collar.glb",
+      "bytes": 1734424
+    },
+    {
+      "file": "jewelry-studio/hdr/studio_small_09_1k.hdr",
+      "bytes": 1615248
+    },
+    {
+      "file": "assets/organ-32-CdqyCFkN.webp",
+      "bytes": 1456882
+    },
+    {
+      "file": "assets/v04_tow_truck_hero-CKtmHeVd.glb",
+      "bytes": 1177252
+    },
+    {
+      "file": "assets/v17_streamline_bus_hero-CYN2oQWa.glb",
+      "bytes": 1063484
+    },
+    {
+      "file": "assets/b42_hovercraft_long_ramp_hero-D9ETlwZF.glb",
+      "bytes": 1051696
+    },
+    {
+      "file": "assets/hyperspace-0d4W7lGB.mp4",
+      "bytes": 1046605
+    },
+    {
+      "file": "jewelry-studio/assets/index-BxYN-VF-.js",
+      "bytes": 993987
+    },
+    {
+      "file": "assets/b10_hovercraft_maroon_dome_hero-CsnXqehI.glb",
+      "bytes": 954240
+    },
+    {
+      "file": "assets/organ-19-DpczxPQ1.webp",
+      "bytes": 928462
+    },
+    {
+      "file": "assets/organ-25-BRxCpvmp.webp",
+      "bytes": 846750
+    },
+    {
+      "file": "assets/organ-24-D0Xk1WHk.webp",
+      "bytes": 816930
+    },
+    {
+      "file": "assets/organ-28-wQhtrr2o.webp",
+      "bytes": 774508
+    },
+    {
+      "file": "assets/organ-21-Dpxm_NVB.webp",
+      "bytes": 747478
+    },
+    {
+      "file": "assets/stage-BgpE6DHE.js",
+      "bytes": 735873
+    },
+    {
+      "file": "assets/organ-27-D6DnwTFV.webp",
+      "bytes": 692356
+    },
+    {
+      "file": "assets/organ-22-Blp-bn9n.webp",
+      "bytes": 589384
+    },
+    {
+      "file": "assets/organ-26-DIt9kg5T.webp",
+      "bytes": 583710
+    },
+    {
+      "file": "assets/organ-23-Ca0E8DNf.webp",
+      "bytes": 580562
+    },
+    {
+      "file": "assets/organ-31-OSuQ0Jks.webp",
+      "bytes": 561620
+    },
+    {
+      "file": "assets/organ-29-DTs0rysC.webp",
+      "bytes": 548028
+    },
+    {
+      "file": "assets/organ-33-C08iLAWT.webp",
+      "bytes": 535758
+    },
+    {
+      "file": "assets/organ-30-By6wjbhH.webp",
+      "bytes": 485728
+    },
+    {
+      "file": "assets/v01_flatbed_truck-C_khAgvm.glb",
+      "bytes": 385836
+    },
+    {
+      "file": "assets/organ-20-BNeVi8RG.webp",
+      "bytes": 362124
+    },
+    {
+      "file": "assets/smoke-portrait-wP9xA7h0.mp4",
+      "bytes": 334048
+    },
+    {
+      "file": "assets/smoke-portrait-JJq5a14S.webm",
+      "bytes": 304511
+    },
+    {
+      "file": "assets/b06_amphib_car_teal-C9_KjRVU.glb",
+      "bytes": 294760
+    },
+    {
+      "file": "assets/b16_hovercraft_cream_ramp-B0fI9Yq6.glb",
+      "bytes": 294588
+    },
+    {
+      "file": "assets/v15_expandable_rv-CEmfbgjp.glb",
+      "bytes": 277716
+    },
+    {
+      "file": "assets/v05_pickup_a-DSkUY9cu.glb",
+      "bytes": 264072
+    },
+    {
+      "file": "assets/b14_minivan_cream_open-Dcwa8mzu.glb",
+      "bytes": 263404
+    },
+    {
+      "file": "assets/b15_minivan_micro_open-DM7Yvcmh.glb",
+      "bytes": 250000
+    },
+    {
+      "file": "assets/b46_egg_caravan-CvALD9I2.glb",
+      "bytes": 239868
+    },
+    {
+      "file": "assets/b11_wagon_maroon_open-JS-pp3GP.glb",
+      "bytes": 237320
+    },
+    {
+      "file": "jewelry-studio/forge-mock/render-2.jpg",
+      "bytes": 235602
+    },
+    {
+      "file": "assets/v09_school_bus-BAJlNJZh.glb",
+      "bytes": 235412
+    },
+    {
+      "file": "jewelry-studio/forge-mock/render-1.jpg",
+      "bytes": 234661
+    },
+    {
+      "file": "assets/b40_vintage_pink_open-D5qZs70m.glb",
+      "bytes": 233872
+    },
+    {
+      "file": "assets/v13_night_bus_glow-8H7xiYO8.glb",
+      "bytes": 233104
+    },
+    {
+      "file": "assets/newsroom-dDhS-Aii.js",
+      "bytes": 231212
+    },
+    {
+      "file": "assets/b12_cargo_van_grey_a-DNQwjVfI.glb",
+      "bytes": 226600
+    },
+    {
+      "file": "jewelry-studio/showcase/G14-owl-of-the-castles-original.webp",
+      "bytes": 226220
+    },
+    {
+      "file": "assets/b35_minivan_maroon_open-QyjSeTCU.glb",
+      "bytes": 225144
+    },
+    {
+      "file": "assets/b09_sedan_blue_open-DKs0Jjgg.glb",
+      "bytes": 224684
+    },
+    {
+      "file": "assets/b29_cargo_van_grey_b-CoPz8hM1.glb",
+      "bytes": 216980
+    },
+    {
+      "file": "assets/b27_wagon_blue_open-zClQSWyc.glb",
+      "bytes": 215468
+    },
+    {
+      "file": "assets/v06_pickup_b-DqLKmFfV.glb",
+      "bytes": 214072
+    },
+    {
+      "file": "assets/wall-loop-DAVF37lg.mp4",
+      "bytes": 211959
+    },
+    {
+      "file": "jewelry-studio/showcase/G20-mosaic-lady-original.webp",
+      "bytes": 211358
+    },
+    {
+      "file": "assets/b26_mini_propeller-HH4pt4Yk.glb",
+      "bytes": 209228
+    },
+    {
+      "file": "assets/b03_limo_van_mirage-gJtIzrlz.glb",
+      "bytes": 205948
+    },
+    {
+      "file": "assets/b23_evtol_quad-DP1MQgwV.glb",
+      "bytes": 204224
+    },
+    {
+      "file": "assets/b33_convertible_pink-Q7mkysNJ.glb",
+      "bytes": 201124
+    },
+    {
+      "file": "assets/b31_convertible_mint-kq-j-mJp.glb",
+      "bytes": 200436
+    },
+    {
+      "file": "assets/b37_minivan_white_open-CE81Z8UO.glb",
+      "bytes": 199564
+    },
+    {
+      "file": "assets/v18_maroon_coach-B08ZcLBE.glb",
+      "bytes": 199552
+    },
+    {
+      "file": "assets/v08_popup_camper-C-6ZX1k9.glb",
+      "bytes": 198892
+    },
+    {
+      "file": "assets/poster-comfort-873c9b-B6WlwzCx.webp",
+      "bytes": 198340
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/drama-mosaic-pendant.webp",
+      "bytes": 182440
+    },
+    {
+      "file": "assets/poster-casbah-e73ce1-BLsYPBAJ.webp",
+      "bytes": 180676
+    },
+    {
+      "file": "assets/panorama-7e106e-DkBTxu41.webp",
+      "bytes": 177458
+    },
+    {
+      "file": "assets/poster-transit-7e8733-CS_10xYD.webp",
+      "bytes": 177456
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-photo-2.webp",
+      "bytes": 176364
+    },
+    {
+      "file": "assets/v11_box_truck-CkXVlyvm.glb",
+      "bytes": 175596
+    },
+    {
+      "file": "assets/spirit-1eb960-CnuP2y5x.webp",
+      "bytes": 175458
+    },
+    {
+      "file": "assets/b34_hovercraft_whisper-D021M9Ax.glb",
+      "bytes": 175400
+    },
+    {
+      "file": "assets/b54_vintage_limo-B_nLQ1pv.glb",
+      "bytes": 174048
+    },
+    {
+      "file": "assets/poster-hilltown-b22b01-DTWqnG4t.webp",
+      "bytes": 170138
+    },
+    {
+      "file": "assets/bayou-2c0687-CZoTLWAi.webp",
+      "bytes": 165690
+    },
+    {
+      "file": "assets/v14_night_bus-DRLy80n1.glb",
+      "bytes": 165456
+    },
+    {
+      "file": "assets/v12_green_sedan-DEtRnp1o.glb",
+      "bytes": 165368
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/croc-hippo-yinyang.webp",
+      "bytes": 163926
+    },
+    {
+      "file": "assets/hydroponic-e00bf1-KJ-AEhyC.webp",
+      "bytes": 161530
+    },
+    {
+      "file": "assets/maker-620055-CayXi1Cm.webp",
+      "bytes": 161126
+    },
+    {
+      "file": "assets/v16_silver_van-CJ20XYTH.glb",
+      "bytes": 158668
+    },
+    {
+      "file": "assets/atrium-a82695-Dl3ElhYi.webp",
+      "bytes": 157180
+    },
+    {
+      "file": "assets/maker-f3ace9-BjI9lxOV.webp",
+      "bytes": 155172
+    },
+    {
+      "file": "assets/vinyl-vault-3c37eb-Cs4QLEJc.webp",
+      "bytes": 153342
+    },
+    {
+      "file": "assets/fuller-crown-ce0af1-6Co3accM.webp",
+      "bytes": 152768
+    },
+    {
+      "file": "assets/v02_limo_van-C7UgcdnN.glb",
+      "bytes": 150404
+    },
+    {
+      "file": "assets/wall-loop-BcMpcyns.webm",
+      "bytes": 149365
+    },
+    {
+      "file": "assets/night-dome-411157-C78bLgi_.webp",
+      "bytes": 145826
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-photo.webp",
+      "bytes": 145068
+    },
+    {
+      "file": "assets/night-dome-56ad70-DY_zqB_l.webp",
+      "bytes": 144756
+    },
+    {
+      "file": "assets/spirit-3e4a17-xvkIwIDp.webp",
+      "bytes": 143174
+    },
+    {
+      "file": "assets/spirit-b967dd-DD9TJdhA.webp",
+      "bytes": 142692
+    },
+    {
+      "file": "assets/b25_mini_maroon-Dy4qDDjU.glb",
+      "bytes": 139624
+    },
+    {
+      "file": "assets/b36_evtol_winged_maroon-BIz3FywF.glb",
+      "bytes": 138572
+    },
+    {
+      "file": "assets/b58_flying_car_pod-MhMcxLk9.glb",
+      "bytes": 137988
+    },
+    {
+      "file": "assets/b05_air_taxi_winged-CZOZhnhD.glb",
+      "bytes": 137808
+    },
+    {
+      "file": "assets/vinyl-vault-f46df5-Bzipdt83.webp",
+      "bytes": 134070
+    },
+    {
+      "file": "assets/b47_egg_motorhome-7_zPXA7o.glb",
+      "bytes": 133480
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-photo.webp",
+      "bytes": 132458
+    },
+    {
+      "file": "jewelry-studio/showcase/G09-horse-cameo-collar-original.webp",
+      "bytes": 131744
+    },
+    {
+      "file": "assets/b21_sedan_cream-Bke-Tt-k.glb",
+      "bytes": 131480
+    },
+    {
+      "file": "assets/b41_wagon_cream_hatch-JMUIrAvs.glb",
+      "bytes": 131472
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/parlor-sofa.webp",
+      "bytes": 130794
+    },
+    {
+      "file": "assets/v10_landyacht_rv-BupN9aJm.glb",
+      "bytes": 129840
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/41f8cd.webp",
+      "bytes": 124752
+    },
+    {
+      "file": "assets/b17_wagon_teal_hatch-DS-u2UXk.glb",
+      "bytes": 124140
+    },
+    {
+      "file": "assets/b55_cabover_hauler_grey-D551o6CR.glb",
+      "bytes": 123120
+    },
+    {
+      "file": "jewelry-studio/showcase/02-gothic-reliquary-pendant-sheet.webp",
+      "bytes": 122766
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/vip-lounge.webp",
+      "bytes": 122106
+    },
+    {
+      "file": "assets/b28_sedan_yellow-CPcxt7nh.glb",
+      "bytes": 121240
+    },
+    {
+      "file": "assets/night-dome-38fc7c-qhsuMusC.webp",
+      "bytes": 120716
+    },
+    {
+      "file": "assets/v07_navy_coach-j22v4IOz.glb",
+      "bytes": 120356
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/vortex-wave-chain.webp",
+      "bytes": 119334
+    },
+    {
+      "file": "assets/b52_wagon_pink-BByyPte8.glb",
+      "bytes": 118476
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/71330a.webp",
+      "bytes": 116698
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/be736f.webp",
+      "bytes": 116408
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/croc-hippo-figurine.webp",
+      "bytes": 116224
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/0666f1.webp",
+      "bytes": 115376
+    },
+    {
+      "file": "assets/spirit-8d29b1-BzgnXHir.webp",
+      "bytes": 114266
+    },
+    {
+      "file": "jewelry-studio/showcase/01-renaissance-figural-pendant-sheet.webp",
+      "bytes": 114070
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo.webp",
+      "bytes": 113466
+    },
+    {
+      "file": "assets/atrium-5bd24d-CjpywAyP.webp",
+      "bytes": 113338
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/3faaef.webp",
+      "bytes": 111212
+    },
+    {
+      "file": "assets/b49_mini_pink-C_EALcoV.glb",
+      "bytes": 110484
+    },
+    {
+      "file": "assets/bayou-028eba-G8Bnsjcd.webp",
+      "bytes": 110004
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/domed-china-case.webp",
+      "bytes": 109784
+    },
+    {
+      "file": "assets/female-creatives-95ed6f-BAZFgEh9.webp",
+      "bytes": 106374
+    },
+    {
+      "file": "assets/b43_minibus_cream-BB7MPkkc.glb",
+      "bytes": 103672
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-photo-2-800.webp",
+      "bytes": 102576
+    },
+    {
+      "file": "assets/b53_coach_maroon_cream-D0eHRQdl.glb",
+      "bytes": 99732
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/0a928f.webp",
+      "bytes": 99112
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/spider-web-necklace.webp",
+      "bytes": 98680
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/9d8346.webp",
+      "bytes": 98274
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/library-cabinet.webp",
+      "bytes": 97790
+    },
+    {
+      "file": "jewelry-studio/showcase/12-s-scroll-cuff-sheet.webp",
+      "bytes": 96908
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/88ebde.webp",
+      "bytes": 94580
+    },
+    {
+      "file": "assets/b13_coupe_cream-Cw8NMdoj.glb",
+      "bytes": 93328
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/68d1d7.webp",
+      "bytes": 90204
+    },
+    {
+      "file": "assets/b51_sedan_blue-D0GBJ2Gm.glb",
+      "bytes": 89636
+    },
+    {
+      "file": "assets/v03_gold_minivan-DdVJ_ArY.glb",
+      "bytes": 89192
+    },
+    {
+      "file": "assets/contact-grid-DvCug2YG.webp",
+      "bytes": 88992
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/trunk-pineapple-bracelet.webp",
+      "bytes": 87036
+    },
+    {
+      "file": "assets/gramophone-0102a0-BlTA3sSl.webp",
+      "bytes": 85230
+    },
+    {
+      "file": "jewelry-studio/showcase/G04-iris-original.webp",
+      "bytes": 83150
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-photo-1.webp",
+      "bytes": 83130
+    },
+    {
+      "file": "jewelry-studio/showcase/G14-owl-of-the-castles-original-800.webp",
+      "bytes": 82160
+    },
+    {
+      "file": "assets/b22_sedan_silver-BYS2HbDM.glb",
+      "bytes": 81652
+    },
+    {
+      "file": "jewelry-studio/showcase/G20-mosaic-lady-original-800.webp",
+      "bytes": 80096
+    },
+    {
+      "file": "assets/bayou-6efd50-C2ysNxXJ.webp",
+      "bytes": 78472
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/drama-mosaic-pendant-thumb.webp",
+      "bytes": 78082
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-sheet.webp",
+      "bytes": 76114
+    },
+    {
+      "file": "assets/spirit-1eb960-sm-TNlsXTPe.webp",
+      "bytes": 73706
+    },
+    {
+      "file": "assets/velvet-note-c50720-h0GNz4Ia.webp",
+      "bytes": 71328
+    },
+    {
+      "file": "jewelry-studio/forge-mock/clean.jpg",
+      "bytes": 71287
+    },
+    {
+      "file": "assets/panorama-7e106e-sm-DD-DfRv7.webp",
+      "bytes": 70736
+    },
+    {
+      "file": "assets/poster-comfort-873c9b-sm-CwPvOZIA.webp",
+      "bytes": 69768
+    },
+    {
+      "file": "assets/poster-transit-7e8733-sm-Pzsiz-3_.webp",
+      "bytes": 67790
+    },
+    {
+      "file": "assets/speakeasy-25480e-7fjxvi5c.webp",
+      "bytes": 67474
+    },
+    {
+      "file": "assets/poster-casbah-e73ce1-sm-t1714Xvt.webp",
+      "bytes": 66996
+    },
+    {
+      "file": "assets/spirit-b967dd-sm-BELwj5JI.webp",
+      "bytes": 66610
+    },
+    {
+      "file": "jewelry-studio/showcase/14-coiled-armlet-pyramid-stud-sheet.webp",
+      "bytes": 66028
+    },
+    {
+      "file": "jewelry-studio/showcase/30-ornate-boot-motif-sheet.webp",
+      "bytes": 65294
+    },
+    {
+      "file": "jewelry-studio/showcase/25-engraved-arm-ring-sheet.webp",
+      "bytes": 65224
+    },
+    {
+      "file": "jewelry-studio/showcase/26-spiral-disc-brooch-sheet.webp",
+      "bytes": 64646
+    },
+    {
+      "file": "assets/spirit-3e4a17-sm-BUzW60fc.webp",
+      "bytes": 64090
+    },
+    {
+      "file": "jewelry-studio/showcase/04-filigree-scroll-bar-sheet.webp",
+      "bytes": 63774
+    },
+    {
+      "file": "jewelry-studio/showcase/20-crescent-boss-pendant-sheet.webp",
+      "bytes": 62900
+    },
+    {
+      "file": "jewelry-studio/showcase/16-knitted-chain-collar-ring-sheet.webp",
+      "bytes": 62408
+    },
+    {
+      "file": "assets/hydroponic-e00bf1-sm-3JktIfV5.webp",
+      "bytes": 62354
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-sheet.webp",
+      "bytes": 62064
+    },
+    {
+      "file": "jewelry-studio/showcase/10-bangle-stack-woman-sheet.webp",
+      "bytes": 61950
+    },
+    {
+      "file": "jewelry-studio/showcase/05-quatrefoil-pearl-blue-stone-brooch-sheet.webp",
+      "bytes": 61880
+    },
+    {
+      "file": "assets/poster-hilltown-b22b01-sm-Do-0Ruix.webp",
+      "bytes": 61838
+    },
+    {
+      "file": "assets/vinyl-vault-3c37eb-sm-D_koew73.webp",
+      "bytes": 61002
+    },
+    {
+      "file": "jewelry-studio/showcase/09-head-and-neck-jewelry-woman-sheet.webp",
+      "bytes": 60674
+    },
+    {
+      "file": "jewelry-studio/showcase/06-quatrefoil-red-stone-brooch-sheet.webp",
+      "bytes": 60254
+    },
+    {
+      "file": "assets/fuller-crown-ce0af1-sm-ZNrQaWU0.webp",
+      "bytes": 59690
+    },
+    {
+      "file": "jewelry-studio/showcase/11-bead-necklace-earrings-man-sheet.webp",
+      "bytes": 59062
+    },
+    {
+      "file": "assets/whispering-den-46f058-Bv-pyNsr.webp",
+      "bytes": 55418
+    },
+    {
+      "file": "assets/vinyl-vault-f46df5-sm-D34y12eX.webp",
+      "bytes": 55368
+    },
+    {
+      "file": "assets/maker-620055-sm-CEJp3es-.webp",
+      "bytes": 54784
+    },
+    {
+      "file": "jewelry-studio/showcase/24-animal-head-armlet-sheet.webp",
+      "bytes": 54346
+    },
+    {
+      "file": "jewelry-studio/showcase/29-ornate-shoe-motif-sheet.webp",
+      "bytes": 53564
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-sheet.webp",
+      "bytes": 52110
+    },
+    {
+      "file": "jewelry-studio/showcase/15-openwork-disc-fibula-sheet.webp",
+      "bytes": 51732
+    },
+    {
+      "file": "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+      "bytes": 51448
+    },
+    {
+      "file": "assets/organ-32-still-DE2OrV17.webp",
+      "bytes": 50764
+    },
+    {
+      "file": "assets/maker-f3ace9-sm-DoExfJfD.webp",
+      "bytes": 50552
+    },
+    {
+      "file": "jewelry-studio/showcase/19-braided-torc-animal-head-sheet.webp",
+      "bytes": 50474
+    },
+    {
+      "file": "assets/spirit-8d29b1-sm-DGADLzGr.webp",
+      "bytes": 50470
+    },
+    {
+      "file": "assets/atrium-a82695-sm-DWAhtWSH.webp",
+      "bytes": 50234
+    },
+    {
+      "file": "jewelry-studio/showcase/21-double-coil-knob-bracelet-sheet.webp",
+      "bytes": 50076
+    },
+    {
+      "file": "assets/night-dome-411157-sm-v47-wWkF.webp",
+      "bytes": 48798
+    },
+    {
+      "file": "jewelry-studio/showcase/27-twisted-neck-ring-pendant-sheet.webp",
+      "bytes": 48778
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-photo-1-800.webp",
+      "bytes": 48020
+    },
+    {
+      "file": "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+      "bytes": 47820
+    },
+    {
+      "file": "assets/night-dome-56ad70-sm-BLW9jhXG.webp",
+      "bytes": 46918
+    },
+    {
+      "file": "jewelry-studio/showcase/G09-horse-cameo-collar-original-800.webp",
+      "bytes": 46326
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/trunk-pineapple-necklace.webp",
+      "bytes": 45150
+    },
+    {
+      "file": "assets/bayou-028eba-sm-DbklUNjL.webp",
+      "bytes": 44784
+    },
+    {
+      "file": "assets/tux-mirror-CS5EcSbU.webp",
+      "bytes": 44162
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-photo-800.webp",
+      "bytes": 44046
+    },
+    {
+      "file": "jewelry-studio/showcase/13-twisted-torc-spiral-terminal-sheet.webp",
+      "bytes": 43814
+    },
+    {
+      "file": "jewelry-studio/showcase/18-spiral-clasp-detail-sheet.webp",
+      "bytes": 43064
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-photo-800.webp",
+      "bytes": 41772
+    },
+    {
+      "file": "assets/female-creatives-95ed6f-sm-DPHTydWo.webp",
+      "bytes": 41480
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-sheet.webp",
+      "bytes": 40976
+    },
+    {
+      "file": "jewelry-studio/showcase/17-triple-spiral-ring-sheet.webp",
+      "bytes": 40888
+    },
+    {
+      "file": "jewelry-studio/showcase/22-spiral-arm-ring-sheet.webp",
+      "bytes": 40696
+    },
+    {
+      "file": "jewelry-studio/showcase/28-horse-bard-motif-sheet.webp",
+      "bytes": 40522
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo-800.webp",
+      "bytes": 40500
+    },
+    {
+      "file": "jewelry-studio/showcase/02-gothic-reliquary-pendant-sheet-thumb.webp",
+      "bytes": 39382
+    },
+    {
+      "file": "assets/night-dome-38fc7c-sm-BRXKeMcD.webp",
+      "bytes": 39174
+    },
+    {
+      "file": "assets/hero-smoke-crown-sscrsFw0.webp",
+      "bytes": 37184
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/croc-hippo-yinyang-thumb.webp",
+      "bytes": 36920
+    },
+    {
+      "file": "jewelry-studio/showcase/23-open-cuff-dotted-terminals-sheet.webp",
+      "bytes": 36460
+    },
+    {
+      "file": "assets/atrium-5bd24d-sm-D4ZejEax.webp",
+      "bytes": 36124
+    },
+    {
+      "file": "assets/gramophone-0102a0-sm-C8TMafrA.webp",
+      "bytes": 35368
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/trunk-pineapple-bracelet-thumb.webp",
+      "bytes": 34750
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/41f8cd-thumb.webp",
+      "bytes": 33988
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/0666f1-thumb.webp",
+      "bytes": 32832
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/71330a-thumb.webp",
+      "bytes": 31982
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/be736f-thumb.webp",
+      "bytes": 31976
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/parlor-sofa-thumb.webp",
+      "bytes": 31316
+    },
+    {
+      "file": "assets/velvet-note-c50720-sm-YAR0w1hc.webp",
+      "bytes": 30930
+    },
+    {
+      "file": "assets/organ-19-still-B1HLeA-H.webp",
+      "bytes": 30802
+    },
+    {
+      "file": "assets/speakeasy-25480e-sm-Bet6NV-U.webp",
+      "bytes": 30362
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/vip-lounge-thumb.webp",
+      "bytes": 30140
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/domed-china-case-thumb.webp",
+      "bytes": 29276
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/3faaef-thumb.webp",
+      "bytes": 29096
+    },
+    {
+      "file": "assets/organ-25-still-DGiKFZEg.webp",
+      "bytes": 28630
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/0a928f-thumb.webp",
+      "bytes": 28350
+    },
+    {
+      "file": "jewelry-studio/showcase/G04-iris-original-800.webp",
+      "bytes": 28282
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/88ebde-thumb.webp",
+      "bytes": 27772
+    },
+    {
+      "file": "assets/organ-24-still-DAmPK7x4.webp",
+      "bytes": 27374
+    },
+    {
+      "file": "assets/contact-grid-sm-COt6yKWQ.webp",
+      "bytes": 27040
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/9d8346-thumb.webp",
+      "bytes": 26966
+    },
+    {
+      "file": "assets/newsroom-Bn82lCkV.css",
+      "bytes": 26957
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/library-cabinet-thumb.webp",
+      "bytes": 26746
+    },
+    {
+      "file": "assets/organ-28-still-uwGXyGPv.webp",
+      "bytes": 26330
+    },
+    {
+      "file": "assets/meshopt_decoder-B37wTMG9.js",
+      "bytes": 26289
+    },
+    {
+      "file": "assets/whispering-den-46f058-sm-DZrvD1mI.webp",
+      "bytes": 25922
+    },
+    {
+      "file": "assets/organ-21-still-CbWp8y8U.webp",
+      "bytes": 25806
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/68d1d7-thumb.webp",
+      "bytes": 25568
+    },
+    {
+      "file": "assets/organ-27-still-wj5po7gr.webp",
+      "bytes": 23888
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/vortex-wave-chain-thumb.webp",
+      "bytes": 23336
+    },
+    {
+      "file": "jewelry-studio/showcase/06-quatrefoil-red-stone-brooch-sheet-thumb.webp",
+      "bytes": 22768
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/croc-hippo-figurine-thumb.webp",
+      "bytes": 20994
+    },
+    {
+      "file": "jewelry-studio/showcase/05-quatrefoil-pearl-blue-stone-brooch-sheet-thumb.webp",
+      "bytes": 20960
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/spider-web-necklace-thumb.webp",
+      "bytes": 20690
+    },
+    {
+      "file": "assets/organ-26-still-DAILIdYm.webp",
+      "bytes": 20012
+    },
+    {
+      "file": "assets/organ-22-still-DcAxX1bC.webp",
+      "bytes": 19930
+    },
+    {
+      "file": "jewelry-studio/assets/index-DakEvv3T.css",
+      "bytes": 19698
+    },
+    {
+      "file": "jewelry-studio/showcase/floor/trunk-pineapple-necklace-thumb.webp",
+      "bytes": 19482
+    },
+    {
+      "file": "jewelry-studio/showcase/01-renaissance-figural-pendant-sheet-thumb.webp",
+      "bytes": 19434
+    },
+    {
+      "file": "assets/organ-23-still-CKThn0um.webp",
+      "bytes": 19418
+    },
+    {
+      "file": "jewelry-studio/showcase/14-coiled-armlet-pyramid-stud-sheet-thumb.webp",
+      "bytes": 19160
+    },
+    {
+      "file": "assets/organ-31-still-DhZiQ6_7.webp",
+      "bytes": 19064
+    },
+    {
+      "file": "jewelry-studio/showcase/32-serpent-crown-josephine-sheet-thumb.webp",
+      "bytes": 18724
+    },
+    {
+      "file": "assets/tux-mirror-sm-CzJyDD6-.webp",
+      "bytes": 18394
+    },
+    {
+      "file": "assets/organ-29-still-BdZuridt.webp",
+      "bytes": 18300
+    },
+    {
+      "file": "jewelry-studio/showcase/09-head-and-neck-jewelry-woman-sheet-thumb.webp",
+      "bytes": 18004
+    },
+    {
+      "file": "jewelry-studio/showcase/25-engraved-arm-ring-sheet-thumb.webp",
+      "bytes": 17712
+    },
+    {
+      "file": "assets/organ-33-still-DLJt7l3G.webp",
+      "bytes": 17550
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-sheet-thumb.webp",
+      "bytes": 17476
+    },
+    {
+      "file": "jewelry-studio/showcase/11-bead-necklace-earrings-man-sheet-thumb.webp",
+      "bytes": 17316
+    },
+    {
+      "file": "jewelry-studio/showcase/12-s-scroll-cuff-sheet-thumb.webp",
+      "bytes": 17228
+    },
+    {
+      "file": "jewelry-studio/showcase/26-spiral-disc-brooch-sheet-thumb.webp",
+      "bytes": 17020
+    },
+    {
+      "file": "jewelry-studio/showcase/30-ornate-boot-motif-sheet-thumb.webp",
+      "bytes": 16844
+    },
+    {
+      "file": "assets/smoke-portrait-still-BU2iRlgB.webp",
+      "bytes": 16836
+    },
+    {
+      "file": "jewelry-studio/showcase/20-crescent-boss-pendant-sheet-thumb.webp",
+      "bytes": 16800
+    },
+    {
+      "file": "jewelry-studio/showcase/04-filigree-scroll-bar-sheet-thumb.webp",
+      "bytes": 16774
+    },
+    {
+      "file": "jewelry-studio/showcase/10-bangle-stack-woman-sheet-thumb.webp",
+      "bytes": 16490
+    },
+    {
+      "file": "assets/organ-30-still-nylRHO_m.webp",
+      "bytes": 16216
+    },
+    {
+      "file": "jewelry-studio/showcase/16-knitted-chain-collar-ring-sheet-thumb.webp",
+      "bytes": 16198
+    },
+    {
+      "file": "jewelry-studio/showcase/24-animal-head-armlet-sheet-thumb.webp",
+      "bytes": 15886
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-sheet-thumb.webp",
+      "bytes": 15848
+    },
+    {
+      "file": "jewelry-studio/showcase/21-double-coil-knob-bracelet-sheet-thumb.webp",
+      "bytes": 15726
+    },
+    {
+      "file": "jewelry-studio/showcase/19-braided-torc-animal-head-sheet-thumb.webp",
+      "bytes": 15570
+    },
+    {
+      "file": "assets/tux-marble-8qAjIIWs.webp",
+      "bytes": 15506
+    },
+    {
+      "file": "jewelry-studio/showcase/27-twisted-neck-ring-pendant-sheet-thumb.webp",
+      "bytes": 14854
+    },
+    {
+      "file": "jewelry-studio/showcase/29-ornate-shoe-motif-sheet-thumb.webp",
+      "bytes": 14584
+    },
+    {
+      "file": "jewelry-studio/showcase/18-spiral-clasp-detail-sheet-thumb.webp",
+      "bytes": 14554
+    },
+    {
+      "file": "assets/main-uqgOVhbY.css",
+      "bytes": 14085
+    },
+    {
+      "file": "jewelry-studio/showcase/17-triple-spiral-ring-sheet-thumb.webp",
+      "bytes": 13004
+    },
+    {
+      "file": "jewelry-studio/showcase/13-twisted-torc-spiral-terminal-sheet-thumb.webp",
+      "bytes": 12776
+    },
+    {
+      "file": "jewelry-studio/showcase/15-openwork-disc-fibula-sheet-thumb.webp",
+      "bytes": 12530
+    },
+    {
+      "file": "assets/hero-smoke-crown-sm-Kra6G0uH.webp",
+      "bytes": 12516
+    },
+    {
+      "file": "jewelry-studio/showcase/23-open-cuff-dotted-terminals-sheet-thumb.webp",
+      "bytes": 12486
+    },
+    {
+      "file": "assets/organ-20-still-BAYbW9-G.webp",
+      "bytes": 12168
+    },
+    {
+      "file": "jewelry-studio/showcase/28-horse-bard-motif-sheet-thumb.webp",
+      "bytes": 11446
+    },
+    {
+      "file": "assets/alley--Gz7AjVu.css",
+      "bytes": 10876
+    },
+    {
+      "file": "jewelry-studio/showcase/22-spiral-arm-ring-sheet-thumb.webp",
+      "bytes": 10446
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-sheet-thumb.webp",
+      "bytes": 9056
+    },
+    {
+      "file": "studio-alley/index.html",
+      "bytes": 3589
+    },
+    {
+      "file": "index.html",
+      "bytes": 3367
+    },
+    {
+      "file": "jewelry-studio/index.html",
+      "bytes": 2439
+    },
+    {
+      "file": "assets/preload-helper-Do0izRBh.js",
+      "bytes": 1878
+    },
+    {
+      "file": "newsroom/index.html",
+      "bytes": 1080
+    },
+    {
+      "file": "assets/alley-CtqKuGOG.js",
+      "bytes": 875
+    },
+    {
+      "file": "assets/rolldown-runtime-BLXQ4ufn.js",
+      "bytes": 779
+    }
+  ]
+}

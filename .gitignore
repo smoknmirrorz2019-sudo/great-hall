@@ -2,3 +2,9 @@ node_modules
 dist
 shots
 shots-*
+
+dist-sealed
+
+.baseline-site
+
+dist-hybrid

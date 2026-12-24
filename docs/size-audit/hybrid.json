@@ -1,0 +1,151 @@
+{
+  "root": "dist-hybrid",
+  "total": 3760136,
+  "count": 17,
+  "types": {
+    ".js": 3571342,
+    ".webp": 126318,
+    ".css": 51918,
+    ".html": 10558
+  },
+  "top20": [
+    {
+      "file": "assets/main-uojwcG6Y.js",
+      "bytes": 2574436
+    },
+    {
+      "file": "assets/stage-BgpE6DHE.js",
+      "bytes": 735873
+    },
+    {
+      "file": "assets/newsroom-dDhS-Aii.js",
+      "bytes": 231212
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-photo-800.webp",
+      "bytes": 44046
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-photo-800.webp",
+      "bytes": 41772
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo-800.webp",
+      "bytes": 40500
+    },
+    {
+      "file": "assets/newsroom-Bn82lCkV.css",
+      "bytes": 26957
+    },
+    {
+      "file": "assets/meshopt_decoder-B37wTMG9.js",
+      "bytes": 26289
+    },
+    {
+      "file": "assets/main-uqgOVhbY.css",
+      "bytes": 14085
+    },
+    {
+      "file": "assets/alley--Gz7AjVu.css",
+      "bytes": 10876
+    },
+    {
+      "file": "studio-alley/index.html",
+      "bytes": 3589
+    },
+    {
+      "file": "index.html",
+      "bytes": 3367
+    },
+    {
+      "file": "jewelry-studio/index.html",
+      "bytes": 2522
+    },
+    {
+      "file": "assets/preload-helper-Do0izRBh.js",
+      "bytes": 1878
+    },
+    {
+      "file": "newsroom/index.html",
+      "bytes": 1080
+    },
+    {
+      "file": "assets/alley-CtqKuGOG.js",
+      "bytes": 875
+    },
+    {
+      "file": "assets/rolldown-runtime-BLXQ4ufn.js",
+      "bytes": 779
+    }
+  ],
+  "files": [
+    {
+      "file": "assets/main-uojwcG6Y.js",
+      "bytes": 2574436
+    },
+    {
+      "file": "assets/stage-BgpE6DHE.js",
+      "bytes": 735873
+    },
+    {
+      "file": "assets/newsroom-dDhS-Aii.js",
+      "bytes": 231212
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-photo-800.webp",
+      "bytes": 44046
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-photo-800.webp",
+      "bytes": 41772
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo-800.webp",
+      "bytes": 40500
+    },
+    {
+      "file": "assets/newsroom-Bn82lCkV.css",
+      "bytes": 26957
+    },
+    {
+      "file": "assets/meshopt_decoder-B37wTMG9.js",
+      "bytes": 26289
+    },
+    {
+      "file": "assets/main-uqgOVhbY.css",
+      "bytes": 14085
+    },
+    {
+      "file": "assets/alley--Gz7AjVu.css",
+      "bytes": 10876
+    },
+    {
+      "file": "studio-alley/index.html",
+      "bytes": 3589
+    },
+    {
+      "file": "index.html",
+      "bytes": 3367
+    },
+    {
+      "file": "jewelry-studio/index.html",
+      "bytes": 2522
+    },
+    {
+      "file": "assets/preload-helper-Do0izRBh.js",
+      "bytes": 1878
+    },
+    {
+      "file": "newsroom/index.html",
+      "bytes": 1080
+    },
+    {
+      "file": "assets/alley-CtqKuGOG.js",
+      "bytes": 875
+    },
+    {
+      "file": "assets/rolldown-runtime-BLXQ4ufn.js",
+      "bytes": 779
+    }
+  ]
+}

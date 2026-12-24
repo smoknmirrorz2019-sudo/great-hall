@@ -1,0 +1,17 @@
+[
+  {
+    "source": "src/casbah/art/panorama-7e106e.webp",
+    "optimized": "dist-sealed/assets/panorama-7e106e-DkBTxu41.webp",
+    "ssim": 0.995274
+  },
+  {
+    "source": "src/art/founder/hero-smoke-crown.webp",
+    "optimized": "dist-sealed/assets/hero-smoke-crown-sscrsFw0.webp",
+    "ssim": 0.985568
+  },
+  {
+    "source": "src/rooms/dirttt-nap-radio/art/velvet-note-c50720.webp",
+    "optimized": "dist-sealed/assets/velvet-note-c50720-h0GNz4Ia.webp",
+    "ssim": 0.988683
+  }
+]
