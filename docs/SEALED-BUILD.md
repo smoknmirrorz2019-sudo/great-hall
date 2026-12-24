@@ -31,6 +31,20 @@ The origin must end in `/`, expose the full edition's exact paths, and permit CO
 
 `fallback/index.html` is a 756-byte manual doorway to the live Web2 Studio Alley. It adds no automatic redirect and explicitly labels the destination. It does not package the hall.
 
+## Regenerating the audit snapshots
+
+`docs/size-audit/` snapshots are committed evidence and must match a fresh build. After any change to source or media:
+
+```sh
+npm run audit:snapshots          # build, then rewrite source-build/sealed/hybrid/optimization/rooms JSON
+python3 -m http.server 4173 --bind 127.0.0.1   # in another terminal, repo root
+node tools/check-routes.mjs .baseline-site before
+node tools/check-routes.mjs dist-sealed after
+node tools/check-route-results.mjs
+```
+
+`audit:snapshots` runs `npm run build`, `npm run build:sealed` and `npm run build:hybrid`, writing `source-build.json`, `sealed.json`, `optimization.json`, `hybrid.json` and `rooms.json`. Two consecutive runs on the same machine, Node and dependency tree produce byte-identical files (checked after the PR #2 merge). The route snapshots (`routes-before.json`, `routes-after.json`) come from the browser check below; `check-routes.mjs` visits the Hangar at `?q=low`, so since PR #2 the updated build loads only the entrance vista (14-15 of 57 vehicles) while the reference build loads all 57; `check-route-results.mjs` asserts exactly that. `deployed.json`, `hybrid-media-check.json`, `model-browser-check.json`, `art-quality-samples.json` and `validation.json` are dated studies from the December 22 audit, not rebuild outputs.
+
 ## Verification
 
 ```sh

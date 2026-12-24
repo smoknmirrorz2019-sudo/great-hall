@@ -1,9 +1,9 @@
 {
   "root": "dist-sealed",
-  "total": 58661212,
+  "total": 58666726,
   "count": 302,
   "types": {
-    ".js": 4555447,
+    ".js": 4560961,
     ".glb": 26341188,
     ".hdr": 1615248,
     ".webp": 23479200,
@@ -15,8 +15,8 @@
   },
   "top20": [
     {
-      "file": "assets/main-B9iEmpQn.js",
-      "bytes": 2567823
+      "file": "assets/main-CoMz4QWm.js",
+      "bytes": 2570068
     },
     {
       "file": "jewelry-studio/showcase/3d/G14-owl-of-the-castles.glb",
@@ -97,8 +97,8 @@
   ],
   "files": [
     {
-      "file": "assets/main-B9iEmpQn.js",
-      "bytes": 2567823
+      "file": "assets/main-CoMz4QWm.js",
+      "bytes": 2570068
     },
     {
       "file": "jewelry-studio/showcase/3d/G14-owl-of-the-castles.glb",
@@ -177,8 +177,8 @@
       "bytes": 747478
     },
     {
-      "file": "assets/stage-CXWP4Pl-.js",
-      "bytes": 734952
+      "file": "assets/stage-BgpE6DHE.js",
+      "bytes": 735873
     },
     {
       "file": "assets/organ-27-D6DnwTFV.webp",
@@ -281,8 +281,8 @@
       "bytes": 233104
     },
     {
-      "file": "assets/newsroom-CsaQmHzj.js",
-      "bytes": 228929
+      "file": "assets/newsroom-dDhS-Aii.js",
+      "bytes": 231212
     },
     {
       "file": "assets/b12_cargo_van_grey_a-DNQwjVfI.glb",
@@ -1061,8 +1061,8 @@
       "bytes": 26330
     },
     {
-      "file": "assets/meshopt_decoder-CdCkxjyB.js",
-      "bytes": 26241
+      "file": "assets/meshopt_decoder-B37wTMG9.js",
+      "bytes": 26289
     },
     {
       "file": "assets/whispering-den-46f058-sm-DZrvD1mI.webp",
@@ -1289,15 +1289,15 @@
       "bytes": 2439
     },
     {
-      "file": "assets/preload-helper-zXA_Xm6D.js",
-      "bytes": 1861
+      "file": "assets/preload-helper-Do0izRBh.js",
+      "bytes": 1878
     },
     {
       "file": "newsroom/index.html",
       "bytes": 1080
     },
     {
-      "file": "assets/alley-5VfVcfQA.js",
+      "file": "assets/alley-CtqKuGOG.js",
       "bytes": 875
     },
     {

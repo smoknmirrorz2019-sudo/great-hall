@@ -7,7 +7,8 @@
     "build": "vite build",
     "preview": "vite preview --port 4173",
     "build:sealed": "node tools/build-sealed.mjs",
-    "build:hybrid": "node tools/build-hybrid.mjs"
+    "build:hybrid": "node tools/build-hybrid.mjs",
+    "audit:snapshots": "sh tools/refresh-snapshots.sh"
   },
   "keywords": [],
   "author": "",

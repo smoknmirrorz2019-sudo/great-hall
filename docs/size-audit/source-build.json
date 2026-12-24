@@ -1,9 +1,9 @@
 {
-  "root": "/tmp/before-dist",
-  "total": 37674227,
+  "root": "dist",
+  "total": 37674754,
   "count": 169,
   "types": {
-    ".js": 3566447,
+    ".js": 3566974,
     ".webp": 17128230,
     ".glb": 14873108,
     ".mp4": 1592612,
@@ -13,8 +13,8 @@
   },
   "top20": [
     {
-      "file": "assets/main-BfZygWRd.js",
-      "bytes": 2569541
+      "file": "assets/main-CoMz4QWm.js",
+      "bytes": 2570068
     },
     {
       "file": "assets/organ-32-CdqyCFkN.webp",
@@ -95,8 +95,8 @@
   ],
   "files": [
     {
-      "file": "assets/main-BfZygWRd.js",
-      "bytes": 2569541
+      "file": "assets/main-CoMz4QWm.js",
+      "bytes": 2570068
     },
     {
       "file": "assets/organ-32-CdqyCFkN.webp",

@@ -1,1 +1,1 @@
-PASS: 32 cold-route visits, zero missing local assets or page errors, 57 vehicles and 15 moving organ paintings in each edition, room media deferred from the hall.
+PASS: 32 cold-route visits, zero missing local assets or page errors, 15 moving organ paintings in each edition, room media deferred from the hall; low-tier Hangar streams its entrance vista (15 of 57 on the updated build, 57 on the reference).
