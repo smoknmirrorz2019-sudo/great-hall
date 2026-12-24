@@ -1,0 +1,1589 @@
+{
+  "edition": "slim",
+  "root": "dist-slim",
+  "origin": "https://smoknmirrorz2019-sudo.github.io/great-hall/",
+  "generatedAt": "2026-12-24T13:55:29.710Z",
+  "modes": {
+    "online": {
+      "routes": [
+        {
+          "mode": "online",
+          "route": "hall",
+          "localBytes": 2592221,
+          "localRequests": [
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "hall",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "corridor",
+          "localBytes": 3421563,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/contact-grid-sm-COt6yKWQ.webp",
+            "assets/female-creatives-95ed6f-sm-DPHTydWo.webp",
+            "assets/fuller-crown-ce0af1-sm-ZNrQaWU0.webp",
+            "assets/gramophone-0102a0-sm-C8TMafrA.webp",
+            "assets/hero-smoke-crown-sm-Kra6G0uH.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "assets/smoke-portrait-still-BU2iRlgB.webp",
+            "assets/speakeasy-25480e-sm-Bet6NV-U.webp",
+            "assets/spirit-1eb960-sm-TNlsXTPe.webp",
+            "assets/spirit-3e4a17-sm-BUzW60fc.webp",
+            "assets/spirit-8d29b1-sm-DGADLzGr.webp",
+            "assets/spirit-b967dd-sm-BELwj5JI.webp",
+            "assets/tux-marble-8qAjIIWs.webp",
+            "assets/tux-mirror-sm-CzJyDD6-.webp",
+            "assets/velvet-note-c50720-sm-YAR0w1hc.webp",
+            "assets/vinyl-vault-3c37eb-sm-D_koew73.webp",
+            "assets/vinyl-vault-f46df5-sm-D34y12eX.webp",
+            "assets/whispering-den-46f058-sm-DZrvD1mI.webp",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "corridor",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "dynasty",
+          "localBytes": 2736273,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "dynasty",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "radio",
+          "localBytes": 3469983,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/gramophone-0102a0-sm-C8TMafrA.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/organ-19-still-B1HLeA-H.webp",
+            "assets/organ-20-still-BAYbW9-G.webp",
+            "assets/organ-21-still-CbWp8y8U.webp",
+            "assets/organ-22-still-DcAxX1bC.webp",
+            "assets/organ-23-still-CKThn0um.webp",
+            "assets/organ-24-still-DAmPK7x4.webp",
+            "assets/organ-25-still-DGiKFZEg.webp",
+            "assets/organ-26-still-DAILIdYm.webp",
+            "assets/organ-27-still-wj5po7gr.webp",
+            "assets/organ-28-still-uwGXyGPv.webp",
+            "assets/organ-29-still-BdZuridt.webp",
+            "assets/organ-30-still-nylRHO_m.webp",
+            "assets/organ-31-still-DhZiQ6_7.webp",
+            "assets/organ-32-still-DE2OrV17.webp",
+            "assets/organ-33-still-DLJt7l3G.webp",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "assets/speakeasy-25480e-sm-Bet6NV-U.webp",
+            "assets/spirit-1eb960-sm-TNlsXTPe.webp",
+            "assets/spirit-3e4a17-sm-BUzW60fc.webp",
+            "assets/spirit-8d29b1-sm-DGADLzGr.webp",
+            "assets/spirit-b967dd-sm-BELwj5JI.webp",
+            "assets/velvet-note-c50720-sm-YAR0w1hc.webp",
+            "assets/whispering-den-46f058-sm-DZrvD1mI.webp",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "radio",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 15,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "terminal",
+          "localBytes": 2795963,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/fuller-crown-ce0af1-sm-ZNrQaWU0.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "terminal",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "tokenlab",
+          "localBytes": 2736273,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "tokenlab",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "founder",
+          "localBytes": 2984415,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/contact-grid-sm-COt6yKWQ.webp",
+            "assets/female-creatives-95ed6f-sm-DPHTydWo.webp",
+            "assets/hero-smoke-crown-sm-Kra6G0uH.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "assets/smoke-portrait-still-BU2iRlgB.webp",
+            "assets/tux-marble-8qAjIIWs.webp",
+            "assets/tux-mirror-sm-CzJyDD6-.webp",
+            "assets/vinyl-vault-3c37eb-sm-D_koew73.webp",
+            "assets/vinyl-vault-f46df5-sm-D34y12eX.webp",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "founder",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "casbah",
+          "localBytes": 3318287,
+          "localRequests": [
+            "assets/atrium-5bd24d-sm-D4ZejEax.webp",
+            "assets/atrium-a82695-sm-DWAhtWSH.webp",
+            "assets/hydroponic-e00bf1-sm-3JktIfV5.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/maker-620055-sm-CEJp3es-.webp",
+            "assets/maker-f3ace9-sm-DoExfJfD.webp",
+            "assets/night-dome-38fc7c-sm-BRXKeMcD.webp",
+            "assets/night-dome-411157-sm-v47-wWkF.webp",
+            "assets/night-dome-56ad70-sm-BLW9jhXG.webp",
+            "assets/panorama-7e106e-sm-DD-DfRv7.webp",
+            "assets/poster-casbah-e73ce1-sm-t1714Xvt.webp",
+            "assets/poster-comfort-873c9b-sm-CwPvOZIA.webp",
+            "assets/poster-hilltown-b22b01-sm-Do-0Ruix.webp",
+            "assets/poster-transit-7e8733-sm-Pzsiz-3_.webp",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "casbah",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "rotunda",
+          "localBytes": 3318287,
+          "localRequests": [
+            "assets/atrium-5bd24d-sm-D4ZejEax.webp",
+            "assets/atrium-a82695-sm-DWAhtWSH.webp",
+            "assets/hydroponic-e00bf1-sm-3JktIfV5.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/maker-620055-sm-CEJp3es-.webp",
+            "assets/maker-f3ace9-sm-DoExfJfD.webp",
+            "assets/night-dome-38fc7c-sm-BRXKeMcD.webp",
+            "assets/night-dome-411157-sm-v47-wWkF.webp",
+            "assets/night-dome-56ad70-sm-BLW9jhXG.webp",
+            "assets/panorama-7e106e-sm-DD-DfRv7.webp",
+            "assets/poster-casbah-e73ce1-sm-t1714Xvt.webp",
+            "assets/poster-comfort-873c9b-sm-CwPvOZIA.webp",
+            "assets/poster-hilltown-b22b01-sm-Do-0Ruix.webp",
+            "assets/poster-transit-7e8733-sm-Pzsiz-3_.webp",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "rotunda",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "organ",
+          "localBytes": 2948473,
+          "localRequests": [
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/organ-19-still-B1HLeA-H.webp",
+            "assets/organ-20-still-BAYbW9-G.webp",
+            "assets/organ-21-still-CbWp8y8U.webp",
+            "assets/organ-22-still-DcAxX1bC.webp",
+            "assets/organ-23-still-CKThn0um.webp",
+            "assets/organ-24-still-DAmPK7x4.webp",
+            "assets/organ-25-still-DGiKFZEg.webp",
+            "assets/organ-26-still-DAILIdYm.webp",
+            "assets/organ-27-still-wj5po7gr.webp",
+            "assets/organ-28-still-uwGXyGPv.webp",
+            "assets/organ-29-still-BdZuridt.webp",
+            "assets/organ-30-still-nylRHO_m.webp",
+            "assets/organ-31-still-DhZiQ6_7.webp",
+            "assets/organ-32-still-DE2OrV17.webp",
+            "assets/organ-33-still-DLJt7l3G.webp",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [
+            "/great-hall/assets/organ-19-DpczxPQ1.webp",
+            "/great-hall/assets/organ-20-BNeVi8RG.webp",
+            "/great-hall/assets/organ-21-Dpxm_NVB.webp",
+            "/great-hall/assets/organ-22-Blp-bn9n.webp",
+            "/great-hall/assets/organ-23-Ca0E8DNf.webp",
+            "/great-hall/assets/organ-24-D0Xk1WHk.webp",
+            "/great-hall/assets/organ-25-BRxCpvmp.webp",
+            "/great-hall/assets/organ-26-DIt9kg5T.webp",
+            "/great-hall/assets/organ-27-D6DnwTFV.webp",
+            "/great-hall/assets/organ-28-wQhtrr2o.webp",
+            "/great-hall/assets/organ-29-DTs0rysC.webp",
+            "/great-hall/assets/organ-30-By6wjbhH.webp",
+            "/great-hall/assets/organ-31-OSuQ0Jks.webp",
+            "/great-hall/assets/organ-32-CdqyCFkN.webp",
+            "/great-hall/assets/organ-33-C08iLAWT.webp"
+          ],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "organ",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 15,
+              "loaded": 15,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "tech",
+          "localBytes": 2592221,
+          "localRequests": [
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "tech",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "hangar",
+          "localBytes": 2618510,
+          "localRequests": [
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/meshopt_decoder-B37wTMG9.js",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [
+            "/great-hall/assets/b05_air_taxi_winged-CZOZhnhD.glb",
+            "/great-hall/assets/b10_hovercraft_maroon_dome_hero-CsnXqehI.glb",
+            "/great-hall/assets/b16_hovercraft_cream_ramp-B0fI9Yq6.glb",
+            "/great-hall/assets/b23_evtol_quad-DP1MQgwV.glb",
+            "/great-hall/assets/b34_hovercraft_whisper-D021M9Ax.glb",
+            "/great-hall/assets/b36_evtol_winged_maroon-BIz3FywF.glb",
+            "/great-hall/assets/b42_hovercraft_long_ramp_hero-D9ETlwZF.glb",
+            "/great-hall/assets/b53_coach_maroon_cream-D0eHRQdl.glb",
+            "/great-hall/assets/b55_cabover_hauler_grey-D551o6CR.glb",
+            "/great-hall/assets/b58_flying_car_pod-MhMcxLk9.glb",
+            "/great-hall/assets/v07_navy_coach-j22v4IOz.glb",
+            "/great-hall/assets/v09_school_bus-BAJlNJZh.glb",
+            "/great-hall/assets/v13_night_bus_glow-8H7xiYO8.glb",
+            "/great-hall/assets/v17_streamline_bus_hero-CYN2oQWa.glb",
+            "/great-hall/assets/v18_maroon_coach-B08ZcLBE.glb"
+          ],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "hangar",
+            "fleet": {
+              "total": 57,
+              "loaded": 15,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "studio-alley",
+          "localBytes": 2607561,
+          "localRequests": [
+            "assets/alley--Gz7AjVu.css",
+            "assets/alley-CtqKuGOG.js",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html",
+            "studio-alley/index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "hall",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "online",
+          "route": "stage",
+          "localBytes": 753870,
+          "localRequests": [
+            "assets/alley--Gz7AjVu.css",
+            "assets/alley-CtqKuGOG.js",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "assets/stage-BgpE6DHE.js",
+            "studio-alley/index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {}
+        },
+        {
+          "mode": "online",
+          "route": "newsroom",
+          "localBytes": 260028,
+          "localRequests": [
+            "assets/newsroom-Bn82lCkV.css",
+            "assets/newsroom-dDhS-Aii.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "newsroom/index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {}
+        }
+      ],
+      "jewelry": {
+        "mode": "online",
+        "probe": "jewelry-studio iframe",
+        "errors": [],
+        "consoleErrors": [],
+        "state": {
+          "iframe": true,
+          "loadingText": "Loading studio lighting…",
+          "loadingHidden": true,
+          "canvasWidth": 850,
+          "base": "https://smoknmirrorz2019-sudo.github.io/great-hall/jewelry-studio/"
+        }
+      }
+    },
+    "blocked": {
+      "routes": [
+        {
+          "mode": "blocked",
+          "route": "hall",
+          "localBytes": 2592221,
+          "localRequests": [
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "hall",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "corridor",
+          "localBytes": 3421563,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/contact-grid-sm-COt6yKWQ.webp",
+            "assets/female-creatives-95ed6f-sm-DPHTydWo.webp",
+            "assets/fuller-crown-ce0af1-sm-ZNrQaWU0.webp",
+            "assets/gramophone-0102a0-sm-C8TMafrA.webp",
+            "assets/hero-smoke-crown-sm-Kra6G0uH.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "assets/smoke-portrait-still-BU2iRlgB.webp",
+            "assets/speakeasy-25480e-sm-Bet6NV-U.webp",
+            "assets/spirit-1eb960-sm-TNlsXTPe.webp",
+            "assets/spirit-3e4a17-sm-BUzW60fc.webp",
+            "assets/spirit-8d29b1-sm-DGADLzGr.webp",
+            "assets/spirit-b967dd-sm-BELwj5JI.webp",
+            "assets/tux-marble-8qAjIIWs.webp",
+            "assets/tux-mirror-sm-CzJyDD6-.webp",
+            "assets/velvet-note-c50720-sm-YAR0w1hc.webp",
+            "assets/vinyl-vault-3c37eb-sm-D_koew73.webp",
+            "assets/vinyl-vault-f46df5-sm-D34y12eX.webp",
+            "assets/whispering-den-46f058-sm-DZrvD1mI.webp",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "corridor",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "dynasty",
+          "localBytes": 2736273,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "dynasty",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "radio",
+          "localBytes": 3469983,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/gramophone-0102a0-sm-C8TMafrA.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/organ-19-still-B1HLeA-H.webp",
+            "assets/organ-20-still-BAYbW9-G.webp",
+            "assets/organ-21-still-CbWp8y8U.webp",
+            "assets/organ-22-still-DcAxX1bC.webp",
+            "assets/organ-23-still-CKThn0um.webp",
+            "assets/organ-24-still-DAmPK7x4.webp",
+            "assets/organ-25-still-DGiKFZEg.webp",
+            "assets/organ-26-still-DAILIdYm.webp",
+            "assets/organ-27-still-wj5po7gr.webp",
+            "assets/organ-28-still-uwGXyGPv.webp",
+            "assets/organ-29-still-BdZuridt.webp",
+            "assets/organ-30-still-nylRHO_m.webp",
+            "assets/organ-31-still-DhZiQ6_7.webp",
+            "assets/organ-32-still-DE2OrV17.webp",
+            "assets/organ-33-still-DLJt7l3G.webp",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "assets/speakeasy-25480e-sm-Bet6NV-U.webp",
+            "assets/spirit-1eb960-sm-TNlsXTPe.webp",
+            "assets/spirit-3e4a17-sm-BUzW60fc.webp",
+            "assets/spirit-8d29b1-sm-DGADLzGr.webp",
+            "assets/spirit-b967dd-sm-BELwj5JI.webp",
+            "assets/velvet-note-c50720-sm-YAR0w1hc.webp",
+            "assets/whispering-den-46f058-sm-DZrvD1mI.webp",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "radio",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 15,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "terminal",
+          "localBytes": 2795963,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/fuller-crown-ce0af1-sm-ZNrQaWU0.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "terminal",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "tokenlab",
+          "localBytes": 2736273,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "tokenlab",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "founder",
+          "localBytes": 2984415,
+          "localRequests": [
+            "assets/bayou-028eba-sm-DbklUNjL.webp",
+            "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+            "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+            "assets/contact-grid-sm-COt6yKWQ.webp",
+            "assets/female-creatives-95ed6f-sm-DPHTydWo.webp",
+            "assets/hero-smoke-crown-sm-Kra6G0uH.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "assets/smoke-portrait-still-BU2iRlgB.webp",
+            "assets/tux-marble-8qAjIIWs.webp",
+            "assets/tux-mirror-sm-CzJyDD6-.webp",
+            "assets/vinyl-vault-3c37eb-sm-D_koew73.webp",
+            "assets/vinyl-vault-f46df5-sm-D34y12eX.webp",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "founder",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "casbah",
+          "localBytes": 3318287,
+          "localRequests": [
+            "assets/atrium-5bd24d-sm-D4ZejEax.webp",
+            "assets/atrium-a82695-sm-DWAhtWSH.webp",
+            "assets/hydroponic-e00bf1-sm-3JktIfV5.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/maker-620055-sm-CEJp3es-.webp",
+            "assets/maker-f3ace9-sm-DoExfJfD.webp",
+            "assets/night-dome-38fc7c-sm-BRXKeMcD.webp",
+            "assets/night-dome-411157-sm-v47-wWkF.webp",
+            "assets/night-dome-56ad70-sm-BLW9jhXG.webp",
+            "assets/panorama-7e106e-sm-DD-DfRv7.webp",
+            "assets/poster-casbah-e73ce1-sm-t1714Xvt.webp",
+            "assets/poster-comfort-873c9b-sm-CwPvOZIA.webp",
+            "assets/poster-hilltown-b22b01-sm-Do-0Ruix.webp",
+            "assets/poster-transit-7e8733-sm-Pzsiz-3_.webp",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "casbah",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "rotunda",
+          "localBytes": 3318287,
+          "localRequests": [
+            "assets/atrium-5bd24d-sm-D4ZejEax.webp",
+            "assets/atrium-a82695-sm-DWAhtWSH.webp",
+            "assets/hydroponic-e00bf1-sm-3JktIfV5.webp",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/maker-620055-sm-CEJp3es-.webp",
+            "assets/maker-f3ace9-sm-DoExfJfD.webp",
+            "assets/night-dome-38fc7c-sm-BRXKeMcD.webp",
+            "assets/night-dome-411157-sm-v47-wWkF.webp",
+            "assets/night-dome-56ad70-sm-BLW9jhXG.webp",
+            "assets/panorama-7e106e-sm-DD-DfRv7.webp",
+            "assets/poster-casbah-e73ce1-sm-t1714Xvt.webp",
+            "assets/poster-comfort-873c9b-sm-CwPvOZIA.webp",
+            "assets/poster-hilltown-b22b01-sm-Do-0Ruix.webp",
+            "assets/poster-transit-7e8733-sm-Pzsiz-3_.webp",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "rotunda",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "organ",
+          "localBytes": 2948473,
+          "localRequests": [
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/organ-19-still-B1HLeA-H.webp",
+            "assets/organ-20-still-BAYbW9-G.webp",
+            "assets/organ-21-still-CbWp8y8U.webp",
+            "assets/organ-22-still-DcAxX1bC.webp",
+            "assets/organ-23-still-CKThn0um.webp",
+            "assets/organ-24-still-DAmPK7x4.webp",
+            "assets/organ-25-still-DGiKFZEg.webp",
+            "assets/organ-26-still-DAILIdYm.webp",
+            "assets/organ-27-still-wj5po7gr.webp",
+            "assets/organ-28-still-uwGXyGPv.webp",
+            "assets/organ-29-still-BdZuridt.webp",
+            "assets/organ-30-still-nylRHO_m.webp",
+            "assets/organ-31-still-DhZiQ6_7.webp",
+            "assets/organ-32-still-DE2OrV17.webp",
+            "assets/organ-33-still-DLJt7l3G.webp",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [
+            "/great-hall/assets/organ-19-DpczxPQ1.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-20-BNeVi8RG.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-21-Dpxm_NVB.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-22-Blp-bn9n.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-23-Ca0E8DNf.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-24-D0Xk1WHk.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-25-BRxCpvmp.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-26-DIt9kg5T.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-27-D6DnwTFV.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-28-wQhtrr2o.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-29-DTs0rysC.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-30-By6wjbhH.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-31-OSuQ0Jks.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-32-CdqyCFkN.webp net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/organ-33-C08iLAWT.webp net::ERR_BLOCKED_BY_CLIENT.Inspector"
+          ],
+          "errors": [],
+          "consoleErrors": [
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector"
+          ],
+          "state": {
+            "room": "organ",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 15,
+              "pending": 0,
+              "failed": 15
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "tech",
+          "localBytes": 2592221,
+          "localRequests": [
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "tech",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "hangar",
+          "localBytes": 2618510,
+          "localRequests": [
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/meshopt_decoder-B37wTMG9.js",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [
+            "/great-hall/assets/b05_air_taxi_winged-CZOZhnhD.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/b10_hovercraft_maroon_dome_hero-CsnXqehI.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/b16_hovercraft_cream_ramp-B0fI9Yq6.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/b23_evtol_quad-DP1MQgwV.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/b34_hovercraft_whisper-D021M9Ax.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/b36_evtol_winged_maroon-BIz3FywF.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/b42_hovercraft_long_ramp_hero-D9ETlwZF.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/b53_coach_maroon_cream-D0eHRQdl.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/b55_cabover_hauler_grey-D551o6CR.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/b58_flying_car_pod-MhMcxLk9.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/v07_navy_coach-j22v4IOz.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/v09_school_bus-BAJlNJZh.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/v13_night_bus_glow-8H7xiYO8.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/v17_streamline_bus_hero-CYN2oQWa.glb net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "/great-hall/assets/v18_maroon_coach-B08ZcLBE.glb net::ERR_BLOCKED_BY_CLIENT.Inspector"
+          ],
+          "errors": [],
+          "consoleErrors": [
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/b58_flying_car_pod-MhMcxLk9.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/b23_evtol_quad-DP1MQgwV.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/b05_air_taxi_winged-CZOZhnhD.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/b36_evtol_winged_maroon-BIz3FywF.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/b16_hovercraft_cream_ramp-B0fI9Yq6.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/b42_hovercraft_long_ramp_hero-D9ETlwZF.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/b34_hovercraft_whisper-D021M9Ax.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/b10_hovercraft_maroon_dome_hero-CsnXqehI.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/b55_cabover_hauler_grey-D551o6CR.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/v07_navy_coach-j22v4IOz.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/v18_maroon_coach-B08ZcLBE.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/v17_streamline_bus_hero-CYN2oQWa.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/v13_night_bus_glow-8H7xiYO8.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/v09_school_bus-BAJlNJZh.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+            "Failed to load resource [https://smoknmirrorz2019-sudo.github.io/great-hall/assets/b53_coach_maroon_cream-D0eHRQdl.glb-container]: Network error Network error",
+            "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector"
+          ],
+          "state": {
+            "room": "hangar",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 15
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "studio-alley",
+          "localBytes": 2607561,
+          "localRequests": [
+            "assets/alley--Gz7AjVu.css",
+            "assets/alley-CtqKuGOG.js",
+            "assets/main-BaG1qgDC.js",
+            "assets/main-uqgOVhbY.css",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "index.html",
+            "studio-alley/index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {
+            "room": "hall",
+            "fleet": {
+              "total": 57,
+              "loaded": 0,
+              "failed": 0
+            },
+            "organ": {
+              "live": 0,
+              "loaded": 0,
+              "pending": 0,
+              "failed": 0
+            },
+            "hqArt": {
+              "failed": 0
+            },
+            "casbahArt": {
+              "failed": 0
+            },
+            "jewelry": {
+              "loaded": false,
+              "failed": 0,
+              "pending": 0
+            }
+          }
+        },
+        {
+          "mode": "blocked",
+          "route": "stage",
+          "localBytes": 753870,
+          "localRequests": [
+            "assets/alley--Gz7AjVu.css",
+            "assets/alley-CtqKuGOG.js",
+            "assets/preload-helper-Do0izRBh.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "assets/stage-BgpE6DHE.js",
+            "studio-alley/index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {}
+        },
+        {
+          "mode": "blocked",
+          "route": "newsroom",
+          "localBytes": 260028,
+          "localRequests": [
+            "assets/newsroom-Bn82lCkV.css",
+            "assets/newsroom-dDhS-Aii.js",
+            "assets/rolldown-runtime-BLXQ4ufn.js",
+            "newsroom/index.html"
+          ],
+          "remoteRequests": [],
+          "remoteFailed": [],
+          "errors": [],
+          "consoleErrors": [],
+          "state": {}
+        }
+      ],
+      "jewelry": {
+        "mode": "blocked",
+        "probe": "jewelry-studio iframe",
+        "errors": [],
+        "consoleErrors": [
+          "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+          "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector"
+        ],
+        "state": {
+          "iframe": true,
+          "loadingText": "The Jewelry Studio wing streams from the web2 twin and is unreachable right now. Every room of the Great Hall still works.",
+          "loadingHidden": false,
+          "canvasWidth": 300,
+          "base": "https://smoknmirrorz2019-sudo.github.io/great-hall/jewelry-studio/"
+        }
+      }
+    }
+  }
+}

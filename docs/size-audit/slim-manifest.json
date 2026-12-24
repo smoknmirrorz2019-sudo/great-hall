@@ -1,0 +1,815 @@
+{
+  "edition": "slim",
+  "generatedBy": "npm run build:slim",
+  "origin": "https://smoknmirrorz2019-sudo.github.io/great-hall/",
+  "pinnedJewelryStudioDeployment": "4a7c9bd1befa21622f47fbff24abc762b165dada",
+  "budgetBytes": 14000000,
+  "localBytes": 10659432,
+  "localFiles": 100,
+  "streamedBytes": 26429993,
+  "streamedFiles": 73,
+  "streamed": [
+    {
+      "file": "assets/organ-32-CdqyCFkN.webp",
+      "bytes": 1456882
+    },
+    {
+      "file": "assets/v04_tow_truck_hero-CKtmHeVd.glb",
+      "bytes": 1239964
+    },
+    {
+      "file": "assets/v17_streamline_bus_hero-CYN2oQWa.glb",
+      "bytes": 1112644
+    },
+    {
+      "file": "assets/b42_hovercraft_long_ramp_hero-D9ETlwZF.glb",
+      "bytes": 1098452
+    },
+    {
+      "file": "assets/hyperspace-0d4W7lGB.mp4",
+      "bytes": 1046605
+    },
+    {
+      "file": "assets/b10_hovercraft_maroon_dome_hero-CsnXqehI.glb",
+      "bytes": 993636
+    },
+    {
+      "file": "assets/organ-19-DpczxPQ1.webp",
+      "bytes": 928462
+    },
+    {
+      "file": "assets/organ-25-BRxCpvmp.webp",
+      "bytes": 846750
+    },
+    {
+      "file": "assets/organ-24-D0Xk1WHk.webp",
+      "bytes": 816930
+    },
+    {
+      "file": "assets/organ-28-wQhtrr2o.webp",
+      "bytes": 774508
+    },
+    {
+      "file": "assets/organ-21-Dpxm_NVB.webp",
+      "bytes": 747478
+    },
+    {
+      "file": "assets/organ-27-D6DnwTFV.webp",
+      "bytes": 692356
+    },
+    {
+      "file": "assets/organ-22-Blp-bn9n.webp",
+      "bytes": 589384
+    },
+    {
+      "file": "assets/organ-26-DIt9kg5T.webp",
+      "bytes": 583710
+    },
+    {
+      "file": "assets/organ-23-Ca0E8DNf.webp",
+      "bytes": 580562
+    },
+    {
+      "file": "assets/organ-31-OSuQ0Jks.webp",
+      "bytes": 561620
+    },
+    {
+      "file": "assets/organ-29-DTs0rysC.webp",
+      "bytes": 548028
+    },
+    {
+      "file": "assets/organ-33-C08iLAWT.webp",
+      "bytes": 535758
+    },
+    {
+      "file": "assets/organ-30-By6wjbhH.webp",
+      "bytes": 485728
+    },
+    {
+      "file": "assets/v01_flatbed_truck-C_khAgvm.glb",
+      "bytes": 438400
+    },
+    {
+      "file": "assets/organ-20-BNeVi8RG.webp",
+      "bytes": 362124
+    },
+    {
+      "file": "assets/b06_amphib_car_teal-C9_KjRVU.glb",
+      "bytes": 309476
+    },
+    {
+      "file": "assets/b16_hovercraft_cream_ramp-B0fI9Yq6.glb",
+      "bytes": 308868
+    },
+    {
+      "file": "assets/v15_expandable_rv-CEmfbgjp.glb",
+      "bytes": 297804
+    },
+    {
+      "file": "assets/b14_minivan_cream_open-Dcwa8mzu.glb",
+      "bytes": 279888
+    },
+    {
+      "file": "assets/v05_pickup_a-DSkUY9cu.glb",
+      "bytes": 275860
+    },
+    {
+      "file": "assets/b15_minivan_micro_open-DM7Yvcmh.glb",
+      "bytes": 262672
+    },
+    {
+      "file": "assets/b46_egg_caravan-CvALD9I2.glb",
+      "bytes": 252036
+    },
+    {
+      "file": "assets/b11_wagon_maroon_open-JS-pp3GP.glb",
+      "bytes": 249896
+    },
+    {
+      "file": "assets/b40_vintage_pink_open-D5qZs70m.glb",
+      "bytes": 249428
+    },
+    {
+      "file": "assets/v09_school_bus-BAJlNJZh.glb",
+      "bytes": 248868
+    },
+    {
+      "file": "assets/v13_night_bus_glow-8H7xiYO8.glb",
+      "bytes": 244816
+    },
+    {
+      "file": "assets/b09_sedan_blue_open-DKs0Jjgg.glb",
+      "bytes": 237952
+    },
+    {
+      "file": "assets/b35_minivan_maroon_open-QyjSeTCU.glb",
+      "bytes": 236724
+    },
+    {
+      "file": "assets/b12_cargo_van_grey_a-DNQwjVfI.glb",
+      "bytes": 235300
+    },
+    {
+      "file": "assets/b27_wagon_blue_open-zClQSWyc.glb",
+      "bytes": 232676
+    },
+    {
+      "file": "assets/b29_cargo_van_grey_b-CoPz8hM1.glb",
+      "bytes": 227660
+    },
+    {
+      "file": "assets/v06_pickup_b-DqLKmFfV.glb",
+      "bytes": 224884
+    },
+    {
+      "file": "assets/b26_mini_propeller-HH4pt4Yk.glb",
+      "bytes": 224300
+    },
+    {
+      "file": "assets/b23_evtol_quad-DP1MQgwV.glb",
+      "bytes": 222156
+    },
+    {
+      "file": "assets/b03_limo_van_mirage-gJtIzrlz.glb",
+      "bytes": 219332
+    },
+    {
+      "file": "assets/b37_minivan_white_open-CE81Z8UO.glb",
+      "bytes": 215404
+    },
+    {
+      "file": "assets/v08_popup_camper-C-6ZX1k9.glb",
+      "bytes": 215296
+    },
+    {
+      "file": "assets/b33_convertible_pink-Q7mkysNJ.glb",
+      "bytes": 213624
+    },
+    {
+      "file": "assets/b31_convertible_mint-kq-j-mJp.glb",
+      "bytes": 211952
+    },
+    {
+      "file": "assets/v18_maroon_coach-B08ZcLBE.glb",
+      "bytes": 211552
+    },
+    {
+      "file": "assets/v11_box_truck-CkXVlyvm.glb",
+      "bytes": 189220
+    },
+    {
+      "file": "assets/b54_vintage_limo-B_nLQ1pv.glb",
+      "bytes": 187464
+    },
+    {
+      "file": "assets/b34_hovercraft_whisper-D021M9Ax.glb",
+      "bytes": 186068
+    },
+    {
+      "file": "assets/v14_night_bus-DRLy80n1.glb",
+      "bytes": 179584
+    },
+    {
+      "file": "assets/v12_green_sedan-DEtRnp1o.glb",
+      "bytes": 178344
+    },
+    {
+      "file": "assets/v02_limo_van-C7UgcdnN.glb",
+      "bytes": 167424
+    },
+    {
+      "file": "assets/v16_silver_van-CJ20XYTH.glb",
+      "bytes": 166980
+    },
+    {
+      "file": "assets/b05_air_taxi_winged-CZOZhnhD.glb",
+      "bytes": 160884
+    },
+    {
+      "file": "assets/b36_evtol_winged_maroon-BIz3FywF.glb",
+      "bytes": 158212
+    },
+    {
+      "file": "assets/b58_flying_car_pod-MhMcxLk9.glb",
+      "bytes": 151316
+    },
+    {
+      "file": "assets/b25_mini_maroon-Dy4qDDjU.glb",
+      "bytes": 150492
+    },
+    {
+      "file": "assets/b41_wagon_cream_hatch-JMUIrAvs.glb",
+      "bytes": 149428
+    },
+    {
+      "file": "assets/b21_sedan_cream-Bke-Tt-k.glb",
+      "bytes": 145896
+    },
+    {
+      "file": "assets/v10_landyacht_rv-BupN9aJm.glb",
+      "bytes": 145004
+    },
+    {
+      "file": "assets/b47_egg_motorhome-7_zPXA7o.glb",
+      "bytes": 143356
+    },
+    {
+      "file": "assets/b28_sedan_yellow-CPcxt7nh.glb",
+      "bytes": 139024
+    },
+    {
+      "file": "assets/b55_cabover_hauler_grey-D551o6CR.glb",
+      "bytes": 138736
+    },
+    {
+      "file": "assets/b17_wagon_teal_hatch-DS-u2UXk.glb",
+      "bytes": 137104
+    },
+    {
+      "file": "assets/b52_wagon_pink-BByyPte8.glb",
+      "bytes": 135360
+    },
+    {
+      "file": "assets/v07_navy_coach-j22v4IOz.glb",
+      "bytes": 132808
+    },
+    {
+      "file": "assets/b49_mini_pink-C_EALcoV.glb",
+      "bytes": 122588
+    },
+    {
+      "file": "assets/b43_minibus_cream-BB7MPkkc.glb",
+      "bytes": 115776
+    },
+    {
+      "file": "assets/b53_coach_maroon_cream-D0eHRQdl.glb",
+      "bytes": 108396
+    },
+    {
+      "file": "assets/b13_coupe_cream-Cw8NMdoj.glb",
+      "bytes": 103796
+    },
+    {
+      "file": "assets/b51_sedan_blue-D0GBJ2Gm.glb",
+      "bytes": 99284
+    },
+    {
+      "file": "assets/v03_gold_minivan-DdVJ_ArY.glb",
+      "bytes": 98628
+    },
+    {
+      "file": "assets/b22_sedan_silver-BYS2HbDM.glb",
+      "bytes": 90416
+    }
+  ],
+  "optimization": {
+    "webpQuality": 75,
+    "alphaQuality": 100,
+    "effort": 4,
+    "artworkDimensions": "unchanged",
+    "animationFrames": "unchanged",
+    "originalsKeptWhenSmaller": true
+  },
+  "changes": [
+    {
+      "file": "assets/alley--Gz7AjVu.css",
+      "before": 10876,
+      "after": 10876
+    },
+    {
+      "file": "assets/alley-CtqKuGOG.js",
+      "before": 875,
+      "after": 875
+    },
+    {
+      "file": "assets/atrium-5bd24d-CjpywAyP.webp",
+      "before": 128606,
+      "after": 113338
+    },
+    {
+      "file": "assets/atrium-5bd24d-sm-D4ZejEax.webp",
+      "before": 37272,
+      "after": 36124
+    },
+    {
+      "file": "assets/atrium-a82695-Dl3ElhYi.webp",
+      "before": 173650,
+      "after": 157180
+    },
+    {
+      "file": "assets/atrium-a82695-sm-DWAhtWSH.webp",
+      "before": 51328,
+      "after": 50234
+    },
+    {
+      "file": "assets/bayou-028eba-G8Bnsjcd.webp",
+      "before": 132620,
+      "after": 110004
+    },
+    {
+      "file": "assets/bayou-028eba-sm-DbklUNjL.webp",
+      "before": 46396,
+      "after": 44784
+    },
+    {
+      "file": "assets/bayou-2c0687-CZoTLWAi.webp",
+      "before": 198288,
+      "after": 165690
+    },
+    {
+      "file": "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+      "before": 51090,
+      "after": 47820
+    },
+    {
+      "file": "assets/bayou-6efd50-C2ysNxXJ.webp",
+      "before": 95774,
+      "after": 78472
+    },
+    {
+      "file": "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+      "before": 54640,
+      "after": 51448
+    },
+    {
+      "file": "assets/contact-grid-DvCug2YG.webp",
+      "before": 108396,
+      "after": 88992
+    },
+    {
+      "file": "assets/contact-grid-sm-COt6yKWQ.webp",
+      "before": 28360,
+      "after": 27040
+    },
+    {
+      "file": "assets/female-creatives-95ed6f-BAZFgEh9.webp",
+      "before": 126710,
+      "after": 106374
+    },
+    {
+      "file": "assets/female-creatives-95ed6f-sm-DPHTydWo.webp",
+      "before": 43010,
+      "after": 41480
+    },
+    {
+      "file": "assets/fuller-crown-ce0af1-6Co3accM.webp",
+      "before": 168614,
+      "after": 152768
+    },
+    {
+      "file": "assets/fuller-crown-ce0af1-sm-ZNrQaWU0.webp",
+      "before": 60996,
+      "after": 59690
+    },
+    {
+      "file": "assets/gramophone-0102a0-BlTA3sSl.webp",
+      "before": 105006,
+      "after": 85230
+    },
+    {
+      "file": "assets/gramophone-0102a0-sm-C8TMafrA.webp",
+      "before": 37538,
+      "after": 35368
+    },
+    {
+      "file": "assets/hero-smoke-crown-sm-Kra6G0uH.webp",
+      "before": 13534,
+      "after": 12516
+    },
+    {
+      "file": "assets/hero-smoke-crown-sscrsFw0.webp",
+      "before": 75712,
+      "after": 37184
+    },
+    {
+      "file": "assets/hydroponic-e00bf1-KJ-AEhyC.webp",
+      "before": 177794,
+      "after": 161530
+    },
+    {
+      "file": "assets/hydroponic-e00bf1-sm-3JktIfV5.webp",
+      "before": 63980,
+      "after": 62354
+    },
+    {
+      "file": "assets/main-BaG1qgDC.js",
+      "before": 2572112,
+      "after": 2572112
+    },
+    {
+      "file": "assets/main-uqgOVhbY.css",
+      "before": 14085,
+      "after": 14085
+    },
+    {
+      "file": "assets/maker-620055-CayXi1Cm.webp",
+      "before": 180222,
+      "after": 161126
+    },
+    {
+      "file": "assets/maker-620055-sm-CEJp3es-.webp",
+      "before": 55402,
+      "after": 54784
+    },
+    {
+      "file": "assets/maker-f3ace9-BjI9lxOV.webp",
+      "before": 172408,
+      "after": 155172
+    },
+    {
+      "file": "assets/maker-f3ace9-sm-DoExfJfD.webp",
+      "before": 51900,
+      "after": 50552
+    },
+    {
+      "file": "assets/meshopt_decoder-B37wTMG9.js",
+      "before": 26289,
+      "after": 26289
+    },
+    {
+      "file": "assets/newsroom-Bn82lCkV.css",
+      "before": 26957,
+      "after": 26957
+    },
+    {
+      "file": "assets/newsroom-dDhS-Aii.js",
+      "before": 231212,
+      "after": 231212
+    },
+    {
+      "file": "assets/night-dome-38fc7c-qhsuMusC.webp",
+      "before": 136380,
+      "after": 120716
+    },
+    {
+      "file": "assets/night-dome-38fc7c-sm-BRXKeMcD.webp",
+      "before": 40360,
+      "after": 39174
+    },
+    {
+      "file": "assets/night-dome-411157-C78bLgi_.webp",
+      "before": 162780,
+      "after": 145826
+    },
+    {
+      "file": "assets/night-dome-411157-sm-v47-wWkF.webp",
+      "before": 49730,
+      "after": 48798
+    },
+    {
+      "file": "assets/night-dome-56ad70-DY_zqB_l.webp",
+      "before": 161198,
+      "after": 144756
+    },
+    {
+      "file": "assets/night-dome-56ad70-sm-BLW9jhXG.webp",
+      "before": 47988,
+      "after": 46918
+    },
+    {
+      "file": "assets/organ-19-still-B1HLeA-H.webp",
+      "before": 30812,
+      "after": 30802
+    },
+    {
+      "file": "assets/organ-20-still-BAYbW9-G.webp",
+      "before": 12314,
+      "after": 12168
+    },
+    {
+      "file": "assets/organ-21-still-CbWp8y8U.webp",
+      "before": 26560,
+      "after": 25806
+    },
+    {
+      "file": "assets/organ-22-still-DcAxX1bC.webp",
+      "before": 20502,
+      "after": 19930
+    },
+    {
+      "file": "assets/organ-23-still-CKThn0um.webp",
+      "before": 19822,
+      "after": 19418
+    },
+    {
+      "file": "assets/organ-24-still-DAmPK7x4.webp",
+      "before": 28152,
+      "after": 27374
+    },
+    {
+      "file": "assets/organ-25-still-DGiKFZEg.webp",
+      "before": 29288,
+      "after": 28630
+    },
+    {
+      "file": "assets/organ-26-still-DAILIdYm.webp",
+      "before": 20700,
+      "after": 20012
+    },
+    {
+      "file": "assets/organ-27-still-wj5po7gr.webp",
+      "before": 24378,
+      "after": 23888
+    },
+    {
+      "file": "assets/organ-28-still-uwGXyGPv.webp",
+      "before": 26846,
+      "after": 26330
+    },
+    {
+      "file": "assets/organ-29-still-BdZuridt.webp",
+      "before": 19602,
+      "after": 18300
+    },
+    {
+      "file": "assets/organ-30-still-nylRHO_m.webp",
+      "before": 17324,
+      "after": 16216
+    },
+    {
+      "file": "assets/organ-31-still-DhZiQ6_7.webp",
+      "before": 19560,
+      "after": 19064
+    },
+    {
+      "file": "assets/organ-32-still-DE2OrV17.webp",
+      "before": 50848,
+      "after": 50764
+    },
+    {
+      "file": "assets/organ-33-still-DLJt7l3G.webp",
+      "before": 18220,
+      "after": 17550
+    },
+    {
+      "file": "assets/panorama-7e106e-DkBTxu41.webp",
+      "before": 194090,
+      "after": 177458
+    },
+    {
+      "file": "assets/panorama-7e106e-sm-DD-DfRv7.webp",
+      "before": 74966,
+      "after": 70736
+    },
+    {
+      "file": "assets/poster-casbah-e73ce1-BLsYPBAJ.webp",
+      "before": 202246,
+      "after": 180676
+    },
+    {
+      "file": "assets/poster-casbah-e73ce1-sm-t1714Xvt.webp",
+      "before": 68416,
+      "after": 66996
+    },
+    {
+      "file": "assets/poster-comfort-873c9b-B6WlwzCx.webp",
+      "before": 215770,
+      "after": 198340
+    },
+    {
+      "file": "assets/poster-comfort-873c9b-sm-CwPvOZIA.webp",
+      "before": 70896,
+      "after": 69768
+    },
+    {
+      "file": "assets/poster-hilltown-b22b01-DTWqnG4t.webp",
+      "before": 187354,
+      "after": 170138
+    },
+    {
+      "file": "assets/poster-hilltown-b22b01-sm-Do-0Ruix.webp",
+      "before": 63100,
+      "after": 61838
+    },
+    {
+      "file": "assets/poster-transit-7e8733-CS_10xYD.webp",
+      "before": 199228,
+      "after": 177456
+    },
+    {
+      "file": "assets/poster-transit-7e8733-sm-Pzsiz-3_.webp",
+      "before": 68562,
+      "after": 67790
+    },
+    {
+      "file": "assets/preload-helper-Do0izRBh.js",
+      "before": 1878,
+      "after": 1878
+    },
+    {
+      "file": "assets/rolldown-runtime-BLXQ4ufn.js",
+      "before": 779,
+      "after": 779
+    },
+    {
+      "file": "assets/smoke-portrait-JJq5a14S.webm",
+      "before": 304511,
+      "after": 304511
+    },
+    {
+      "file": "assets/smoke-portrait-still-BU2iRlgB.webp",
+      "before": 19104,
+      "after": 16836
+    },
+    {
+      "file": "assets/smoke-portrait-wP9xA7h0.mp4",
+      "before": 334048,
+      "after": 334048
+    },
+    {
+      "file": "assets/speakeasy-25480e-7fjxvi5c.webp",
+      "before": 78924,
+      "after": 67474
+    },
+    {
+      "file": "assets/speakeasy-25480e-sm-Bet6NV-U.webp",
+      "before": 32348,
+      "after": 30362
+    },
+    {
+      "file": "assets/spirit-1eb960-CnuP2y5x.webp",
+      "before": 209838,
+      "after": 175458
+    },
+    {
+      "file": "assets/spirit-1eb960-sm-TNlsXTPe.webp",
+      "before": 78334,
+      "after": 73706
+    },
+    {
+      "file": "assets/spirit-3e4a17-sm-BUzW60fc.webp",
+      "before": 67554,
+      "after": 64090
+    },
+    {
+      "file": "assets/spirit-3e4a17-xvkIwIDp.webp",
+      "before": 169666,
+      "after": 143174
+    },
+    {
+      "file": "assets/spirit-8d29b1-BzgnXHir.webp",
+      "before": 135272,
+      "after": 114266
+    },
+    {
+      "file": "assets/spirit-8d29b1-sm-DGADLzGr.webp",
+      "before": 53426,
+      "after": 50470
+    },
+    {
+      "file": "assets/spirit-b967dd-DD9TJdhA.webp",
+      "before": 173814,
+      "after": 142692
+    },
+    {
+      "file": "assets/spirit-b967dd-sm-BELwj5JI.webp",
+      "before": 70808,
+      "after": 66610
+    },
+    {
+      "file": "assets/stage-BgpE6DHE.js",
+      "before": 735873,
+      "after": 735873
+    },
+    {
+      "file": "assets/tux-marble-8qAjIIWs.webp",
+      "before": 20640,
+      "after": 15506
+    },
+    {
+      "file": "assets/tux-mirror-CS5EcSbU.webp",
+      "before": 55616,
+      "after": 44162
+    },
+    {
+      "file": "assets/tux-mirror-sm-CzJyDD6-.webp",
+      "before": 19778,
+      "after": 18394
+    },
+    {
+      "file": "assets/velvet-note-c50720-h0GNz4Ia.webp",
+      "before": 85082,
+      "after": 71328
+    },
+    {
+      "file": "assets/velvet-note-c50720-sm-YAR0w1hc.webp",
+      "before": 33102,
+      "after": 30930
+    },
+    {
+      "file": "assets/vinyl-vault-3c37eb-Cs4QLEJc.webp",
+      "before": 189714,
+      "after": 153342
+    },
+    {
+      "file": "assets/vinyl-vault-3c37eb-sm-D_koew73.webp",
+      "before": 64000,
+      "after": 61002
+    },
+    {
+      "file": "assets/vinyl-vault-f46df5-Bzipdt83.webp",
+      "before": 161568,
+      "after": 134070
+    },
+    {
+      "file": "assets/vinyl-vault-f46df5-sm-D34y12eX.webp",
+      "before": 58962,
+      "after": 55368
+    },
+    {
+      "file": "assets/wall-loop-BcMpcyns.webm",
+      "before": 149365,
+      "after": 149365
+    },
+    {
+      "file": "assets/wall-loop-DAVF37lg.mp4",
+      "before": 211959,
+      "after": 211959
+    },
+    {
+      "file": "assets/whispering-den-46f058-Bv-pyNsr.webp",
+      "before": 65854,
+      "after": 55418
+    },
+    {
+      "file": "assets/whispering-den-46f058-sm-DZrvD1mI.webp",
+      "before": 27308,
+      "after": 25922
+    },
+    {
+      "file": "index.html",
+      "before": 3367,
+      "after": 3367
+    },
+    {
+      "file": "jewelry-studio/index.html",
+      "before": 2789,
+      "after": 2789
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-photo-800.webp",
+      "before": 58748,
+      "after": 44046
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-photo-800.webp",
+      "before": 55170,
+      "after": 41772
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo-800.webp",
+      "before": 51992,
+      "after": 40500
+    },
+    {
+      "file": "newsroom/index.html",
+      "before": 1080,
+      "after": 1080
+    },
+    {
+      "file": "studio-alley/index.html",
+      "before": 3589,
+      "after": 3589
+    }
+  ]
+}
