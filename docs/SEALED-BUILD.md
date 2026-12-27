@@ -29,7 +29,7 @@ GH_MEDIA_ORIGIN=https://YOUR-GATEWAY/ipfs/YOUR-PINNED-DIRECTORY-CID/ npm run bui
 
 The origin must end in `/`, expose the full edition's exact paths, and permit CORS for textures/models. Rebuild the hybrid whenever the source assets change. The custom gateway variant is untested. Build the full edition, pin it with a provider whose allowance fits it, verify its gateway, then set the .NFT domain's custom IPFS website/CID through the domain manager. A CID alone does not guarantee continued availability: retain a paid/redundant pin.
 
-`fallback/index.html` is a 756-byte manual doorway to the live Web2 Studio Alley. It adds no automatic redirect and explicitly labels the destination. It does not package the hall.
+`fallback/index.html` (built to `dist/fallback/`) is the plain, no-WebGL edition of the Great Hall: no scripts, no WebGL, brand black/white/red, with links to the newsroom, the Studio Alley lot and every room. The hall's boot guard sends a browser without WebGL 2 there automatically (`./fallback/`), so it must ship beside `index.html`. It does not package the hall's 3D content.
 
 ## Regenerating the audit snapshots
 

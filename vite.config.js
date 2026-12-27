@@ -22,7 +22,9 @@ export default defineConfig({
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
         newsroom: resolve(import.meta.dirname, 'newsroom/index.html'),
-        alley: resolve(import.meta.dirname, 'studio-alley/index.html')
+        alley: resolve(import.meta.dirname, 'studio-alley/index.html'),
+        // the plain, no-WebGL edition served at /fallback/ (linked from the hall's boot guard)
+        fallback: resolve(import.meta.dirname, 'fallback/index.html')
       }
     }
   }

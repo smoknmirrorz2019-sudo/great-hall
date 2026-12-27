@@ -7,6 +7,88 @@
   <meta name="description" content="The Great Hall of the Mothership and the SmoknMirrorzACTpublishing.NFT Headquarters Offices: the Founding Trust of SmoknMirrorz A.C.T. Publishing." />
   <title>The Great Hall · SmoknMirrorz A.C.T. Publishing</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%231F4FD8'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23F4C430' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23FF7A1A'/%3E%3C/svg%3E" />
+  <script>
+    // Boot guard. Runs before the 3D app (and before any module loads) so:
+    //  - a browser without WebGL 2 is sent straight to ./fallback/ (the plain pages) instead of a spinner that never ends;
+    //  - a boot that fails, stalls or loses its graphics context can never leave the loader overlay blocking the page.
+    (function () {
+      var doc = document, w = window;
+      var STALL_MS = 40000; // still not loaded? stop blocking the page and say so (the hall can still finish and clear this)
+      var FAIL_MS = 70000;  // far past any real load: say plainly that it did not start
+      w.__hallLoaded = false;
+
+      function webgl2() {
+        try {
+          var c = doc.createElement('canvas');
+          var gl = c.getContext('webgl2');
+          if (!gl) return false;
+          var lose = gl.getExtension('WEBGL_lose_context');
+          if (lose) lose.loseContext();
+          return true;
+        } catch (e) { return false; }
+      }
+
+      var TITLES = { slow: 'Still loading the 3D hall…', error: 'The 3D hall did not start.', webgl: 'This hall needs WebGL 2.', context: 'The 3D view stopped.' };
+      var MESSAGES = {
+        slow: 'This is taking longer than usual. You can wait here — the hall will open by itself if it finishes — or use the links below.',
+        error: 'Something went wrong while the hall was loading. Reload to try again, or use the links below.',
+        webgl: 'Try a current version of Safari, Chrome, Edge or Firefox, or open the plain page below.',
+        context: 'The graphics context was lost, so the 3D view can no longer draw. Reload to bring the hall back, or use the links below.'
+      };
+
+      // reason: 'slow' | 'error' | 'webgl' | 'context'. Shows the card, hides the loader, reveals the plain HTML links.
+      w.__hallFail = function (reason) {
+        var box = doc.getElementById('boot-error');
+        if (box && box.getAttribute('data-reason') === 'webgl' && reason === 'error') return; // keep the specific message
+        var apply = function () {
+          // A stalled module script keeps readyState at 'loading' and DOMContentLoaded never fires, yet the body
+          // is already parsed: apply immediately whenever the card is in the DOM, and only wait for the DOM otherwise.
+          if (!doc.getElementById('boot-error')) { doc.addEventListener('DOMContentLoaded', apply, { once: true }); return; }
+          var root = doc.documentElement;
+          root.classList.add('boot-failed');
+          var loader = doc.getElementById('loader'); if (loader) loader.classList.add('gone');
+          var hud = doc.getElementById('hud'); if (hud) hud.classList.add('on');
+          var nav = doc.getElementById('site-nav'); if (nav) nav.classList.add('on');
+          var b = doc.getElementById('boot-error');
+          if (!b) return;
+          b.hidden = false;
+          b.setAttribute('data-reason', reason);
+          b.setAttribute('role', reason === 'slow' ? 'status' : 'alert');
+          var t = b.querySelector('.be-title'), m = b.querySelector('.be-msg');
+          if (t) t.textContent = TITLES[reason] || TITLES.error;
+          if (m) m.textContent = MESSAGES[reason] || MESSAGES.error;
+        };
+        apply();
+      };
+
+      // First frame drawn: standalone tools and the loader can stop worrying.
+      w.__hallMarkReady = function () {
+        w.__hallLoaded = true;
+        clearTimeout(w.__hallStallTimer);
+        clearTimeout(w.__hallFailTimer);
+        doc.documentElement.classList.remove('boot-failed');
+        var b = doc.getElementById('boot-error'); if (b) b.hidden = true;
+      };
+
+      // A script that fails to load or an error thrown during boot is reported straight away.
+      w.addEventListener('error', function (ev) {
+        if (w.__hallLoaded) return;
+        var el = ev && ev.target;
+        if (el && el.tagName === 'SCRIPT') { w.__hallFail('error'); return; }
+        if (ev && ev.message) w.__hallFail('error');
+      }, true);
+      w.addEventListener('unhandledrejection', function () { if (!w.__hallLoaded) w.__hallFail('error'); });
+
+      w.__hallStallTimer = setTimeout(function () { if (!w.__hallLoaded) w.__hallFail('slow'); }, STALL_MS);
+      w.__hallFailTimer = setTimeout(function () { if (!w.__hallLoaded) w.__hallFail('error'); }, FAIL_MS);
+
+      if (!webgl2()) {
+        w.__noWebGL2 = true;
+        w.location.replace('./fallback/');
+      }
+    })();
+  </script>
+  <noscript><style>#loader{display:none}#hud,#site-nav{opacity:1;pointer-events:auto}</style></noscript>
 </head>
 <body>
   <canvas id="app" aria-label="The Great Hall, an explorable 3D space"></canvas>
@@ -21,6 +103,29 @@
       <div><div id="brand-name"></div><div id="brand-sub"></div></div>
     </div>
   </header>
+
+  <nav id="site-nav" aria-label="Pages and rooms">
+    <a href="./newsroom/">Newsroom</a>
+    <a href="./studio-alley/">Studio Alley</a>
+    <a href="./?room=radio">Radio</a>
+    <a href="./?room=founder">Founder&rsquo;s Office</a>
+    <a href="./?room=casbah">Casbah Plaza</a>
+    <a href="./?room=hangar">Hangar</a>
+    <a href="./?room=organ">Organ Loft</a>
+    <a href="./jewelry-studio/">Jewelry Studio</a>
+    <a class="sn-plain" href="./fallback/">Plain page</a>
+  </nav>
+
+  <div id="boot-error" role="alert" hidden>
+    <div class="be-title"></div>
+    <div class="be-msg"></div>
+    <div class="be-links">
+      <a href="./fallback/">Open the plain page</a>
+      <a href="./newsroom/">Newsroom</a>
+      <a href="./studio-alley/">Studio Alley</a>
+      <button type="button" onclick="location.reload()">Reload</button>
+    </div>
+  </div>
 
   <nav id="topbar" aria-label="Visitor controls">
     <button id="sound" type="button" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Sound on</span></button>
@@ -62,7 +167,9 @@
     </div>
   </div>
 
-  <noscript>The Great Hall needs JavaScript and WebGL 2 to open.</noscript>
-  <script type="module" src="./src/main.js"></script>
+  <noscript>
+    <p style="position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:30;text-align:center;max-width:32rem;padding:0 20px">The 3D Great Hall needs JavaScript and WebGL 2. The links in the top left still work, and <a href="./fallback/" style="color:inherit">the plain page</a> lists every room.</p>
+  </noscript>
+  <script type="module" id="hall-entry" src="./src/main.js"></script>
 </body>
 </html>

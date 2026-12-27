@@ -17,6 +17,7 @@ canvas#app:active { cursor: grabbing; }
   animation: spin 2.4s linear infinite; filter: drop-shadow(0 0 14px rgba(244,196,48,.6)); }
 .l-text { font-family: var(--serif); letter-spacing: .28em; text-transform: uppercase; font-size: 13px; color: var(--white); opacity: .9; text-align: center; max-width: 80vw; line-height: 1.6; }
 #loader.fatal .l-seal { animation: none; }
+#loader.fatal, #loader.timed-out { pointer-events: none; } /* a failed or timed-out loader never blocks the page */
 @keyframes spin { to { transform: rotate(360deg); } }
 
 #hud { position: fixed; top: max(16px, env(safe-area-inset-top)); left: max(18px, env(safe-area-inset-left)); z-index: 5; opacity: 0; transition: opacity 1.4s ease .6s; pointer-events: none; }
@@ -178,3 +179,37 @@ button.ghost:hover { background: rgba(244,196,48,.35); }
   #studio .studio-title { font-size: 17px; }
 }
 @media (max-width: 380px) { #studio .studio-title span:last-child { display: none; } }
+
+/* ---------------- plain HTML navigation + boot error card ---------------- */
+/* Real links in the page, so finding a room never depends on the 3D canvas being usable. */
+#site-nav { position: fixed; top: calc(max(16px, env(safe-area-inset-top)) + 52px); left: max(18px, env(safe-area-inset-left)); z-index: 6;
+  display: flex; flex-wrap: wrap; gap: 6px; max-width: min(760px, calc(100vw - 36px));
+  opacity: 0; pointer-events: none; transition: opacity 1.2s ease .6s; }
+#site-nav.on, html.boot-failed #site-nav { opacity: 1; pointer-events: auto; }
+#site-nav a { display: inline-flex; align-items: center; min-height: 30px; padding: 7px 11px; border-radius: 999px; text-decoration: none;
+  font: 600 10.5px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--white);
+  background: rgba(15,46,140,.40); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); white-space: nowrap; }
+#site-nav a:hover { background: rgba(31,79,216,.75); }
+#site-nav a:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(244,196,48,.65); }
+#site-nav a.sn-plain { background: rgba(15,46,140,.26); color: var(--light); }
+
+#boot-error { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 32; max-height: calc(100vh - 40px); overflow: auto;
+  width: min(560px, calc(100vw - 36px)); padding: 20px 22px 18px; border-radius: 20px; color: var(--white);
+  background: rgba(15,46,140,.94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  box-shadow: 0 22px 60px rgba(15,46,140,.5), 0 0 40px rgba(143,211,255,.22); }
+#boot-error[hidden] { display: none; }
+#boot-error .be-title { font-family: var(--serif); font-size: 25px; line-height: 1.2; color: var(--white); }
+#boot-error .be-msg { font-size: 14px; line-height: 1.55; color: #DDEFFF; margin: 8px 0 14px; }
+#boot-error .be-links { display: flex; flex-wrap: wrap; gap: 8px; }
+#boot-error .be-links a, #boot-error .be-links button { display: inline-flex; align-items: center; min-height: 40px; padding: 9px 15px; border: 0; border-radius: 999px; cursor: pointer; text-decoration: none;
+  font: 600 11px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: #10265F; background: var(--saffron); }
+#boot-error .be-links a:first-child { background: linear-gradient(135deg, var(--saffron), var(--orange)); color: #10265F; }
+#boot-error .be-links button { background: rgba(143,211,255,.2); color: var(--white); }
+#boot-error .be-links a:hover, #boot-error .be-links button:hover { filter: brightness(1.08); }
+#boot-error .be-links a:focus-visible, #boot-error .be-links button:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(255,255,255,.75); }
+@media (max-width: 560px) {
+  #site-nav { top: calc(max(12px, env(safe-area-inset-top)) + 48px); left: max(12px, env(safe-area-inset-left)); gap: 5px; max-width: calc(100vw - 24px); }
+  #site-nav a { min-height: 28px; padding: 7px 9px; font-size: 10px; letter-spacing: .08em; }
+  #boot-error { padding: 17px 17px 15px; }
+  #boot-error .be-title { font-size: 21px; }
+}
