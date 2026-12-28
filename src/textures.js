@@ -554,3 +554,52 @@ export function marqueeSignCanvas(top, main, w = 1024, h = 288) {
   ctx.fillText(main, w / 2, h * 0.64); ctx.shadowBlur = 0; ctx.fillText(main, w / 2, h * 0.64);
   return c;
 }
+
+// Menfinity Suits door sign: a black board with a crimson rim, white lettering, a red rule between two lines
+// and a red diamond at each end. Alpha outside the board.
+export function menfinitySignCanvas(top, main, w = 1024, h = 288) {
+  const c = makeCanvas(w, h);
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, w, h);
+  const rr = (x, y, ww, hh, r) => { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.lineTo(x + ww - r, y); ctx.quadraticCurveTo(x + ww, y, x + ww, y + r); ctx.lineTo(x + ww, y + hh - r); ctx.quadraticCurveTo(x + ww, y + hh, x + ww - r, y + hh); ctx.lineTo(x + r, y + hh); ctx.quadraticCurveTo(x, y + hh, x, y + hh - r); ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath(); };
+  const bg = ctx.createLinearGradient(0, 0, 0, h);
+  bg.addColorStop(0, '#1a1a1e'); bg.addColorStop(0.5, '#070709'); bg.addColorStop(1, '#111115');
+  ctx.fillStyle = bg; rr(0, 0, w, h, h * 0.1); ctx.fill();
+  const inset = h * 0.045;
+  ctx.strokeStyle = PALETTE.crimson; ctx.lineWidth = Math.max(3, h * 0.02);
+  rr(inset, inset, w - inset * 2, h - inset * 2, h * 0.07); ctx.stroke();
+  // red diamonds at each end
+  const dia = (x) => { const d = h * 0.13; ctx.beginPath(); ctx.moveTo(x, h / 2 - d); ctx.lineTo(x + d * 0.72, h / 2); ctx.lineTo(x, h / 2 + d); ctx.lineTo(x - d * 0.72, h / 2); ctx.closePath(); ctx.fill(); };
+  ctx.shadowColor = PALETTE.crimson; ctx.shadowBlur = h * 0.1; ctx.fillStyle = PALETTE.crimson;
+  dia(h * 0.6); dia(w - h * 0.6);
+  ctx.shadowBlur = 0;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const room = w - h * 1.9;
+  // top line, letter-spaced
+  const spaced = (txt, y, size, weight, color, gap) => {
+    ctx.font = weight + ' ' + size + 'px ' + SERIF; ctx.fillStyle = color;
+    const chars = [...txt];
+    const total0 = chars.reduce((s, ch) => s + ctx.measureText(ch).width + gap, -gap);
+    const k = total0 > room ? room / total0 : 1;
+    ctx.font = weight + ' ' + Math.round(size * k) + 'px ' + SERIF;
+    const widths = chars.map((ch) => ctx.measureText(ch).width);
+    const total = widths.reduce((s, m) => s + m + gap * k, -gap * k);
+    let x = w / 2 - total / 2;
+    for (let i = 0; i < chars.length; i++) { ctx.fillText(chars[i], x + widths[i] / 2, y); x += widths[i] + gap * k; }
+  };
+  spaced(top, h * 0.31, Math.round(h * 0.155), 600, '#F4F1EA', h * 0.045);
+  // crimson rule
+  ctx.fillStyle = PALETTE.crimson; ctx.fillRect(w / 2 - w * 0.16, h * 0.445, w * 0.32, Math.max(2, h * 0.012));
+  // main line
+  let fs = Math.round(h * 0.32);
+  ctx.font = '700 ' + fs + 'px ' + SERIF;
+  const tw = ctx.measureText(main).width;
+  if (tw > room) { fs = Math.floor(fs * room / tw); ctx.font = '700 ' + fs + 'px ' + SERIF; }
+  ctx.shadowColor = 'rgba(216,32,46,0.9)'; ctx.shadowBlur = h * 0.07;
+  ctx.fillStyle = '#FFFFFF'; ctx.fillText(main, w / 2, h * 0.67); ctx.shadowBlur = 0; ctx.fillText(main, w / 2, h * 0.67);
+  // small TM at the upper right of the main line
+  const mw = ctx.measureText(main).width;
+  ctx.font = '600 ' + Math.round(fs * 0.3) + 'px ' + SERIF; ctx.fillStyle = '#F4F1EA';
+  ctx.fillText('\u2122', Math.min(w - inset * 2.2, w / 2 + mw / 2 + fs * 0.16), h * 0.67 - fs * 0.38);
+  return c;
+}
