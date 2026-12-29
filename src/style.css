@@ -17,6 +17,11 @@ canvas#app:active { cursor: grabbing; }
   animation: spin 2.4s linear infinite; filter: drop-shadow(0 0 14px rgba(244,196,48,.6)); }
 .l-text { font-family: var(--serif); letter-spacing: .28em; text-transform: uppercase; font-size: 13px; color: var(--white); opacity: .9; text-align: center; max-width: 80vw; line-height: 1.6; }
 #loader.fatal .l-seal { animation: none; }
+#loader .fatal-link { display: inline-block; padding: 13px 24px; border-radius: 999px; background: var(--saffron); color: var(--royal-deep);
+  font: 700 14px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; box-shadow: 0 8px 28px rgba(0,0,0,.3); }
+#loader .fatal-link:hover { transform: translateY(-1px); }
+#loader .fatal-link:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+#loader .fatal-note { font: 400 13px/1.5 var(--sans); color: var(--white); opacity: .8; max-width: 36rem; text-align: center; padding: 0 1rem; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
 #hud { position: fixed; top: max(16px, env(safe-area-inset-top)); left: max(18px, env(safe-area-inset-left)); z-index: 5; opacity: 0; transition: opacity 1.4s ease .6s; pointer-events: none; }

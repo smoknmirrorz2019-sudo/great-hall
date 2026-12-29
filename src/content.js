@@ -7,7 +7,8 @@ export const PALETTE = {
   orange: '#FF7A1A',
   white: '#F7F9FF',
   green: '#1FA35B',
-  saffron: '#F4C430'
+  saffron: '#F4C430',
+  crimson: '#D8202E'
 };
 
 export const MOTTO_LINES = [
@@ -86,6 +87,17 @@ export const PORTALS = [
     body: 'A movie studio district behind the east wall. Walk through the door and the lot gate rises.',
     status: 'Stage 1 open',
     href: 'studio-alley/'
+  },
+  {
+    id: 'menfinity',
+    name: 'Menfinity Suits',
+    color: 'crimson',
+    side: -1,
+    z: -15.5,
+    kicker: 'Heritage Reimagined. Future Redefined.',
+    body: 'The house of Menfinity Suits — Quantum Fusion™: five proposed collections, twenty-five proposed designs, and the full F-01 The Sovereign design sheet. Every design is proposed and awaiting Marshall’s approval.',
+    status: 'Proposed designs · open to preview',
+    href: 'menfinity/'
   }
 ];
 
@@ -124,4 +136,16 @@ export const STUDIO_ALLEY = {
   title: 'Real to Reels Studio Alley',
   back: 'Back to the Hall',
   opening: 'The studio gate rises'
+};
+
+// Menfinity Suits — Quantum Fusion (west wall, z -15.5): a black, white and red doorway that opens the
+// Menfinity page full screen inside the hall, like the Jewelry Studio and Studio Alley. The page lives beside
+// the hall at great-hall/menfinity/ (built with the hall). Every design on it is proposed, awaiting approval.
+export const MENFINITY = {
+  signTop: 'MENFINITY SUITS',
+  sign: 'QUANTUM FUSION',
+  href: 'menfinity/',
+  title: 'Menfinity Suits — Quantum Fusion',
+  back: 'Back to the Hall',
+  opening: 'The Menfinity doors open'
 };
