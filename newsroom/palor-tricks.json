@@ -1,242 +1,284 @@
 {
-  "updated_at": "2026-12-28T19:56:00-06:00",
-  "method": "Coverage counts are a sample of rated outlets found carrying each story on Dec. 27-28, 2026, compiled from news-aggregator source listings (including Ground News) and Dirttt Nap News searches. They are not a full census of all media.",
+  "updated_at": "2026-12-29T07:04:44-06:00",
+  "method": "Coverage counts are a sample of rated outlets found carrying each story on Dec. 28-29, 2026, compiled from news-aggregator source listings (including Ground News) and Dirttt Nap News checks of the linked articles. Lean labels follow AllSides where it rates the outlet, otherwise the Ground News rating as marked. They are not a full census of all media.",
   "stories": [
     {
-      "id": "2026-12-28-cuba-drone-origin",
-      "headline": "Trump declines to name who supplied the drones cited to justify the Havana strike",
-      "date": "2026-12-28",
-      "lean_gap": "left",
-      "counts": {
-        "left": 9,
-        "center": 6,
-        "right": 1
-      },
-      "summary": "U.S. forces struck a naval shipyard in Havana overnight on Dec. 28, which President Trump said housed Cuba's attack-drone and missile program. Asked which country supplied the drones, he said, \"We don't want to say,\" and he acknowledged there was no statement or direct evidence that Cuba planned to attack. Cuba denies having offensive weapons aimed at the United States and has cut its remaining diplomatic ties.",
-      "smoke_screen": "Right-leaning outlets covered the strike heavily but framed the drone question around Russia, China and Iran in general, while the specific gap (no public evidence on who supplied the drones or how imminent the threat was) drew mostly left-leaning and center coverage. Even Fox News's own reporting notes the weapons' foreign origins \"have not been independently established.\" If the origin is the justification, it is the fact most worth confirming, and the one least explained.",
-      "spirit": "A nation is asked to accept force on the strength of a secret. When fear travels faster than evidence, the burden of proof quietly shifts from the powerful to the public, and trust becomes the first casualty. A disciplined people asks to see the reasons before it blesses the bombs, whichever party holds the trigger.",
-      "sources": [
-        {
-          "outlet": "HuffPost",
-          "lean": "Left",
-          "title": "Trump Admits U.S. Has No Direct Proof Cuba Was Planning To Attack Before Strikes",
-          "url": "https://www.huffpost.com/entry/trump-no-proof-cuba-planned-attack-us-strikes_n_6b328c24e4b01dd576d78232"
-        },
-        {
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Trump refuses to say where Cuban drones came from",
-          "url": "https://thehill.com/policy/defense/6304448-trump-refuses-to-say-where-cuban-drones-came-from/"
-        },
-        {
-          "outlet": "Fox News",
-          "lean": "Right",
-          "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
-          "url": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-un-lgbtiq-attacks",
-      "headline": "UN rights chief warns that attacks on LGBTIQ+ people are rising worldwide",
-      "date": "2026-12-28",
-      "lean_gap": "left",
-      "counts": {
-        "left": 4,
-        "center": 3,
-        "right": 1
-      },
-      "summary": "UN High Commissioner for Human Rights Volker Türk said on Dec. 28 that arrests, restrictive laws and hostile campaigning against LGBTIQ+ people are increasing, citing mass arrests in Senegal and Turkey and a pending Ghana bill. His office said candidates or parties campaigned against LGBTIQ+ people in more than half of surveyed elections this year, and that 49% of support groups in 94 countries lost over half their budgets.",
-      "smoke_screen": "The statement drew coverage mainly from left-leaning and wire outlets; right-leaning US outlets largely skipped it. Türk's central argument is not about one community alone: he warned that normalized hostility toward one minority \"is often a precursor to an assault on other minorities, on democracy and the rule of law.\" Readers who never see the story also miss the documented arrest figures, which are verifiable facts regardless of where one stands on the policy debates.",
-      "spirit": "Every society reveals itself by how it treats the people it finds easiest to blame. Scapegoating is an old ritual: it calms a crowd's fear by handing it a target. Defending natural humanity means guarding the dignity of the person, even the one whose life we do not understand, because the door that opens for one persecution rarely closes behind it.",
-      "sources": [
-        {
-          "outlet": "UN News",
-          "lean": "Primary source",
-          "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-          "url": "https://news.un.org/en/story/2026/12/1169080"
-        },
-        {
-          "outlet": "PinkNews",
-          "lean": "Left",
-          "title": "UN human rights chief: LGBTQ+ people 'are not going anywhere' as attacks rise worldwide",
-          "url": "https://www.thepinknews.com/2026/12/28/un-volker-turk-lgbtq-attacks/"
-        },
-        {
-          "outlet": "Reuters (via WTVB)",
-          "lean": "Center",
-          "title": "UN human rights chief condemns increasing attacks on LGBTIQ+ people globally",
-          "url": "https://wtvbam.com/2026/12/28/un-human-rights-chief-condemns-increasing-attacks-on-lgbtiq-people-globally/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-new-state-laws-2027",
-      "headline": "Hundreds of state laws take effect Jan. 1, from AI catastrophe rules to Medicaid work requirements",
-      "date": "2026-12-28",
-      "lean_gap": "left",
-      "counts": {
-        "left": 7,
-        "center": 9,
-        "right": 1
-      },
-      "summary": "An Associated Press roundup lists laws taking effect Jan. 1: Illinois and New York will require developers of large AI models to set protocols against catastrophes, minimum wages rise in 16 states, and eight states begin enforcing Medicaid work requirements. California restricts some immigration-enforcement tactics while Tennessee adds citizenship checks for vehicle registration and hiring.",
-      "smoke_screen": "This roundup ran mostly in center and left-leaning outlets; in our sample only The Washington Times carried it on the right. That matters because the list holds changes that conservative readers have a direct stake in, such as Tennessee's E-Verify and registration rules and new Medicaid work mandates, alongside measures progressives favor. Laws that change paychecks, health coverage and AI on Jan. 1 deserve attention from every side.",
-      "spirit": "The quiet laws shape a life more than the loud ones. While attention chases spectacle, the rules for work, care, and the machines we are building are rewritten line by line. A disciplined citizen reads the fine print of the new year, because freedom is lost or kept in details, not slogans.",
-      "sources": [
-        {
-          "outlet": "Associated Press",
-          "lean": "Lean Left",
-          "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states",
-          "url": "https://apnews.com/article/new-state-laws-ai-pets-guns-fa7200971424f0627078529a39015fab"
-        },
-        {
-          "outlet": "WTOP",
-          "lean": "Center",
-          "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states",
-          "url": "https://wtop.com/national/2026/12/new-ai-guardrails-and-pet-custody-disputes-top-a-list-of-new-laws-taking-effect-in-us-states/"
-        },
-        {
-          "outlet": "The Washington Times",
-          "lean": "Lean Right",
-          "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in U.S. states",
-          "url": "https://www.washingtontimes.com/news/2026/dec/28/new-ai-guardrails-pet-custody-disputes-topping-list-new-laws-taking/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-kayleighs-law",
-      "headline": "Kayleigh's Law signed: federal crime victims can get lifetime no-contact orders",
-      "date": "2026-12-28",
-      "lean_gap": "right",
-      "counts": {
-        "left": 2,
-        "center": 9,
-        "right": 16
-      },
-      "summary": "President Trump signed Kayleigh's Law on Dec. 28. When a victim asks, or prosecutors ask with the victim's consent, federal judges must issue a no-contact order at sentencing for covered violent and sex crimes, and it lasts beyond prison, probation and supervised release, with no fee to the victim. The bill was introduced by Rep. Abe Hamadeh, passed the House by voice vote and the Senate by unanimous consent.",
-      "smoke_screen": "Coverage came mostly from right-leaning and local outlets; left-leaning national outlets barely touched it, even though the bill passed both chambers without recorded opposition. What gets lost: this is a rare bipartisan victims'-rights law, and it has limits worth knowing. It covers federal convictions only, not state cases, and Latin Times reports the text sets no clear process for survivors whose abusers were already sentenced.",
-      "spirit": "One survivor refused to keep reliving the worst day of her life on someone else's schedule, and turned private pain into public protection. That is moral courage in its plainest form. When a good law passes in near silence, it asks whether we only notice justice when it arrives with a fight attached.",
-      "sources": [
-        {
-          "outlet": "New York Post",
-          "lean": "Lean Right",
-          "title": "Trump signs Kayleigh's Law to protect survivors from contact by their abusers",
-          "url": "https://nypost.com/2026/12/28/us-news/president-trump-to-sign-kayleighs-law-to-protect-survivors-from-ever-being-contacted-again-by-their-abusers/"
-        },
-        {
-          "outlet": "KPTV (CNN Newsource)",
-          "lean": "Center",
-          "title": "Trump signs Kayleigh's Law Act to protect victims of sex crimes",
-          "url": "https://www.kptv.com/2026/12/28/trump-signs-kayleighs-law-act-protect-victims-sex-crimes/"
-        },
-        {
-          "outlet": "Latin Times",
-          "lean": "Lean Left",
-          "title": "Trump Signs Kayleigh's Law: Abuse Survivors Can Now Get Lifetime No-Contact Orders in Federal Cases",
-          "url": "https://www.latintimes.com/trump-signs-kayleighs-law-lifetime-no-contact-orders-603576"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-canada-maid-report",
-      "headline": "Canada's assisted-death report: 17,953 deaths in 2025, roughly 1 in 18",
-      "date": "2026-12-28",
-      "lean_gap": "right",
-      "counts": {
-        "left": 1,
-        "center": 2,
-        "right": 11
-      },
-      "summary": "Health Canada's seventh annual report, released earlier this month, says 17,953 people received medical assistance in dying (MAID) in 2025, up 8.3% from 2024, out of 23,926 requests. About 95.5% had a reasonably foreseeable death; the median age was 78.6 and cancer was the most common condition. A bill to halt MAID expansion to mental illness alone and allow advance requests is stalled in committee with a March 17 deadline.",
-      "smoke_screen": "The report's resurgence this week came almost entirely from right-leaning outlets, often in opinion pieces; left-leaning US outlets largely passed. The overlooked detail that deserves wider coverage: more than half of applicants listed being a burden on family, friends or caregivers among their reasons. That figure, from the government's own data, belongs in any debate as more US states consider aid-in-dying laws.",
-      "spirit": "How a culture meets suffering at the end of life shows what it believes a person is worth. When the feeling of being a burden enters the decision to die, the question is no longer only medical; it is about whether we have made room for the weak among us. Compassion and autonomy both deserve honor, and neither should be allowed to become a quiet pressure.",
-      "sources": [
-        {
-          "outlet": "The Daily Signal (opinion)",
-          "lean": "Right",
-          "title": "Canada's Assisted Suicide Nightmare Gets Worse as Death Toll Soars",
-          "url": "https://www.dailysignal.com/2026/12/28/assisted-suicide-death-toll-canada/"
-        },
-        {
-          "outlet": "Newsweek",
-          "lean": "Center",
-          "title": "Canada Assisted Deaths Rise as More US States Legalize Practice: Map",
-          "url": "https://www.newsweek.com/canada-assisted-deaths-suicide-legal-rise-map-12877260"
-        },
-        {
-          "outlet": "The Canadian Press (via Sudbury.com)",
-          "lean": "Lean Left",
-          "title": "Number of people who received MAID increased 8% in 2025",
-          "url": "https://www.sudbury.com/local-news/number-of-people-who-received-maid-increased-8-in-2025-13165007"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-macron-cuba-strikes",
-      "headline": "Macron calls the Cuba strikes a breach of international law; Trump tells him to mind France",
-      "date": "2026-12-28",
-      "lean_gap": "right",
-      "counts": {
-        "left": 2,
-        "center": 7,
-        "right": 9
-      },
-      "summary": "French President Emmanuel Macron wrote on X that the U.S. military action against Cuba violated international law, urged restraint, and also called on Havana to heed Cubans' aspirations for freedom. President Trump replied on Truth Social that Macron \"should focus on the French Revolution\" rather than Cuba.",
-      "smoke_screen": "Right-leaning outlets covered the Trump-Macron clash, much of it as mockery of Macron; left-leaning outlets gave it little room. Lost in the spat: the criticism in France crossed party lines. Le Figaro reports that nationalist leader Marine Le Pen and Republican candidate Bruno Retailleau also condemned the strike, which undercuts the framing of this as a purely left-wing objection.",
-      "spirit": "A quarrel between proud men is easier to watch than the principle beneath it. When nations argue about who has the right to strike first, the real test is whether we hold friends to the same rules we demand of rivals. Integrity that bends with alliances is only strategy dressed as virtue.",
-      "sources": [
-        {
-          "outlet": "Reuters (via The Straits Times)",
-          "lean": "Center",
-          "title": "Macron calls US strikes on Cuba a violation of international law",
-          "url": "https://www.straitstimes.com/world/europe/macron-calls-us-strikes-on-cuba-a-violation-of-international-law"
-        },
-        {
-          "outlet": "Newser",
-          "lean": "Lean Left",
-          "title": "Trump Fires Back After Macron Criticizes Cuba Strikes",
-          "url": "https://www.newser.com/story/402391/trump-fires-back-after-macron-criticizes-cuba-strikes.html"
-        },
-        {
-          "outlet": "Le Figaro (French)",
-          "lean": "Lean Right",
-          "title": "Cuba : Macron dénonce une «violation du droit international» et exhorte les États-Unis à la «retenue»",
-          "url": "https://www.lefigaro.fr/flash-actu/cuba-macron-denonce-une-violation-du-droit-international-et-exhorte-les-etats-unis-a-la-retenue-20261228"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-bishops-cuba-dialogue",
-      "headline": "U.S. and Cuban Catholic bishops jointly urge dialogue after the Havana strike",
-      "date": "2026-12-28",
+      "id": "2026-12-29-tesla-door-handle-probe",
+      "headline": "Federal safety regulator widens Tesla door-handle probe to 3.7 million vehicles",
+      "date": "2026-12-29",
       "lean_gap": "right",
       "counts": {
         "left": 0,
         "center": 2,
-        "right": 5
+        "right": 4
       },
-      "summary": "The U.S. Conference of Catholic Bishops urged President Trump and Cuban leaders to pursue \"meaningful diplomatic engagement\" and address humanitarian needs, while Cuba's bishops asked both governments to put the Cuban people's well-being above all else. The Cuban bishops wrote that Cuba \"needs change\" but \"does not need any more anguish or pain.\"",
-      "smoke_screen": "Only faith-based and right-leaning outlets in our sample carried the bishops' appeal; we found no left-leaning coverage. That leaves out a notable data point: a major religious institution on both sides of the Florida Straits asking for diplomacy over force, while the Cuban bishops also say the island urgently needs change. It complicates any framing of the strike debate as strictly left versus right.",
-      "spirit": "Here two churches on opposite shores spoke with one voice for the poor, the elderly and the children who pay first for every war. Faith at its best stands between power and the powerless and asks for patience over pride. Whatever one believes, the call to put people before victory is a universal moral language.",
+      "summary": "NHTSA upgraded its September 2025 preliminary evaluation of 174,000 Model Y cars to an engineering analysis covering about 3.7 million Model S, X, 3, Y and Cybertruck vehicles with electronic door handles and no exterior mechanical override, a step that can lead to a recall request. The agency logged 34 complaints of inoperative handles, 29 alleging occupants were trapped, including four in which parents broke windows to reach children. It recorded one injury and no crashes, fires or deaths.",
+      "smoke_screen": "Analysis: In this sample no left-rated outlet carried the story, though it is a consumer-safety issue rather than a partisan one. The under-covered angle is the remedy: Reuters notes China already ordered a recall of about 4.3 million vehicles and plans to ban flush handles from 2027, while Tesla's China fix was warning labels and a software update to lower windows after a crash. If NHTSA accepts the same fix, millions of U.S. cars would keep the hardware that the complaints describe.",
+      "spirit": "A door is one of the oldest symbols of freedom: the simple power to leave. When a sleek design quietly removes that power in the very moment it is needed, the story becomes a parable about trusting convenience over our own hands. The four parents who broke glass to reach their children remind us that natural humanity still acts first and asks questions later, and that good engineering should serve that instinct, not hide from it.",
       "sources": [
         {
-          "outlet": "Vatican News",
-          "lean": "Lean Right",
-          "title": "Cuban and US Bishops appeal for peace and dialogue following US strike",
-          "url": "https://www.vaticannews.va/en/church/news/2026-12/cuba-united-states-bishops-appeal-peace-after-us-strike.html"
-        },
-        {
-          "outlet": "OSV News",
-          "lean": "Lean Right",
-          "title": "US and Cuban bishops urge dialogue and diplomacy following US strike on Cuba",
-          "url": "https://www.osvnews.com/us-and-cuban-bishops-urge-dialogue-and-diplomacy-following-us-strike-on-cuba/"
-        },
-        {
-          "outlet": "Catholic Review",
+          "outlet": "Reuters (via WTVB)",
           "lean": "Center",
-          "title": "US and Cuban bishops urge dialogue and diplomacy following US strike on Cuba",
-          "url": "https://catholicreview.org/us-and-cuban-bishops-urge-dialogue-and-diplomacy-following-us-strike-on-cuba/"
+          "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
+          "url": "https://wtvbam.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/"
+        },
+        {
+          "outlet": "The Star (Malaysia)",
+          "lean": "Lean Right (Ground News rating)",
+          "title": "US expands Tesla door handle probe to 3.7 million vehicles",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/29/us-expands-tesla-door-handle-probe-to-37-million-vehicles"
+        },
+        {
+          "outlet": "The Hindu BusinessLine",
+          "lean": "Lean Right (Ground News rating)",
+          "title": "US expands Tesla door handle probe to 3.7 million vehicles",
+          "url": "https://www.thehindubusinessline.com/companies/us-expands-tesla-door-handle-probe-to-37-million-vehicles/article71868231.ece"
+        },
+        {
+          "outlet": "Handelsblatt",
+          "lean": "Lean Right (Ground News rating)",
+          "title": "Tesla: US investigation over blocking door handles extended",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/tesla-us-untersuchung-wegen-blockierender-tesla-tuergriffe-ausgeweitet/100280820.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-wwa-climate-2026-report",
+      "headline": "Scientists link climate change to 19 of 24 extreme weather events they studied in 2026",
+      "date": "2026-12-29",
+      "lean_gap": "left",
+      "counts": {
+        "left": 6,
+        "center": 2,
+        "right": 1
+      },
+      "summary": "World Weather Attribution's annual report examined 24 of 142 severe events in 2026 and found a climate change signal in 19, with two inconclusive and three showing no evidence of change. It says a strong El Niño added to drought and fire in some regions but explained only part of the year's extremes. Copernicus data cited in coverage show November was the first month on record more than 2C above pre-industrial levels.",
+      "smoke_screen": "Analysis: Right-leaning outlets largely skipped the report (one in this sample, the Daily Mail). The angle that both sides tend to underplay is in the report itself: human choices about land use made several disasters worse. Al Jazeera's account notes about 130,000 people were already living in high-risk hillside areas of Juiz de Fora, Brazil, before February's floods, where the climate finding was inconclusive, and that flammable non-native pine plantations near homes added to Chile's fire danger. That points to local building and planning decisions as well as emissions.",
+      "spirit": "Every age has its floods, and every age must decide whether to read them as fate or as feedback. The report holds two truths at once: forces larger than us are shifting, and the choices of ordinary people about where and how to build still decide who suffers. Humility before nature and responsibility for our own hands are not rival beliefs; they belong together, and the wise have always kept both.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "Lean Left",
+          "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+          "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+        },
+        {
+          "outlet": "The Independent",
+          "lean": "Lean Left",
+          "title": "Four in five extreme weather events in 2026 linked to climate crisis",
+          "url": "https://www.independent.co.uk/climate-change/news/extreme-weather-2026-nepal-floods-indonesia-wildfires-b3109511.html"
+        },
+        {
+          "outlet": "La Libre",
+          "lean": "Center (Ground News rating)",
+          "title": "Climatologists warn after a year 2026 that will go down in history",
+          "url": "https://www.lalibre.be/planete/environnement/2026/12/29/les-climatologues-alertent-apres-une-annee-2026-qui-restera-dans-lhistoire-le-message-est-clair-MPUYGRDRTZGTHKIG2JFWHPYIDY/"
+        },
+        {
+          "outlet": "Daily Mail",
+          "lean": "Right",
+          "title": "The world is running out of time to curb climate change, scientists warn",
+          "url": "https://www.dailymail.com/sciencetech/article-16397437/world-running-time-curb-climate-change.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-mamdani-cuba-guterres",
+      "headline": "NYC Mayor Mamdani calls the Cuba strike illegal after meeting UN chief Guterres",
+      "date": "2026-12-28",
+      "lean_gap": "right",
+      "counts": {
+        "left": 4,
+        "center": 2,
+        "right": 12
+      },
+      "summary": "New York City Mayor Zohran Mamdani called Monday's U.S. strike on Havana an act of war and a violation of international law, and said he discussed it with UN Secretary-General António Guterres at Gracie Mansion. He called for an end to military action and to the U.S. blockade of Cuba. New York Republican chairman Ed Cox said the mayor should focus on city issues instead.",
+      "smoke_screen": "Analysis: Right-leaning outlets covered this heavily, largely framing it around the mayor's politics, while left-leaning outlets gave it little space. What gets lost on both sides is the substance he raised: The Hill reports he cited the humanitarian toll of the earlier energy blockade on Cuban hospitals and food supply, and ABC reports Trump acknowledged the administration had no indication a Cuban attack was imminent. Those are questions about the policy itself, separate from who is asking them.",
+      "spirit": "It is easy to argue about the messenger and never open the message. When a story is told mainly through who said something rather than what was said, a society trains itself to judge tribes instead of claims. The older discipline is to weigh a word on its merits, whether it comes from a friend or a rival, and to keep the suffering of ordinary people, wherever they live, in view.",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Mamdani says he discussed 'illegal' Cuba attack with UN chief",
+          "url": "https://thehill.com/homenews/6304903-mamdani-condemns-trump-cuba-strike/"
+        },
+        {
+          "outlet": "New York Post",
+          "lean": "Lean Right",
+          "title": "Mayor Zohran Mamdani condemns Trump administration's Cuba strike as an 'act of war'",
+          "url": "https://nypost.com/2026/12/28/us-news/mayor-zohran-mamdani-condemns-trump-administrations-cuba-strike-as-an-act-of-war/"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "lean": "Lean Right",
+          "title": "Mamdani condemns Trump strikes on Cuba as act of war",
+          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4845926/mamdani-condemns-trump-strikes-cuba-act-of-war/"
+        },
+        {
+          "outlet": "Townhall",
+          "lean": "Right",
+          "title": "Zohran Mamdani condemns 'illegal' attack on Cuba",
+          "url": "https://townhall.com/news/jeff-charles/2026/12/28/zohran-mamdani-condemns-illegal-attack-on-cuba-but-carefully-dodges-one-powerful-name-n2688806"
+        },
+        {
+          "outlet": "Joe.My.God.",
+          "lean": "Left (Ground News rating)",
+          "title": "Mamdani condemns “illegal act of war” against Cuba",
+          "url": "https://www.joemygod.com/2026/12/mamdani-condemns-illegal-act-of-war-against-cuba/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-texas-hinojosa-keeps-kidd",
+      "headline": "Texas Governor-elect Hinojosa keeps disaster chief Nim Kidd, putting climate risk at the center",
+      "date": "2026-12-28",
+      "lean_gap": "left",
+      "counts": {
+        "left": 3,
+        "center": 3,
+        "right": 0
+      },
+      "summary": "Texas Division of Emergency Management Chief Nim Kidd, in the post since 2010 under Gov. Rick Perry, agreed to stay on under incoming Democratic Gov. Gina Hinojosa. Her transition director Joe Madden told The Texas Tribune the new administration will plan around climate science and data and avoid partisan fights. Texas has had more billion-dollar disasters than any other state since 1980.",
+      "smoke_screen": "Analysis: No right-leaning outlet in this sample carried the story, though keeping a Perry-era appointee is a notable act of continuity across parties. The overlooked policy angle is money: the Tribune reports a federal review council that included Kidd urged FEMA to shift more disaster responsibility to states, and FEMA initially denied Texas individual aid after this year's floods. Bills Kidd sought on coordinator training and volunteer vetting failed last session, so the open question is who pays and legislates for the next disaster.",
+      "spirit": "Keeping a capable steward across a change of power is a quiet act of humility; it says the work matters more than the banner. Floods and fires do not check party registration, and neither does grief. A people that can hold on to competence through political change shows a maturity that slogans cannot manufacture.",
+      "sources": [
+        {
+          "outlet": "The Texas Tribune",
+          "lean": "Lean Left (Ground News rating)",
+          "title": "Gina Hinojosa keeping Texas' longtime disaster chief as she confronts risks from climate change",
+          "url": "https://www.texastribune.org/2026/12/28/nim-kidd-gina-hinojosa-texas-disaster-climate-change/"
+        },
+        {
+          "outlet": "KSAT 12",
+          "lean": "Center (Ground News rating)",
+          "title": "Gina Hinojosa keeping Texas' longtime disaster chief as she confronts risks from climate change",
+          "url": "https://www.ksat.com/news/texas/2026/12/28/gina-hinojosa-keeping-texas-longtime-disaster-chief-as-she-confronts-risks-from-climate-change/"
+        },
+        {
+          "outlet": "CBS Austin",
+          "lean": "Center (Ground News rating)",
+          "title": "Gina Hinojosa to retain Texas' longtime disaster chief amid climate risks",
+          "url": "https://cbsaustin.com/news/local/gina-hinojosa-to-retain-texas-longtime-disaster-chief-amid-climate-risks"
+        },
+        {
+          "outlet": "Houston Public Media",
+          "lean": "Lean Left (Ground News rating)",
+          "title": "Gina Hinojosa keeping Texas' longtime disaster chief as she confronts risks from climate change",
+          "url": "https://www.houstonpublicmedia.org/articles/news/public-safety/2026/12/28/569814/gina-hinojosa-keeping-texas-longtime-disaster-chief-as-she-confronts-risks-from-climate-change/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-iraq-disarm-iran-allied-groups",
+      "headline": "Iran admits 'misunderstandings' with Iraq as Baghdad presses Iran-allied militias to disarm",
+      "date": "2026-12-29",
+      "lean_gap": "right",
+      "counts": {
+        "left": 0,
+        "center": 2,
+        "right": 4
+      },
+      "summary": "Iranian Foreign Minister Abbas Araqchi said 'certain misunderstandings have arisen' with Baghdad as Iraqi Prime Minister Ali al-Zaidi presses Iran-aligned armed groups, including Kataib Hezbollah, to hand weapons to the state. Iraq put its forces on highest alert Saturday after Kataib Hezbollah told people near the U.S. embassy to move away and threatened the prime minister's business partners. An Iraqi delegation led by Badr Organization chief Hadi al-Amiri held talks in Tehran over the weekend.",
+      "smoke_screen": "Analysis: This drew no left-rated coverage in the sample and thin coverage overall, despite a direct militia threat around the U.S. embassy in Baghdad. The under-covered implication is that a state monopoly on arms in Iraq would shift a long proxy contest between Washington and Tehran, and that Iran is publicly offering to mediate a dispute involving groups it backs. With U.S. attention on Cuba, a flashpoint involving U.S. personnel is drawing little notice.",
+      "spirit": "A nation is tested by whether it can say that only the community, not factions, may carry the sword. Disarming armed groups asks men to trade the security of the gun for trust in shared law, one of the hardest exchanges in human life. When fear is high, that trust is fragile, and patient dialogue is a form of courage, not weakness.",
+      "sources": [
+        {
+          "outlet": "Reuters (via WTVB)",
+          "lean": "Center",
+          "title": "Tehran sees 'misunderstandings' with Baghdad as Iraq moves to disarm Iran-allied groups",
+          "url": "https://wtvbam.com/2026/12/29/tehran-sees-misunderstandings-with-baghdad-as-iraq-moves-to-disarm-iran-allied-groups/"
+        },
+        {
+          "outlet": "The Straits Times",
+          "lean": "Lean Right (Ground News rating)",
+          "title": "Iran-Iraq tensions over armed groups and disarmament",
+          "url": "https://www.straitstimes.com/asia/tehran-sees-misunderstandings-with-baghdad-as-iraq-moves-to-disarm-iran-allied-groups"
+        },
+        {
+          "outlet": "TimesLIVE",
+          "lean": "Lean Right (Ground News rating)",
+          "title": "Iran says misunderstandings have arisen with Iraq amid disarmament of militant groups",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-29-iran-says-misunderstandings-have-arisen-with-iraq-amid-disarmament-of-militant-groups/"
+        },
+        {
+          "outlet": "Cyprus Mail",
+          "lean": "Lean Right (Ground News rating)",
+          "title": "Tehran sees 'misunderstandings' with Baghdad as Iraq moves to disarm Iran-allied groups",
+          "url": "https://cyprus-mail.com/2026/12/29/tehran-sees-misunderstandings-with-baghdad-as-iraq-moves-to-disarm-iran-allied-groups"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-cuba-un-ambassador",
+      "headline": "Cuba's UN envoy says the U.S. strikes had 'no justification' and seeks a Security Council meeting",
+      "date": "2026-12-28",
+      "lean_gap": "left",
+      "counts": {
+        "left": 4,
+        "center": 6,
+        "right": 0
+      },
+      "summary": "Cuban UN Ambassador Ernesto Soberón Guzmán told ABC News Live that Cuba never planned to attack the United States, called the strikes on a Havana shipyard a violation of international law, and asked for UN Security Council and General Assembly meetings. The Pentagon and State Department said the F-35 strikes targeted an air and sea drone program that threatened the U.S. Trump later acknowledged the administration had no indication an attack was imminent.",
+      "smoke_screen": "Analysis: No right-rated outlet in this sample ran the envoy's interview. The part both sides underplay is the verification gap: asked whether Cuba would let independent inspectors confirm it is not building offensive weapons, Guzmán said inspection was unnecessary. Meanwhile the U.S. has shown limited public evidence for the drone threat. Neither side's claim has been independently checked, and that gap is the real story.",
+      "spirit": "In every conflict each side insists the other is the liar, and the public is asked to choose a faith rather than weigh evidence. The honest posture is harder: to hold judgment open until what can be checked has been checked. Fear rushes to certainty; wisdom is willing to sit in not knowing yet, and to ask for the light to be turned on.",
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "lean": "Lean Left",
+          "title": "Cuba's UN ambassador denounces US strikes: 'No justification'",
+          "url": "https://abcnews.com/International/cubas-ambassador-denounces-us-strikes-justification/story?id=139218697"
+        },
+        {
+          "outlet": "ABC7 Chicago",
+          "lean": "Center (Ground News rating)",
+          "title": "Cuba's UN ambassador denounces US strikes: 'No justification'",
+          "url": "https://abc7chicago.com/story/cubas-ambassador-denounces-us-strikes-no-justification/20202845/"
+        },
+        {
+          "outlet": "CGTN",
+          "lean": "Lean Left (Ground News rating)",
+          "title": "Cuban ambassador to the United Nations speaks at UN",
+          "url": "https://news.cgtn.com/news/2026-12-29/Watch-Cuban-ambassador-to-the-United-Nations-speaks-at-UN-1TfGxgRrBcc/p.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-london-exodus-oecd",
+      "headline": "OECD: London lost a net 1.8 million domestic residents in two decades, most of any major capital",
+      "date": "2026-12-29",
+      "lean_gap": "right",
+      "counts": {
+        "left": 2,
+        "center": 1,
+        "right": 6
+      },
+      "summary": "An OECD report found London had a net loss of about 1.8 million residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025, the largest domestic outflow among major global capitals. It tied the trend mainly to housing: in 2023 London incomes were 28% above the metro average but housing costs 52% higher. The city still draws residents from overseas, and the mayor's office says it is building record levels of affordable housing.",
+      "smoke_screen": "Analysis: Right-leaning outlets led coverage, often framing it around Mayor Sadiq Khan. The under-covered detail in the OECD data is that the exodus is national, not just London's: GB News reports Birmingham and Manchester also lost residents on net, the UK ranked first of 38 OECD countries for internal mobility, and the OECD adviser quoted said major cities are not dying. That points to a housing-cost problem across British cities rather than one city's politics.",
+      "spirit": "People have always moved toward bread and away from what they cannot afford, and a city that prices out its own families slowly loses part of its soul. The numbers describe millions of quiet decisions about where children will grow up and where elders will be cared for. A healthy community measures itself not only by wealth but by whether ordinary people can still afford to belong.",
+      "sources": [
+        {
+          "outlet": "GB News",
+          "lean": "Lean Right (Ground News rating)",
+          "title": "London revealed to have 'biggest exodus of residents among global capitals'",
+          "url": "https://www.gbnews.com/money/london-exodus-residents-global-capitals-sadiq-khan"
+        },
+        {
+          "outlet": "The National Pulse",
+          "lean": "Right (Ground News rating)",
+          "title": "London suffers biggest capital exodus in the industrialised world",
+          "url": "https://thenationalpulse.com/2026/12/29/london-suffers-biggest-capital-exodus-in-the-industrialised-world/"
+        },
+        {
+          "outlet": "Evening Standard",
+          "lean": "Center (Ground News rating)",
+          "title": "OECD report on London housing crisis",
+          "url": "https://www.standard.co.uk/news/politics/economic-report-oecd-london-housing-crisis-b1310426.html"
+        },
+        {
+          "outlet": "HotNews.ro",
+          "lean": "Lean Left (Ground News rating)",
+          "title": "A major European capital recorded the largest population exodus among industrialized countries",
+          "url": "https://hotnews.ro/o-capitala-importanta-din-europa-a-inregistrat-cel-mai-mare-exod-al-populatiei-din-randul-tarilor-industrializate-2444694"
         }
       ]
     }
