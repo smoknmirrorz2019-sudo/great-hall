@@ -1,0 +1,244 @@
+{
+  "updated_at": "2026-12-28T19:56:00-06:00",
+  "method": "Coverage counts are a sample of rated outlets found carrying each story on Dec. 27-28, 2026, compiled from news-aggregator source listings (including Ground News) and Dirttt Nap News searches. They are not a full census of all media.",
+  "stories": [
+    {
+      "id": "2026-12-28-cuba-drone-origin",
+      "headline": "Trump declines to name who supplied the drones cited to justify the Havana strike",
+      "date": "2026-12-28",
+      "lean_gap": "left",
+      "counts": {
+        "left": 9,
+        "center": 6,
+        "right": 1
+      },
+      "summary": "U.S. forces struck a naval shipyard in Havana overnight on Dec. 28, which President Trump said housed Cuba's attack-drone and missile program. Asked which country supplied the drones, he said, \"We don't want to say,\" and he acknowledged there was no statement or direct evidence that Cuba planned to attack. Cuba denies having offensive weapons aimed at the United States and has cut its remaining diplomatic ties.",
+      "smoke_screen": "Right-leaning outlets covered the strike heavily but framed the drone question around Russia, China and Iran in general, while the specific gap (no public evidence on who supplied the drones or how imminent the threat was) drew mostly left-leaning and center coverage. Even Fox News's own reporting notes the weapons' foreign origins \"have not been independently established.\" If the origin is the justification, it is the fact most worth confirming, and the one least explained.",
+      "spirit": "A nation is asked to accept force on the strength of a secret. When fear travels faster than evidence, the burden of proof quietly shifts from the powerful to the public, and trust becomes the first casualty. A disciplined people asks to see the reasons before it blesses the bombs, whichever party holds the trigger.",
+      "sources": [
+        {
+          "outlet": "HuffPost",
+          "lean": "Left",
+          "title": "Trump Admits U.S. Has No Direct Proof Cuba Was Planning To Attack Before Strikes",
+          "url": "https://www.huffpost.com/entry/trump-no-proof-cuba-planned-attack-us-strikes_n_6b328c24e4b01dd576d78232"
+        },
+        {
+          "outlet": "The Hill",
+          "lean": "Center",
+          "title": "Trump refuses to say where Cuban drones came from",
+          "url": "https://thehill.com/policy/defense/6304448-trump-refuses-to-say-where-cuban-drones-came-from/"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "Right",
+          "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+          "url": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-un-lgbtiq-attacks",
+      "headline": "UN rights chief warns that attacks on LGBTIQ+ people are rising worldwide",
+      "date": "2026-12-28",
+      "lean_gap": "left",
+      "counts": {
+        "left": 4,
+        "center": 3,
+        "right": 1
+      },
+      "summary": "UN High Commissioner for Human Rights Volker Türk said on Dec. 28 that arrests, restrictive laws and hostile campaigning against LGBTIQ+ people are increasing, citing mass arrests in Senegal and Turkey and a pending Ghana bill. His office said candidates or parties campaigned against LGBTIQ+ people in more than half of surveyed elections this year, and that 49% of support groups in 94 countries lost over half their budgets.",
+      "smoke_screen": "The statement drew coverage mainly from left-leaning and wire outlets; right-leaning US outlets largely skipped it. Türk's central argument is not about one community alone: he warned that normalized hostility toward one minority \"is often a precursor to an assault on other minorities, on democracy and the rule of law.\" Readers who never see the story also miss the documented arrest figures, which are verifiable facts regardless of where one stands on the policy debates.",
+      "spirit": "Every society reveals itself by how it treats the people it finds easiest to blame. Scapegoating is an old ritual: it calms a crowd's fear by handing it a target. Defending natural humanity means guarding the dignity of the person, even the one whose life we do not understand, because the door that opens for one persecution rarely closes behind it.",
+      "sources": [
+        {
+          "outlet": "UN News",
+          "lean": "Primary source",
+          "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+          "url": "https://news.un.org/en/story/2026/12/1169080"
+        },
+        {
+          "outlet": "PinkNews",
+          "lean": "Left",
+          "title": "UN human rights chief: LGBTQ+ people 'are not going anywhere' as attacks rise worldwide",
+          "url": "https://www.thepinknews.com/2026/12/28/un-volker-turk-lgbtq-attacks/"
+        },
+        {
+          "outlet": "Reuters (via WTVB)",
+          "lean": "Center",
+          "title": "UN human rights chief condemns increasing attacks on LGBTIQ+ people globally",
+          "url": "https://wtvbam.com/2026/12/28/un-human-rights-chief-condemns-increasing-attacks-on-lgbtiq-people-globally/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-new-state-laws-2027",
+      "headline": "Hundreds of state laws take effect Jan. 1, from AI catastrophe rules to Medicaid work requirements",
+      "date": "2026-12-28",
+      "lean_gap": "left",
+      "counts": {
+        "left": 7,
+        "center": 9,
+        "right": 1
+      },
+      "summary": "An Associated Press roundup lists laws taking effect Jan. 1: Illinois and New York will require developers of large AI models to set protocols against catastrophes, minimum wages rise in 16 states, and eight states begin enforcing Medicaid work requirements. California restricts some immigration-enforcement tactics while Tennessee adds citizenship checks for vehicle registration and hiring.",
+      "smoke_screen": "This roundup ran mostly in center and left-leaning outlets; in our sample only The Washington Times carried it on the right. That matters because the list holds changes that conservative readers have a direct stake in, such as Tennessee's E-Verify and registration rules and new Medicaid work mandates, alongside measures progressives favor. Laws that change paychecks, health coverage and AI on Jan. 1 deserve attention from every side.",
+      "spirit": "The quiet laws shape a life more than the loud ones. While attention chases spectacle, the rules for work, care, and the machines we are building are rewritten line by line. A disciplined citizen reads the fine print of the new year, because freedom is lost or kept in details, not slogans.",
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "lean": "Lean Left",
+          "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states",
+          "url": "https://apnews.com/article/new-state-laws-ai-pets-guns-fa7200971424f0627078529a39015fab"
+        },
+        {
+          "outlet": "WTOP",
+          "lean": "Center",
+          "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states",
+          "url": "https://wtop.com/national/2026/12/new-ai-guardrails-and-pet-custody-disputes-top-a-list-of-new-laws-taking-effect-in-us-states/"
+        },
+        {
+          "outlet": "The Washington Times",
+          "lean": "Lean Right",
+          "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in U.S. states",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/new-ai-guardrails-pet-custody-disputes-topping-list-new-laws-taking/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-kayleighs-law",
+      "headline": "Kayleigh's Law signed: federal crime victims can get lifetime no-contact orders",
+      "date": "2026-12-28",
+      "lean_gap": "right",
+      "counts": {
+        "left": 2,
+        "center": 9,
+        "right": 16
+      },
+      "summary": "President Trump signed Kayleigh's Law on Dec. 28. When a victim asks, or prosecutors ask with the victim's consent, federal judges must issue a no-contact order at sentencing for covered violent and sex crimes, and it lasts beyond prison, probation and supervised release, with no fee to the victim. The bill was introduced by Rep. Abe Hamadeh, passed the House by voice vote and the Senate by unanimous consent.",
+      "smoke_screen": "Coverage came mostly from right-leaning and local outlets; left-leaning national outlets barely touched it, even though the bill passed both chambers without recorded opposition. What gets lost: this is a rare bipartisan victims'-rights law, and it has limits worth knowing. It covers federal convictions only, not state cases, and Latin Times reports the text sets no clear process for survivors whose abusers were already sentenced.",
+      "spirit": "One survivor refused to keep reliving the worst day of her life on someone else's schedule, and turned private pain into public protection. That is moral courage in its plainest form. When a good law passes in near silence, it asks whether we only notice justice when it arrives with a fight attached.",
+      "sources": [
+        {
+          "outlet": "New York Post",
+          "lean": "Lean Right",
+          "title": "Trump signs Kayleigh's Law to protect survivors from contact by their abusers",
+          "url": "https://nypost.com/2026/12/28/us-news/president-trump-to-sign-kayleighs-law-to-protect-survivors-from-ever-being-contacted-again-by-their-abusers/"
+        },
+        {
+          "outlet": "KPTV (CNN Newsource)",
+          "lean": "Center",
+          "title": "Trump signs Kayleigh's Law Act to protect victims of sex crimes",
+          "url": "https://www.kptv.com/2026/12/28/trump-signs-kayleighs-law-act-protect-victims-sex-crimes/"
+        },
+        {
+          "outlet": "Latin Times",
+          "lean": "Lean Left",
+          "title": "Trump Signs Kayleigh's Law: Abuse Survivors Can Now Get Lifetime No-Contact Orders in Federal Cases",
+          "url": "https://www.latintimes.com/trump-signs-kayleighs-law-lifetime-no-contact-orders-603576"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-canada-maid-report",
+      "headline": "Canada's assisted-death report: 17,953 deaths in 2025, roughly 1 in 18",
+      "date": "2026-12-28",
+      "lean_gap": "right",
+      "counts": {
+        "left": 1,
+        "center": 2,
+        "right": 11
+      },
+      "summary": "Health Canada's seventh annual report, released earlier this month, says 17,953 people received medical assistance in dying (MAID) in 2025, up 8.3% from 2024, out of 23,926 requests. About 95.5% had a reasonably foreseeable death; the median age was 78.6 and cancer was the most common condition. A bill to halt MAID expansion to mental illness alone and allow advance requests is stalled in committee with a March 17 deadline.",
+      "smoke_screen": "The report's resurgence this week came almost entirely from right-leaning outlets, often in opinion pieces; left-leaning US outlets largely passed. The overlooked detail that deserves wider coverage: more than half of applicants listed being a burden on family, friends or caregivers among their reasons. That figure, from the government's own data, belongs in any debate as more US states consider aid-in-dying laws.",
+      "spirit": "How a culture meets suffering at the end of life shows what it believes a person is worth. When the feeling of being a burden enters the decision to die, the question is no longer only medical; it is about whether we have made room for the weak among us. Compassion and autonomy both deserve honor, and neither should be allowed to become a quiet pressure.",
+      "sources": [
+        {
+          "outlet": "The Daily Signal (opinion)",
+          "lean": "Right",
+          "title": "Canada's Assisted Suicide Nightmare Gets Worse as Death Toll Soars",
+          "url": "https://www.dailysignal.com/2026/12/28/assisted-suicide-death-toll-canada/"
+        },
+        {
+          "outlet": "Newsweek",
+          "lean": "Center",
+          "title": "Canada Assisted Deaths Rise as More US States Legalize Practice: Map",
+          "url": "https://www.newsweek.com/canada-assisted-deaths-suicide-legal-rise-map-12877260"
+        },
+        {
+          "outlet": "The Canadian Press (via Sudbury.com)",
+          "lean": "Lean Left",
+          "title": "Number of people who received MAID increased 8% in 2025",
+          "url": "https://www.sudbury.com/local-news/number-of-people-who-received-maid-increased-8-in-2025-13165007"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-macron-cuba-strikes",
+      "headline": "Macron calls the Cuba strikes a breach of international law; Trump tells him to mind France",
+      "date": "2026-12-28",
+      "lean_gap": "right",
+      "counts": {
+        "left": 2,
+        "center": 7,
+        "right": 9
+      },
+      "summary": "French President Emmanuel Macron wrote on X that the U.S. military action against Cuba violated international law, urged restraint, and also called on Havana to heed Cubans' aspirations for freedom. President Trump replied on Truth Social that Macron \"should focus on the French Revolution\" rather than Cuba.",
+      "smoke_screen": "Right-leaning outlets covered the Trump-Macron clash, much of it as mockery of Macron; left-leaning outlets gave it little room. Lost in the spat: the criticism in France crossed party lines. Le Figaro reports that nationalist leader Marine Le Pen and Republican candidate Bruno Retailleau also condemned the strike, which undercuts the framing of this as a purely left-wing objection.",
+      "spirit": "A quarrel between proud men is easier to watch than the principle beneath it. When nations argue about who has the right to strike first, the real test is whether we hold friends to the same rules we demand of rivals. Integrity that bends with alliances is only strategy dressed as virtue.",
+      "sources": [
+        {
+          "outlet": "Reuters (via The Straits Times)",
+          "lean": "Center",
+          "title": "Macron calls US strikes on Cuba a violation of international law",
+          "url": "https://www.straitstimes.com/world/europe/macron-calls-us-strikes-on-cuba-a-violation-of-international-law"
+        },
+        {
+          "outlet": "Newser",
+          "lean": "Lean Left",
+          "title": "Trump Fires Back After Macron Criticizes Cuba Strikes",
+          "url": "https://www.newser.com/story/402391/trump-fires-back-after-macron-criticizes-cuba-strikes.html"
+        },
+        {
+          "outlet": "Le Figaro (French)",
+          "lean": "Lean Right",
+          "title": "Cuba : Macron dénonce une «violation du droit international» et exhorte les États-Unis à la «retenue»",
+          "url": "https://www.lefigaro.fr/flash-actu/cuba-macron-denonce-une-violation-du-droit-international-et-exhorte-les-etats-unis-a-la-retenue-20261228"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-bishops-cuba-dialogue",
+      "headline": "U.S. and Cuban Catholic bishops jointly urge dialogue after the Havana strike",
+      "date": "2026-12-28",
+      "lean_gap": "right",
+      "counts": {
+        "left": 0,
+        "center": 2,
+        "right": 5
+      },
+      "summary": "The U.S. Conference of Catholic Bishops urged President Trump and Cuban leaders to pursue \"meaningful diplomatic engagement\" and address humanitarian needs, while Cuba's bishops asked both governments to put the Cuban people's well-being above all else. The Cuban bishops wrote that Cuba \"needs change\" but \"does not need any more anguish or pain.\"",
+      "smoke_screen": "Only faith-based and right-leaning outlets in our sample carried the bishops' appeal; we found no left-leaning coverage. That leaves out a notable data point: a major religious institution on both sides of the Florida Straits asking for diplomacy over force, while the Cuban bishops also say the island urgently needs change. It complicates any framing of the strike debate as strictly left versus right.",
+      "spirit": "Here two churches on opposite shores spoke with one voice for the poor, the elderly and the children who pay first for every war. Faith at its best stands between power and the powerless and asks for patience over pride. Whatever one believes, the call to put people before victory is a universal moral language.",
+      "sources": [
+        {
+          "outlet": "Vatican News",
+          "lean": "Lean Right",
+          "title": "Cuban and US Bishops appeal for peace and dialogue following US strike",
+          "url": "https://www.vaticannews.va/en/church/news/2026-12/cuba-united-states-bishops-appeal-peace-after-us-strike.html"
+        },
+        {
+          "outlet": "OSV News",
+          "lean": "Lean Right",
+          "title": "US and Cuban bishops urge dialogue and diplomacy following US strike on Cuba",
+          "url": "https://www.osvnews.com/us-and-cuban-bishops-urge-dialogue-and-diplomacy-following-us-strike-on-cuba/"
+        },
+        {
+          "outlet": "Catholic Review",
+          "lean": "Center",
+          "title": "US and Cuban bishops urge dialogue and diplomacy following US strike on Cuba",
+          "url": "https://catholicreview.org/us-and-cuban-bishops-urge-dialogue-and-diplomacy-following-us-strike-on-cuba/"
+        }
+      ]
+    }
+  ]
+}

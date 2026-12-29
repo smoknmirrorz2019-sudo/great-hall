@@ -35,7 +35,9 @@ import {
   Sparkles, // For AI features
   ArrowLeft,
   KeyRound
+  ,CloudFog
 } from 'lucide-react';
+import PalorTricks from './PalorTricks.jsx';
 
 // Local date helpers (the original used UTC, which shifts dates by a day in some time zones)
 const pad2 = (n) => String(n).padStart(2, '0');
@@ -45,7 +47,12 @@ const localDateTimeString = (d) => `${localDateString(d)}T${pad2(d.getHours())}:
 // Main App Component
 const App = () => {
   // State for active navigation section
-  const [activeSection, setActiveSection] = useState('forms');
+  // Palor Tricks n Smoke Screens is the front desk; a #hash (e.g. #forms) opens another section directly.
+  const NEWSROOM_SECTIONS = ['palor-tricks', 'forms', 'calendar', 'media-library', 'assignments', 'settings'];
+  const [activeSection, setActiveSection] = useState(() => {
+    const h = (typeof window !== 'undefined' ? window.location.hash : '').replace('#', '');
+    return NEWSROOM_SECTIONS.includes(h) ? h : 'palor-tricks';
+  });
   // State for dark mode
   const [isDarkMode, setIsDarkMode] = useState(false);
 
@@ -1909,6 +1916,7 @@ const App = () => {
   );
 
   const renderContent = () => {
+    if (activeSection === 'palor-tricks') return <PalorTricks />;
     // Check if Firebase is loading or authentication is not ready
     if (loadingFirebase) {
       return (
@@ -1927,6 +1935,8 @@ const App = () => {
 
 
     switch (activeSection) {
+      case 'palor-tricks':
+        return <PalorTricks />;
       case 'forms':
         return (
           <div className="p-6">
@@ -2635,30 +2645,35 @@ const App = () => {
             <p className="text-xs font-bold tracking-widest text-orange-600 dark:text-orange-400">WDNR 66.6 FM &middot; DIRTTT NAP RADIO</p>
           </div>
         </div>
-        <ul className="space-y-2">
-          {[{ name: 'Forms', icon: Files, key: 'forms' },
+        <ul className="flex lg:flex-col gap-2 overflow-x-auto lg:overflow-visible pb-2 lg:pb-0 -mx-1 px-1">
+          {[{ name: 'Palor Tricks n Smoke Screens', icon: CloudFog, key: 'palor-tricks', featured: true },
+            { name: 'Forms', icon: Files, key: 'forms' },
             { name: 'Calendar', icon: Calendar, key: 'calendar' },
             { name: 'Media Library', icon: Image, key: 'media-library' },
             { name: 'Assignments', icon: ClipboardList, key: 'assignments' },
             { name: 'Settings', icon: Settings, key: 'settings' },
           ].map((item) => (
-            <li key={item.key}>
+            <li key={item.key} className="shrink-0 lg:shrink">
               <button
-                onClick={() => setActiveSection(item.key)}
-                className={`flex items-center w-full p-3 rounded-lg text-lg font-medium transition-colors duration-200
-                  ${activeSection === item.key
+                onClick={() => { setActiveSection(item.key); try { history.replaceState(null, '', '#' + item.key); } catch (e) { /* ignore */ } }}
+                className={`flex items-center w-full p-3 rounded-lg text-lg font-medium transition-colors duration-200 whitespace-nowrap lg:whitespace-normal text-left
+                  ${item.featured
+                    ? (activeSection === item.key
+                      ? 'bg-gradient-to-r from-orange-500 to-yellow-400 text-white font-extrabold shadow-md'
+                      : 'bg-orange-50 dark:bg-gray-700 text-orange-700 dark:text-orange-300 font-bold border-2 border-orange-300 hover:bg-orange-100')
+                    : activeSection === item.key
                     ? 'bg-blue-100 dark:bg-blue-700 text-blue-700 dark:text-white shadow-inner'
                     : 'text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700'
                   }`}
               >
-                <item.icon className="mr-3" size={20} />
-                {item.name}
+                <item.icon className="mr-3 shrink-0" size={20} />
+                {item.featured ? <span>{item.name}<sup className="text-xs">™</sup></span> : item.name}
               </button>
             </li>
           ))}
         </ul>
         {/* Dark/Light Mode Toggle in sidebar */}
-        <div className="mt-8 pt-4 border-t border-gray-200 dark:border-gray-700">
+        <div className="hidden lg:block mt-8 pt-4 border-t border-gray-200 dark:border-gray-700">
           <button
             onClick={toggleDarkMode}
             className="flex items-center w-full p-3 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
