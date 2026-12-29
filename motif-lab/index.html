@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f8fb" />
+  <meta name="color-scheme" content="light" />
+  <title>Motif Lab · R.A.R.E. by DZYN</title>
+  <meta name="description" content="Motif Lab by R.A.R.E. by DZYN, a SmoknMirrorz A.C.T. studio: 300 parametric apparel motifs, 12 repeat modes, and photoreal fabric previews. Export SVG, PNG and photoreal PNG." />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand-mark" src="assets/icon.svg" alt="" width="40" height="40" />
+      <div class="brand-text">
+        <h1>Motif Lab</h1>
+        <p class="tagline">R.A.R.E. by DZYN · SmoknMirrorz A.C.T.</p>
+      </div>
+    </div>
+    <div class="mode-switch" role="tablist" aria-label="View mode">
+      <button class="seg is-active" role="tab" aria-selected="true" data-mode="design" data-testid="button-mode-design">Design</button>
+      <button class="seg" role="tab" aria-selected="false" data-mode="photo" data-testid="button-mode-photo">Photoreal</button>
+    </div>
+    <div class="topbar-actions">
+      <button class="btn btn-icon" id="btn-undo" aria-label="Undo" title="Undo (Ctrl/⌘ Z)" data-testid="button-undo"><svg viewBox="0 0 24 24"><path d="M9 7H4V2M4 7a9 9 0 1 1-1 7" /></svg></button>
+      <button class="btn btn-icon" id="btn-redo" aria-label="Redo" title="Redo (Shift Ctrl/⌘ Z)" data-testid="button-redo"><svg viewBox="0 0 24 24"><path d="M15 7h5V2M20 7a9 9 0 1 0 1 7" /></svg></button>
+      <button class="btn desk-only" id="btn-files" data-testid="button-files">Designs</button>
+      <button class="btn desk-only" id="btn-help" aria-label="Keyboard shortcuts" data-testid="button-help">Shortcuts</button>
+      <div class="menu-wrap">
+        <button class="btn btn-gold" id="btn-export" aria-haspopup="true" aria-expanded="false" data-testid="button-export">Export</button>
+        <div class="menu" id="menu-export" role="menu" hidden>
+          <button role="menuitem" id="btn-export-svg" data-testid="button-export-svg">SVG (vector, print-ready)</button>
+          <button role="menuitem" id="btn-export-png" data-testid="button-export-png">PNG flat (2400 px)</button>
+          <button role="menuitem" id="btn-export-photo" data-testid="button-export-photo">Photoreal PNG (2K)</button>
+          <button role="menuitem" id="btn-export-json" data-testid="button-export-json">Design file (.json)</button>
+          <button role="menuitem" class="mob-only" id="btn-files-m">Saved designs…</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="studio" id="studio">
+    <section class="stage" aria-label="Artboard">
+      <div class="stage-frame" id="stage-frame">
+        <svg id="artboard" viewBox="0 0 800 800" role="img" aria-label="Motif design artboard" data-testid="svg-artboard" xmlns="http://www.w3.org/2000/svg">
+          <defs id="ab-defs"></defs>
+          <rect id="ab-bg" x="0" y="0" width="800" height="800" />
+          <g id="g-garment"></g>
+          <g id="g-layers"></g>
+          <g id="g-print"></g>
+        </svg>
+        <div id="pr-view" class="pr-view" hidden data-testid="photoreal-view">
+          <div class="pr-status" id="pr-status" role="status">Preparing photoreal preview…</div>
+        </div>
+      </div>
+      <div class="stage-bar">
+        <span class="chip" id="chip-motif" data-testid="text-current-motif">—</span>
+        <button class="btn btn-soft" id="btn-family-random" data-testid="button-randomize-family" title="Randomize from family (R)">Randomize from family</button>
+        <button class="btn btn-soft" id="btn-randomize" data-testid="button-randomize" title="Randomize all layers (Shift R)">Shuffle all</button>
+      </div>
+    </section>
+
+    <div class="sheet" id="sheet" data-tab="library" data-state="half">
+      <button class="sheet-handle" id="sheet-handle" aria-label="Resize panel"><span></span></button>
+
+      <aside class="col col-left" aria-label="Motif library">
+        <section class="sec" data-tab="library" id="sec-library">
+          <div class="sec-head">
+            <h2>Motif library</h2>
+            <span class="count" id="lib-count" data-testid="text-motif-count">300 motifs</span>
+          </div>
+          <div class="lib-tools">
+            <input type="search" id="lib-search" placeholder="Search 300 motifs" aria-label="Search motifs" autocomplete="off" data-testid="input-search" />
+            <div class="lib-filter">
+              <select id="lib-family" aria-label="Filter by family" data-testid="select-family"></select>
+              <button class="btn btn-soft" id="lib-fav" aria-pressed="false" data-testid="button-favorites-filter">★ Favorites</button>
+            </div>
+          </div>
+          <ul class="lib-grid" id="lib-grid" role="list" data-testid="list-motifs"></ul>
+        </section>
+      </aside>
+
+      <aside class="col col-right" aria-label="Design controls">
+        <section class="sec" data-tab="layers" id="sec-layers">
+          <div class="sec-head">
+            <h2>Layers</h2>
+            <div class="row-actions">
+              <button class="btn btn-soft" id="btn-add" data-testid="button-add-layer">+ Layer</button>
+            </div>
+          </div>
+          <ul class="layer-list" id="layer-list" role="list"></ul>
+          <div class="layer-ops">
+            <button class="btn btn-icon" id="btn-up" aria-label="Move layer up" data-testid="button-layer-up">↑</button>
+            <button class="btn btn-icon" id="btn-down" aria-label="Move layer down" data-testid="button-layer-down">↓</button>
+            <button class="btn btn-icon" id="btn-dup" aria-label="Duplicate layer" data-testid="button-layer-duplicate"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg></button>
+            <button class="btn btn-icon btn-danger" id="btn-del" aria-label="Delete layer" data-testid="button-layer-delete">✕</button>
+          </div>
+          <div class="presets">
+            <h3>Starter compositions</h3>
+            <div class="preset-grid" id="preset-grid"></div>
+          </div>
+        </section>
+
+        <section class="sec" data-tab="controls" id="sec-controls">
+          <div class="sec-head"><h2 id="params-title">Layer</h2></div>
+          <div class="params-body" id="params-body"></div>
+        </section>
+
+        <section class="sec" data-tab="style" id="sec-style">
+          <div class="sec-head"><h2>Colorways</h2></div>
+          <div class="colorways" id="colorways"></div>
+          <div class="sec-head"><h2>Canvas</h2></div>
+          <div class="canvas-ctrls">
+            <label class="ctrl"><span class="ctrl-label">Garment flat</span>
+              <select id="sel-garment" data-testid="select-garment">
+                <option value="none">Flat canvas</option><option value="tee">T-shirt</option><option value="crew">Crewneck</option><option value="bomber">Bomber</option>
+              </select></label>
+            <label class="ctrl color-ctrl"><span class="ctrl-label">Fabric color</span><input type="color" id="inp-garment-color" data-testid="input-garment-color" /></label>
+            <label class="ctrl color-ctrl"><span class="ctrl-label">Canvas color</span><input type="color" id="inp-bg" data-testid="input-bg" /></label>
+            <label class="tool-check"><input type="checkbox" id="chk-print" data-testid="input-print-area" /><span>Show print area</span></label>
+          </div>
+        </section>
+
+        <section class="sec" data-tab="render" id="sec-render">
+          <div class="sec-head"><h2>Photoreal render</h2></div>
+          <p class="hint" id="render-hint">Switch to <b>Photoreal</b> to see your motif on real materials. Drag to orbit, pinch or scroll to zoom.</p>
+          <div class="render-ctrls" id="render-ctrls"></div>
+          <button class="btn btn-gold wide" id="btn-export-photo2" data-testid="button-export-photo-panel">Export photoreal PNG (2K)</button>
+        </section>
+      </aside>
+
+      <nav class="tabbar" aria-label="Panels" role="tablist">
+        <button class="tab is-active" data-tab="library" data-testid="button-tab-library"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Library</button>
+        <button class="tab" data-tab="layers" data-testid="button-tab-layers"><svg viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5-10-5zM2 13l10 5 10-5M2 17.5l10 5 10-5"/></svg>Layers</button>
+        <button class="tab" data-tab="controls" data-testid="button-tab-controls"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Controls</button>
+        <button class="tab" data-tab="style" data-testid="button-tab-style"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1.6"/><circle cx="12" cy="7" r="1.6"/><circle cx="16" cy="10" r="1.6"/></svg>Style</button>
+        <button class="tab" data-tab="render" data-testid="button-tab-render"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z"/><path d="M5 9c4 2 10 2 14 0"/></svg>Render</button>
+      </nav>
+    </div>
+  </main>
+
+  <dialog id="dlg-files" class="dlg" aria-labelledby="dlg-files-title">
+    <form method="dialog" class="dlg-body">
+      <h2 id="dlg-files-title">Saved designs</h2>
+      <div class="save-row">
+        <input type="text" id="save-name" placeholder="Design name" aria-label="Design name" data-testid="input-save-name" />
+        <button type="button" class="btn btn-gold" id="btn-save" data-testid="button-save">Save</button>
+      </div>
+      <ul class="saved-list" id="saved-list" data-testid="list-saved"></ul>
+      <div class="dlg-actions">
+        <label class="btn btn-soft file-btn">Import .json<input type="file" id="inp-import" accept="application/json,.json" data-testid="input-import" /></label>
+        <button class="btn" value="close">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="dlg-help" class="dlg" aria-labelledby="dlg-help-title">
+    <form method="dialog" class="dlg-body">
+      <h2 id="dlg-help-title">Keyboard shortcuts</h2>
+      <dl class="keys">
+        <dt>⌘/Ctrl Z</dt><dd>Undo</dd><dt>⇧ ⌘/Ctrl Z · Ctrl Y</dt><dd>Redo</dd>
+        <dt>R</dt><dd>Randomize from family</dd><dt>⇧ R</dt><dd>Shuffle all layers</dd>
+        <dt>[ and ]</dt><dd>Previous / next motif in family</dd><dt>N</dt><dd>New layer with this motif</dd>
+        <dt>D</dt><dd>Duplicate layer</dd><dt>Delete</dt><dd>Delete layer</dd><dt>H</dt><dd>Hide / show layer</dd>
+        <dt>Arrows</dt><dd>Nudge layer (⇧ for bigger steps)</dd><dt>F</dt><dd>Favorite current motif</dd>
+        <dt>/</dt><dd>Search motifs</dd><dt>P</dt><dd>Toggle photoreal</dd>
+        <dt>⌘/Ctrl S</dt><dd>Save design</dd><dt>⌘/Ctrl E</dt><dd>Export PNG</dd><dt>?</dt><dd>This list</dd>
+      </dl>
+      <div class="dlg-actions"><button class="btn" value="close">Close</button></div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
