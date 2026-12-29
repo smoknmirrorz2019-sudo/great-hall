@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f1e1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="description" content="Atlas Occult: Sextants and Compasses. A location-based explorer’s game on real public places, by SmoknMirrorz A.C.T.">
+  <meta property="og:title" content="Atlas Occult: Sextants and Compasses">
+  <meta property="og:description" content="Walk real places. Read the needle. Weigh the evidence. Open the vault.">
+  <meta property="og:image" content="./img/hero.jpg">
+  <title>Atlas Occult: Sextants and Compasses</title>
+  <link rel="icon" href="./img/icon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/index-DBDI9RLA.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BdT9j2e0.css">
+</head>
+<body>
+  <main id="title" class="title-screen">
+    <picture class="title-hero">
+      <source srcset="./img/hero.webp" type="image/webp">
+      <img src="./img/hero.jpg" alt="A brass sextant and compass resting on a light antique map">
+    </picture>
+    <div class="title-card">
+      <p class="house">SmoknMirrorz A.C.T. presents</p>
+      <h1>Atlas Occult</h1>
+      <p class="subtitle">Sextants and Compasses</p>
+      <p class="tagline">Walk real places. Read the needle. Weigh the evidence. Open the vault.</p>
+      <div class="title-actions">
+        <button class="btn big" id="btn-continue" hidden>Continue your atlas</button>
+        <button class="btn big" id="btn-field">Explore where I am</button>
+        <button class="btn big ghost" id="btn-armchair">Armchair Mode: Downtown Milwaukee</button>
+        <div class="row center">
+          <button class="btn ghost small" id="btn-how">How to play &amp; safety</button>
+          <button class="btn ghost small" id="btn-import">Import a save code</button>
+        </div>
+      </div>
+      <p class="fine">Free maps from OpenStreetMap and OpenFreeMap. All orders, rites and stories are fictional.</p>
+    </div>
+    <section class="quest-strip" aria-label="The eight quests"></section>
+  </main>
+
+  <div id="game" hidden>
+    <div id="map" aria-label="Atlas map"></div>
+    <header class="hud-top">
+      <button class="hud-brand" id="btn-menu" aria-label="Menu">☰ <span>Atlas Occult</span></button>
+      <span class="chip mode-chip" id="mode-chip">…</span>
+      <button class="btn small hud-btn" id="btn-layers" aria-label="Map layers">❖ Layers</button>
+    </header>
+    <div class="status-line" id="status-line" hidden></div>
+    <div class="here-card" id="here-card" hidden></div>
+    <nav class="dock" aria-label="Instruments">
+      <button class="compass-widget" id="compass-widget" aria-label="Compass: points to the nearest undiscovered site">
+        <span class="cw-dial"></span><span class="cw-label">…</span>
+      </button>
+      <div class="dock-btns">
+        <button class="btn dock-btn" id="btn-quests">✦ Quests</button>
+        <button class="btn dock-btn" id="btn-sextant">◬ Sextant</button>
+        <button class="btn dock-btn" id="btn-atlas">❦ Atlas</button>
+      </div>
+    </nav>
+  </div>
+
+  <section id="sheet" class="sheet" aria-hidden="true" role="dialog" aria-labelledby="sheet-title">
+    <div class="sheet-head">
+      <button class="icon-btn" id="sheet-back" aria-label="Back" hidden>‹</button>
+      <h2 id="sheet-title">…</h2>
+      <button class="icon-btn" id="sheet-close" aria-label="Close">×</button>
+    </div>
+    <div id="sheet-body" class="sheet-body"></div>
+  </section>
+  <div id="modal" class="modal" hidden><div id="modal-inner" class="modal-inner" role="dialog"></div></div>
+  <div id="toast" class="toast" aria-live="polite"></div>
+</body>
+</html>
