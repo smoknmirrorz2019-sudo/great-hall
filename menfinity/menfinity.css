@@ -87,7 +87,7 @@ a { color: inherit; }
 .hero-status strong { display: block; font: 700 12px/1.4 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: #fff; margin-bottom: 5px; }
 .hero-status span { display: block; font-size: 14px; line-height: 1.55; color: var(--bone-dim); }
 /* flagship note - near the Grand Entrance */
-.hero-flagship { display: flex; align-items: flex-start; gap: 14px; max-width: 580px; margin: clamp(14px, 1.8vw, 18px) 0 0; padding: 16px 18px; border: 1px solid var(--line-strong); border-top: 2px solid var(--red); border-radius: 3px; background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .015)); }
+.hero-flagship { display: flex; align-items: flex-start; gap: 14px; max-width: 580px; margin: clamp(18px, 2.2vw, 26px) 0 0; padding: 16px 18px; border: 1px solid var(--line-strong); border-top: 2px solid var(--red); border-radius: 3px; background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .015)); }
 .flagship-gem { flex: 0 0 auto; width: 10px; height: 10px; margin-top: 6px; background: var(--red); transform: rotate(45deg); box-shadow: 0 0 16px rgba(216, 32, 46, .85); }
 .hero-flagship .flagship-kicker { margin: 0 0 6px; font: 700 10.5px/1.4 var(--sans); letter-spacing: .26em; text-transform: uppercase; color: var(--red-hot); }
 .hero-flagship .flagship-title { margin: 0 0 8px; font-family: var(--serif); font-weight: 500; font-size: clamp(1.15rem, 1.7vw, 1.45rem); line-height: 1.18; color: var(--bone); letter-spacing: .015em; }
