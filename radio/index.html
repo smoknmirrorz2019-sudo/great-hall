@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#fbf6ea">
+<meta name="description" content="DIRTTT NAP RADIO, WDNR 66.6 FM. Broadcasts from the underground archive. A SmoknMirrorz A.C.T. station.">
+<title>DIRTTT NAP RADIO · WDNR 66.6 FM</title>
+<style>
+:root{
+  --paper:#fffdf7; --cream:#fbf6ea; --cream-2:#f4ecd8;
+  --silver:#e3e7eb; --silver-2:#c9d0d7; --silver-3:#9aa4ae;
+  --blue:#d8ecf8; --blue-2:#b9dcf2; --blue-ink:#235a7d;
+  --green:#dcefdc; --green-2:#b9dfbd; --green-ink:#2c6a3f;
+  --gold:#d4a73a; --gold-2:#f0d27a; --gold-ink:#7a5a0c;
+  --yellow:#fbe99a; --rec:#c83a2e;
+  --ink:#2a2620; --ink-2:#5a5247; --line:#e4dac4;
+  --radius:18px; --shadow:0 1px 0 #fff inset,0 10px 30px rgba(90,70,30,.10),0 2px 6px rgba(90,70,30,.06);
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Courier New",monospace;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --header-h:68px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px);-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue-ink);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--paper);padding:12px 16px;border-radius:10px;z-index:200;text-decoration:none}
+.skip:focus{top:12px}
+.shell{width:min(1180px,100% - 40px);margin-inline:auto}
+.label{font-family:var(--mono);font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
+.title{font-family:var(--serif);font-weight:700;font-size:clamp(34px,5.4vw,60px);line-height:1.04;letter-spacing:-.01em;margin-top:8px}
+.lede{color:var(--ink-2);max-width:60ch}
+section{padding:clamp(64px,9vw,110px) 0}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+
+/* Buttons and links */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;border-radius:999px;border:2px solid var(--ink);background:var(--paper);font-family:var(--mono);font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease,box-shadow .15s ease}
+.btn:hover{background:var(--yellow);transform:translateY(-1px)}
+.btn.primary{background:var(--gold-2);border-color:var(--gold-ink);color:#3d2c04;box-shadow:0 4px 0 var(--gold-ink)}
+.btn.primary:hover{background:var(--yellow)}
+.btn.primary:active{transform:translateY(3px);box-shadow:0 1px 0 var(--gold-ink)}
+.text-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-family:var(--mono);font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.text-link:hover{color:var(--gold-ink)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(251,246,234,.86);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.header-inner{height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px;min-width:0}
+.brand-mark{flex:none;width:42px;height:28px;border-radius:5px;background:var(--silver);border:2px solid var(--ink);position:relative}
+.brand-mark::before,.brand-mark::after{content:"";position:absolute;top:7px;width:10px;height:10px;border-radius:50%;border:2px solid var(--ink);background:var(--paper)}
+.brand-mark::before{left:6px}.brand-mark::after{right:6px}
+.brand-text{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.brand-text strong{font-family:var(--serif);font-size:20px;letter-spacing:.02em;white-space:nowrap}
+.brand-text span{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--gold-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.header-nav{display:flex;align-items:center;gap:6px}
+.header-nav a.nav{display:none;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-family:var(--mono);font-size:14px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+.header-nav a.nav:hover,.header-nav a.nav[aria-current="true"]{background:var(--blue)}
+#menuBtn{min-height:44px;min-width:104px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--gold-2);font-family:var(--mono);font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+#menuBtn:hover{background:var(--yellow)}
+@media (min-width:980px){.header-nav a.nav{display:inline-flex}}
+
+/* Hero */
+.hero{padding:clamp(36px,6vw,80px) 0 clamp(56px,8vw,100px);background:radial-gradient(1200px 500px at 85% 0%,var(--blue) 0%,transparent 60%),radial-gradient(800px 400px at 0% 100%,#fff3cf 0%,transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(56px,9.5vw,124px);line-height:.9;letter-spacing:-.02em;margin:14px 0 22px;color:var(--ink)}
+.hero h1 .gold{color:var(--gold-ink);text-shadow:3px 3px 0 var(--gold-2)}
+.hero-copy{font-size:clamp(19px,1.6vw,21px);color:var(--ink-2);max-width:34ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-visual{position:relative}
+.hero-photo{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid var(--paper);aspect-ratio:4/3}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:55% 60%}
+.dial{position:absolute;left:-18px;bottom:-26px;width:min(250px,62%);background:linear-gradient(160deg,#fbfcfd,var(--silver) 70%);border:2px solid var(--silver-3);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow)}
+.dial .label{font-size:13px}
+.freq{font-family:var(--serif);font-weight:800;font-size:46px;line-height:1;margin:4px 0 2px}
+.freq small{font-family:var(--mono);font-size:16px;font-weight:700;letter-spacing:.1em;margin-left:6px;color:var(--ink-2)}
+.meter{display:flex;align-items:flex-end;gap:5px;height:34px;margin:10px 0}
+.meter i{flex:1;border-radius:3px;background:linear-gradient(to top,var(--green-ink),#69b27b 60%,var(--gold) 100%);transform-origin:bottom;animation:meter 1s ease-in-out infinite alternate}
+.meter i:nth-child(1){height:40%;animation-delay:.1s}.meter i:nth-child(2){height:85%;animation-delay:.45s}.meter i:nth-child(3){height:60%;animation-delay:.2s}.meter i:nth-child(4){height:100%;animation-delay:.6s}.meter i:nth-child(5){height:50%;animation-delay:.3s}.meter i:nth-child(6){height:72%;animation-delay:.5s}
+@keyframes meter{to{transform:scaleY(.4);opacity:.7}}
+.signal{font-family:var(--mono);font-size:14px;letter-spacing:.06em;color:var(--green-ink);font-weight:700;line-height:1.35}
+
+/* Player */
+.listen{background:linear-gradient(180deg,var(--paper),var(--cream));border-block:1px solid var(--line)}
+.listen-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(20px,3vw,36px);align-items:stretch}
+.deck{background:linear-gradient(170deg,#fdfdfe 0%,var(--silver) 55%,#d5dbe1 100%);border:2px solid var(--silver-3);border-radius:24px;padding:clamp(18px,3vw,30px);box-shadow:var(--shadow)}
+.deck-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.badge{display:inline-flex;align-items:center;gap:10px;min-height:36px;padding:6px 14px;border-radius:999px;font-family:var(--mono);font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--yellow);border:2px solid var(--gold-ink);color:#4a3606}
+.badge .dot{width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.badge[data-state="live"]{background:#fde3df;border-color:var(--rec);color:#7a1d15}
+.badge[data-state="live"] .dot{background:var(--rec);animation:blink 1.2s infinite}
+.badge[data-state="connecting"] .dot{animation:blink .6s infinite}
+.badge[data-state="paused"]{background:var(--blue);border-color:var(--blue-ink);color:var(--blue-ink)}
+.badge[data-state="paused"] .dot{background:var(--blue-ink)}
+.badge[data-state="error"]{background:#fde3df;border-color:var(--rec);color:#7a1d15}
+.badge[data-state="error"] .dot{background:var(--rec)}
+@keyframes blink{50%{opacity:.25}}
+.deck-freq{font-family:var(--mono);font-size:14px;letter-spacing:.12em;color:var(--ink-2)}
+.window{background:linear-gradient(180deg,#5b6670,#3c454d);border-radius:16px;padding:14px;border:2px solid #2f363c;box-shadow:inset 0 3px 10px rgba(0,0,0,.35)}
+.cassette{background:linear-gradient(180deg,var(--blue-2),var(--blue));border-radius:12px;padding:12px 14px 14px;position:relative}
+.cassette-label{background:var(--paper);border-radius:8px;padding:12px 14px;border:1px solid var(--line)}
+.cassette-label .label{font-size:13px;color:var(--blue-ink)}
+#nowPlaying{font-family:var(--serif);font-size:clamp(21px,2.4vw,28px);line-height:1.2;margin-top:4px}
+.reels{display:flex;justify-content:space-between;align-items:center;margin:14px auto 0;max-width:300px;background:rgba(255,255,255,.55);border-radius:999px;padding:8px 18px}
+.reel{width:54px;height:54px;border-radius:50%;background:repeating-conic-gradient(var(--ink) 0 18deg,var(--paper) 18deg 60deg);border:5px solid var(--paper);box-shadow:0 0 0 2px var(--ink)}
+.reel-gap{flex:1;height:22px;margin:0 12px;border-radius:6px;background:linear-gradient(90deg,#7a5a3a,#a87e52,#7a5a3a)}
+.deck.is-playing .reel{animation:spin 2.4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.controls{display:flex;align-items:center;gap:16px;margin-top:20px;flex-wrap:wrap}
+.key{width:64px;height:64px;border-radius:16px;border:2px solid var(--ink);background:linear-gradient(180deg,#fff,var(--silver));box-shadow:0 4px 0 var(--silver-3);cursor:pointer;display:grid;place-items:center;flex:none}
+.key:hover{background:linear-gradient(180deg,#fff,var(--yellow))}
+.key:active{transform:translateY(3px);box-shadow:0 1px 0 var(--silver-3)}
+.key svg{width:28px;height:28px}
+svg[hidden]{display:none!important}
+.key.small{width:52px;height:52px;border-radius:14px}
+.key.small svg{width:24px;height:24px}
+.vol{display:flex;align-items:center;gap:10px;flex:1;min-width:180px}
+.vol label{font-family:var(--mono);font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+input[type=range]{flex:1;accent-color:var(--gold-ink);height:44px;min-width:100px;cursor:pointer}
+.player-msg{margin-top:16px;font-size:17px;color:var(--ink-2);min-height:1.6em}
+.player-msg strong{color:var(--ink)}
+.studio-card{border-radius:24px;overflow:hidden;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column}
+.studio-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.studio-card div{padding:20px 22px 24px}
+.studio-card p{color:var(--ink-2);font-size:17px;margin-top:6px}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature{overflow:hidden;display:flex;flex-direction:column}
+.feature img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.feature-body{padding:clamp(20px,3vw,32px)}
+.feature h3{font-family:var(--serif);font-size:clamp(28px,3.4vw,42px);line-height:1.08;margin:10px 0 14px}
+.feature p{color:var(--ink-2);max-width:62ch}
+.news-stack{display:grid;gap:20px;align-content:start}
+.news-card{padding:22px 22px 18px;display:flex;flex-direction:column;gap:10px;transition:transform .15s ease,border-color .15s ease}
+.news-card:hover{transform:translateY(-2px);border-color:var(--gold)}
+.news-card h3{font-family:var(--serif);font-size:24px;line-height:1.2}
+.news-card.desk{background:linear-gradient(160deg,var(--blue),var(--paper))}
+.news-card.desk p{color:var(--ink-2);font-size:17px}
+.code{font-family:var(--mono);font-size:14px;letter-spacing:.1em;color:var(--gold-ink);text-transform:uppercase}
+
+/* Archive */
+.archive{background:linear-gradient(180deg,var(--cream),var(--paper))}
+.shelf-banner{border-radius:24px;overflow:hidden;border:6px solid var(--paper);box-shadow:var(--shadow);margin-bottom:30px;aspect-ratio:21/7}
+.shelf-banner img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.archive-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tape-card{--tc:var(--blue);--tc2:var(--blue-2);--tk:var(--blue-ink);text-align:left;border:2px solid var(--tk);border-radius:16px;background:linear-gradient(170deg,var(--tc),var(--tc2));padding:16px;display:flex;flex-direction:column;min-height:250px;cursor:pointer;box-shadow:0 4px 0 var(--tk);transition:transform .15s ease,box-shadow .15s ease}
+.tape-card:hover{transform:translateY(-3px);box-shadow:0 7px 0 var(--tk)}
+.tape-card:active{transform:translateY(2px);box-shadow:0 2px 0 var(--tk)}
+.tape-card:nth-child(2){--tc:#fde9c9;--tc2:var(--gold-2);--tk:var(--gold-ink)}
+.tape-card:nth-child(3){--tc:var(--green);--tc2:var(--green-2);--tk:var(--green-ink)}
+.tape-card:nth-child(4){--tc:#f2f4f6;--tc2:var(--silver-2);--tk:#4a5560}
+.tape-card .code{color:var(--tk)}
+.tape-win{height:58px;background:var(--paper);border-radius:10px;margin:12px 0 16px;border:2px solid var(--tk);display:flex;align-items:center;justify-content:space-between;padding:0 18px}
+.tape-win i{width:28px;height:28px;border-radius:50%;background:repeating-conic-gradient(var(--tk) 0 20deg,var(--paper) 20deg 60deg);border:3px solid var(--paper);box-shadow:0 0 0 2px var(--tk)}
+.tape-card h3{font-family:var(--serif);font-size:24px;line-height:1.1;margin-top:auto}
+.tape-card .kind{font-family:var(--mono);font-size:14px;letter-spacing:.08em;margin-top:8px;color:var(--ink-2)}
+.tape-card .open{font-family:var(--mono);font-size:14px;font-weight:700;letter-spacing:.08em;margin-top:12px;color:var(--tk)}
+
+/* Closing band + footer */
+.band{position:relative;overflow:hidden;padding:0}
+.band picture img{width:100%;height:clamp(220px,32vw,360px);object-fit:cover}
+.band-inner{position:absolute;inset:auto 0 0 0;padding:28px 0;background:linear-gradient(0deg,rgba(255,253,247,.97) 45%,rgba(255,253,247,0))}
+.band-inner .shell{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.band-inner p{font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:700}
+footer{background:var(--cream-2);color:var(--ink);border-top:1px solid var(--line);padding:30px 0 calc(34px + env(safe-area-inset-bottom))}
+.footer-inner{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font-family:var(--mono);font-size:14px;letter-spacing:.08em}
+.footer-inner a{min-height:44px;display:inline-flex;align-items:center}
+
+/* Deck menu overlay */
+.overlay{position:fixed;inset:0;z-index:100;background:rgba(232,238,243,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s linear .25s;overflow-y:auto}
+.overlay.open{opacity:1;visibility:visible;transition:opacity .25s ease}
+.menu-deck{width:min(980px,100%);max-height:100%;overflow:auto;background:linear-gradient(165deg,#fffef9,var(--cream) 50%,var(--silver) 100%);border:2px solid var(--silver-3);border-radius:28px;padding:clamp(20px,3.5vw,36px);box-shadow:0 30px 80px rgba(60,70,80,.25);transform:translateY(40px) scale(.98);transition:transform .35s cubic-bezier(.2,1.3,.4,1)}
+.overlay.open .menu-deck{transform:none}
+.menu-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+.menu-top h2{font-family:var(--mono);font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--rec);display:flex;align-items:center;gap:10px}
+.menu-top h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--rec)}
+#closeBtn{white-space:nowrap;flex:none;min-height:48px;min-width:48px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--paper);font-family:var(--mono);font-size:14px;font-weight:700;letter-spacing:.12em;cursor:pointer}
+#closeBtn:hover{background:var(--yellow)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.slot{--tc:var(--blue);--tk:var(--blue-ink);display:flex;flex-direction:column;justify-content:flex-end;min-height:160px;padding:16px;border-radius:14px;background:var(--tc);border:2px solid var(--tk);box-shadow:0 5px 0 var(--tk);text-decoration:none;position:relative;transition:transform .15s ease,box-shadow .15s ease;opacity:0;transform:translateY(18px)}
+.overlay.open .slot{opacity:1;transform:none;transition:opacity .3s ease,transform .4s cubic-bezier(.2,1.4,.4,1)}
+.overlay.open .slot:nth-child(2){transition-delay:.05s}.overlay.open .slot:nth-child(3){transition-delay:.1s}.overlay.open .slot:nth-child(4){transition-delay:.15s}
+.slot:hover{transform:translateY(-3px)!important;box-shadow:0 8px 0 var(--tk)}
+.slot:nth-child(2){--tc:var(--gold-2);--tk:var(--gold-ink)}.slot:nth-child(3){--tc:var(--green-2);--tk:var(--green-ink)}.slot:nth-child(4){--tc:var(--silver);--tk:#4a5560}
+.slot::before{content:"";position:absolute;top:16px;left:14%;right:14%;height:44px;border-radius:8px;background:var(--paper);border:2px solid var(--tk)}
+.slot::after{content:"";position:absolute;top:27px;left:calc(14% + 14px);right:calc(14% + 14px);height:22px;background:radial-gradient(circle at 11px 11px,var(--tk) 0 7px,transparent 8px) left/22px 22px no-repeat,radial-gradient(circle at 11px 11px,var(--tk) 0 7px,transparent 8px) right/22px 22px no-repeat}
+.slot span{font-family:var(--serif);font-size:22px;font-weight:700;line-height:1.1;margin-top:64px}
+.slot small{font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--tk);text-transform:uppercase;margin-top:4px}
+.menu-foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px}
+.menu-foot .keys{display:flex;gap:10px}.menu-foot .keys i{width:20px;height:20px;border-radius:5px;background:var(--silver-2);border:2px solid var(--silver-3)}
+
+/* Archive drawer */
+.drawer-back{position:fixed;inset:0;z-index:110;background:rgba(232,238,243,.65);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s linear .25s}
+.drawer-back.open{opacity:1;visibility:visible;transition:opacity .25s ease}
+.drawer{position:fixed;z-index:111;right:0;top:0;bottom:0;width:min(460px,100%);background:var(--paper);border-left:2px solid var(--silver-3);box-shadow:-20px 0 60px rgba(60,70,80,.2);padding:calc(20px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom));overflow-y:auto;transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.9,.3,1);visibility:hidden}
+.drawer.open{transform:none;visibility:visible}
+.drawer-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.drawer .tape-card{cursor:default;min-height:200px;margin:20px 0;box-shadow:0 4px 0 var(--tk)}
+.drawer .tape-card:hover{transform:none}
+.drawer h2{font-family:var(--serif);font-size:32px;line-height:1.1}
+.drawer .soon{margin-top:18px;padding:16px 18px;border-radius:14px;background:var(--yellow);border:2px solid var(--gold-ink);font-size:17px}
+.drawer .soon strong{font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;display:block;font-size:14px;color:var(--gold-ink)}
+.drawer-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero-grid,.listen-grid,.news-grid{grid-template-columns:1fr}
+  .hero-visual{margin-bottom:26px}
+  .archive-grid,.slots{grid-template-columns:repeat(2,1fr)}
+  .shelf-banner{aspect-ratio:16/8}
+  .band-inner{position:static;background:var(--paper);padding:24px 0}
+}
+@media (max-width:480px){
+  :root{--header-h:62px}
+  .shell{width:min(1180px,100% - 32px)}
+  .brand-text strong{font-size:17px}
+  .brand-text span{font-size:12px}
+  .hide-sm{display:none}
+  .brand-mark{width:34px;height:24px}.brand-mark::before,.brand-mark::after{top:5px;width:9px;height:9px}.brand-mark::before{left:4px}.brand-mark::after{right:4px}
+  #menuBtn{min-width:88px;padding:0 14px}
+  .hero h1{font-size:clamp(52px,17vw,72px)}
+  .dial{left:10px;bottom:-30px;width:min(230px,70%);padding:12px 14px}
+  .freq{font-size:38px}
+  .archive-grid{gap:12px}
+  .tape-card{min-height:230px;padding:12px}
+  .tape-win{padding:0 10px;height:50px}
+  .tape-win i{width:22px;height:22px}
+  .tape-card h3{font-size:20px}
+  .slots{gap:12px}
+  .slot{min-height:140px;padding:12px}
+  .slot span{font-size:19px;margin-top:58px}
+  .hero-actions .btn{flex:1 1 100%}
+  .key{width:60px;height:60px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="shell header-inner">
+    <a href="#home" class="brand" aria-label="DIRTTT NAP RADIO, back to top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text"><strong>DIRTTT NAP RADIO</strong><span>WDNR 66.6 FM<span class="hide-sm"> · SMOKNMIRRORZ A.C.T.</span></span></span>
+    </a>
+    <nav class="header-nav" aria-label="Sections">
+      <a class="nav" href="#listen">Listen</a>
+      <a class="nav" href="#news">News</a>
+      <a class="nav" href="#archive">Archive</a>
+      <button id="menuBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="deckOverlay">
+        <span id="menuBtnText">Menu</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="shell hero-grid">
+      <div>
+        <p class="label">SmoknMirrorz A.C.T. presents</p>
+        <h1 id="heroTitle">DIRTTT<br><span class="gold">NAP</span><br>RADIO</h1>
+        <p class="hero-copy">Broadcasts from the underground archive. Independent sound, reports from the culture, grave-cosmos transmissions, and the records that refuse to die.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#listen">▶ Listen live</a>
+          <a class="btn" href="#news">Read Dirttt Nap News</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo">
+          <picture>
+            <source srcset="img/dnr-hero-deck.webp" type="image/webp">
+            <img src="img/dnr-hero-deck.jpg" width="1408" height="768" alt="A silver vintage cassette deck on a wooden table in morning sunlight by a window" fetchpriority="high">
+          </picture>
+        </div>
+        <aside class="dial" aria-label="WDNR radio dial">
+          <p class="label">Currently transmitting</p>
+          <p class="freq">66.6<small>FM</small></p>
+          <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="signal">● Signal locked<br>Milwaukee → Everywhere</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="listen" id="listen" aria-labelledby="listenTitle">
+    <div class="shell">
+      <div class="section-head">
+        <div><p class="label">WDNR transmission desk</p><h2 class="title" id="listenTitle">Listen live</h2></div>
+      </div>
+      <div class="listen-grid">
+        <div class="deck" id="deck" role="region" aria-label="Live stream player">
+          <div class="deck-top">
+            <span class="badge" id="statusBadge" data-state="soon"><span class="dot" aria-hidden="true"></span><span id="statusText">Stream coming soon</span></span>
+            <span class="deck-freq">WDNR · 66.6 FM</span>
+          </div>
+          <div class="window">
+            <div class="cassette">
+              <div class="cassette-label">
+                <p class="label">Now transmitting</p>
+                <p id="nowPlaying">DIRTTT NAP RADIO · 24/7 Broadcast</p>
+              </div>
+              <div class="reels" aria-hidden="true"><span class="reel"></span><span class="reel-gap"></span><span class="reel"></span></div>
+            </div>
+          </div>
+          <div class="controls">
+            <button class="key" id="playButton" type="button" aria-label="Play live stream" aria-pressed="false">
+              <svg id="iconPlay" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>
+              <svg id="iconPause" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z" fill="currentColor"/></svg>
+            </button>
+            <button class="key small" id="muteButton" type="button" aria-label="Mute" aria-pressed="false">
+              <svg id="iconVol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+              <svg id="iconMute" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <div class="vol">
+              <label for="volume">Vol</label>
+              <input type="range" id="volume" min="0" max="100" value="80" aria-label="Volume">
+            </div>
+          </div>
+          <p class="player-msg" id="playerMsg" role="status" aria-live="polite">The 24/7 stream is being wired up. The archive tapes are on the shelf below while you wait.</p>
+        </div>
+        <figure class="studio-card">
+          <picture>
+            <source srcset="img/dnr-mic.webp" type="image/webp">
+            <img src="img/dnr-mic.jpg" width="1408" height="768" loading="lazy" alt="A chrome broadcast microphone in a bright, sunlit radio studio">
+          </picture>
+          <div><p class="label">The studio</p><p>Original music, artist intelligence, archive discoveries, and transmissions built for the world outside the algorithm.</p></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="news" id="news" aria-labelledby="newsTitle">
+    <div class="shell">
+      <div class="section-head">
+        <div><p class="label">Field reports and signal intercepts</p><h2 class="title" id="newsTitle">DIRTTT NAP NEWS</h2></div>
+        <a class="text-link" href="https://smoknmirrorz2019-sudo.github.io/great-hall/newsroom/" target="_blank" rel="noopener">Open the newsroom ↗</a>
+      </div>
+      <div class="news-grid">
+        <article class="card feature">
+          <picture>
+            <source srcset="img/dnr-newsdesk.webp" type="image/webp">
+            <img src="img/dnr-newsdesk.jpg" width="1408" height="768" loading="lazy" alt="A sunlit newsroom desk with a cream typewriter, a desk radio and a brass lamp">
+          </picture>
+          <div class="feature-body">
+            <p class="code">DNR-NEWS-001 · Station bulletin</p>
+            <h3>The frequency is open. Build the transmission.</h3>
+            <p>Welcome to the broadcast layer of SmoknMirrorz A.C.T.: original music, artist intelligence, archive discoveries, and transmissions built for the world outside the algorithm.</p>
+          </div>
+        </article>
+        <div class="news-stack">
+          <article class="card news-card desk">
+            <p class="code">Newsroom desk</p>
+            <h3>Palor Tricks n Smoke Screens™</h3>
+            <p>The Dirttt Nap News desk, updated daily in the newsroom.</p>
+            <a class="text-link" href="https://smoknmirrorz2019-sudo.github.io/great-hall/newsroom/" target="_blank" rel="noopener">Read the desk ↗</a>
+          </article>
+          <article class="card news-card">
+            <p class="code">DNR-NEWS-002 · Culture wire</p>
+            <h3>What belongs in the first Dirttt Nap News bulletin?</h3>
+            <a class="text-link" href="https://smoknmirrorz2019-sudo.github.io/great-hall/newsroom/" target="_blank" rel="noopener">Read report ↗</a>
+          </article>
+          <article class="card news-card">
+            <p class="code">DNR-NEWS-003 · From the vault</p>
+            <h3>The archive is not storage. It is a living playlist.</h3>
+            <a class="text-link" href="#archive">Open file →</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="archive" id="archive" aria-labelledby="archiveTitle">
+    <div class="shell">
+      <div class="section-head">
+        <div><p class="label">Recorded transmissions</p><h2 class="title" id="archiveTitle">TAPE ARCHIVE</h2></div>
+        <p class="lede">Tap a tape to pull it off the shelf.</p>
+      </div>
+      <div class="shelf-banner">
+        <picture>
+          <source srcset="img/dnr-archive-shelf.webp" type="image/webp">
+          <img src="img/dnr-archive-shelf.jpg" width="1408" height="768" loading="lazy" alt="Rows of cassette tapes on a light oak shelf in afternoon sun">
+        </picture>
+      </div>
+      <div class="archive-grid">
+        <button class="tape-card" type="button" data-code="DNR-TAPE-001" data-title="WELCOME TO THE NAP" data-kind="Station ID / Intro" aria-haspopup="dialog">
+          <span class="code">DNR-TAPE-001</span><span class="tape-win" aria-hidden="true"><i></i><i></i></span><h3>WELCOME TO THE NAP</h3><span class="kind">Station ID / Intro</span><span class="open">Open tape →</span>
+        </button>
+        <button class="tape-card" type="button" data-code="DNR-NEWS-001" data-title="DIRTTT NAP NEWS" data-kind="Field bulletin" aria-haspopup="dialog">
+          <span class="code">DNR-NEWS-001</span><span class="tape-win" aria-hidden="true"><i></i><i></i></span><h3>DIRTTT NAP NEWS</h3><span class="kind">Field bulletin</span><span class="open">Open tape →</span>
+        </button>
+        <button class="tape-card" type="button" data-code="DNR-MIX-001" data-title="AFTER HOURS" data-kind="Mix / Selection" aria-haspopup="dialog">
+          <span class="code">DNR-MIX-001</span><span class="tape-win" aria-hidden="true"><i></i><i></i></span><h3>AFTER HOURS</h3><span class="kind">Mix / Selection</span><span class="open">Open tape →</span>
+        </button>
+        <button class="tape-card" type="button" data-code="DNR-CORPUS-001" data-title="GRAVE COSMOS" data-kind="Corpus transmission" aria-haspopup="dialog">
+          <span class="code">DNR-CORPUS-001</span><span class="tape-win" aria-hidden="true"><i></i><i></i></span><h3>GRAVE COSMOS</h3><span class="kind">Corpus transmission</span><span class="open">Open tape →</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-label="All signals archived">
+    <picture>
+      <source srcset="img/dnr-tapes.webp" type="image/webp">
+      <img src="img/dnr-tapes.jpg" width="1408" height="768" loading="lazy" alt="Pastel cassette tapes and a loose reel of tape on cream linen">
+    </picture>
+    <div class="band-inner"><div class="shell"><p>All signals archived.</p><a class="btn primary" href="#listen">▶ Back to the deck</a></div></div>
+  </section>
+</main>
+
+<footer>
+  <div class="shell footer-inner">
+    <span>SMOKNMIRRORZ A.C.T. PRESENTS [ DIRTTT NAP RADIO ]</span>
+    <span>WDNR 66.6 FM · ALL SIGNALS ARCHIVED</span>
+    <a href="https://smoknmirrorz2019-sudo.github.io/great-hall/newsroom/" target="_blank" rel="noopener">DIRTTT NAP NEWS ↗</a>
+  </div>
+</footer>
+
+<!-- Cassette-deck menu -->
+<div class="overlay" id="deckOverlay" role="dialog" aria-modal="true" aria-labelledby="menuTitle" aria-hidden="true">
+  <nav class="menu-deck" aria-label="Main menu">
+    <div class="menu-top">
+      <h2 id="menuTitle">Rec · Select a channel</h2>
+      <button id="closeBtn" type="button" aria-label="Close menu">Close ✕</button>
+    </div>
+    <div class="slots">
+      <a href="#home" class="slot"><span>Home Station</span><small>Side A</small></a>
+      <a href="#news" class="slot"><span>Dirttt Nap News</span><small>Side B</small></a>
+      <a href="#listen" class="slot"><span>Live Stream</span><small>66.6 FM</small></a>
+      <a href="#archive" class="slot"><span>Tape Archive</span><small>4 tapes</small></a>
+    </div>
+    <div class="menu-foot">
+      <a class="text-link" href="https://smoknmirrorz2019-sudo.github.io/great-hall/newsroom/" target="_blank" rel="noopener">The newsroom ↗</a>
+      <div class="keys" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+  </nav>
+</div>
+
+<!-- Tape detail drawer -->
+<div class="drawer-back" id="drawerBack" aria-hidden="true"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <div class="drawer-top">
+    <p class="label" id="drawerCode">DNR-TAPE-001</p>
+    <button id="drawerClose" class="btn" type="button" aria-label="Close tape">Close ✕</button>
+  </div>
+  <div class="tape-card" id="drawerTape" aria-hidden="true"><span class="code" id="drawerTapeCode"></span><span class="tape-win"><i></i><i></i></span><h3 id="drawerTapeTitle"></h3><span class="kind" id="drawerTapeKind"></span></div>
+  <h2 id="drawerTitle">WELCOME TO THE NAP</h2>
+  <p class="code" id="drawerKind" style="margin-top:8px">Station ID / Intro</p>
+  <div class="soon" id="drawerSoon"><strong>Episode coming soon</strong>This tape is labelled and on the shelf. The recording hasn't been loaded into the archive yet.</div>
+  <div class="drawer-actions">
+    <a class="btn primary" href="#listen" id="drawerListen">▶ Go to the live deck</a>
+  </div>
+</aside>
+
+<script>
+/* ==========================================================
+   STREAM CONFIG — paste the public WDNR stream URL here.
+   Example: const STREAM_URL = "https://your-icecast-host:8000/wdnr";
+   Leave it as "" until the Liquidsoap/Icecast or Adilo broadcast is live.
+   ========================================================== */
+const STREAM_URL = "";
+
+/* Optional: audio files for archive tapes, keyed by tape code.
+   Example: "DNR-TAPE-001": "audio/welcome-to-the-nap.mp3" */
+const TAPE_AUDIO = {};
+
+(function(){
+  const $ = (s, r=document) => r.querySelector(s);
+  const FOCUSABLE = 'a[href],button:not([disabled]),input,select,textarea,[tabindex]:not([tabindex="-1"])';
+  const main = $('#main'), header = $('#siteHeader'), footer = document.querySelector('footer');
+
+  function setBackgroundInert(on){
+    [main, header, footer].forEach(el => { if (on) el.setAttribute('inert',''); else el.removeAttribute('inert'); });
+  }
+  function trap(container, e){
+    if (e.key !== 'Tab') return;
+    const items = [...container.querySelectorAll(FOCUSABLE)].filter(el => el.offsetParent !== null);
+    if (!items.length) return;
+    const first = items[0], last = items[items.length-1];
+    if (e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  }
+
+  /* ---------- Cassette-deck menu ---------- */
+  const menuBtn = $('#menuBtn'), menuBtnText = $('#menuBtnText'), overlay = $('#deckOverlay'), closeBtn = $('#closeBtn');
+  let menuOpen = false;
+  function openMenu(){
+    menuOpen = true;
+    overlay.classList.add('open'); overlay.setAttribute('aria-hidden','false');
+    menuBtn.setAttribute('aria-expanded','true'); menuBtnText.textContent = 'Close';
+    setBackgroundInert(true); document.body.style.overflow = 'hidden';
+    setTimeout(() => closeBtn.focus(), 30);
+  }
+  function closeMenu(returnFocus=true){
+    menuOpen = false;
+    overlay.classList.remove('open'); overlay.setAttribute('aria-hidden','true');
+    menuBtn.setAttribute('aria-expanded','false'); menuBtnText.textContent = 'Menu';
+    setBackgroundInert(false); document.body.style.overflow = '';
+    if (returnFocus) menuBtn.focus();
+  }
+  menuBtn.addEventListener('click', () => menuOpen ? closeMenu() : openMenu());
+  closeBtn.addEventListener('click', () => closeMenu());
+  overlay.addEventListener('click', e => { if (e.target === overlay) closeMenu(); });
+  overlay.querySelectorAll('.slot').forEach(a => a.addEventListener('click', () => closeMenu(false)));
+  overlay.addEventListener('keydown', e => trap(overlay, e));
+
+  /* ---------- Tape drawer ---------- */
+  const drawer = $('#drawer'), drawerBack = $('#drawerBack'), drawerClose = $('#drawerClose');
+  const drawerTape = $('#drawerTape');
+  let drawerOpen = false, lastTape = null, tapeAudio = null;
+  const colorIndex = {};
+  document.querySelectorAll('.archive-grid .tape-card').forEach((card, i) => {
+    colorIndex[card.dataset.code] = i;
+    card.addEventListener('click', () => openDrawer(card));
+  });
+  const tapeColors = [
+    ['var(--blue)','var(--blue-2)','var(--blue-ink)'],
+    ['#fde9c9','var(--gold-2)','var(--gold-ink)'],
+    ['var(--green)','var(--green-2)','var(--green-ink)'],
+    ['#f2f4f6','var(--silver-2)','#4a5560']
+  ];
+  function openDrawer(card){
+    lastTape = card;
+    const { code, title, kind } = card.dataset;
+    $('#drawerCode').textContent = code; $('#drawerTitle').textContent = title; $('#drawerKind').textContent = kind;
+    $('#drawerTapeCode').textContent = code; $('#drawerTapeTitle').textContent = title; $('#drawerTapeKind').textContent = kind;
+    const c = tapeColors[colorIndex[code] % 4];
+    drawerTape.style.setProperty('--tc', c[0]); drawerTape.style.setProperty('--tc2', c[1]); drawerTape.style.setProperty('--tk', c[2]);
+    const soon = $('#drawerSoon');
+    const old = drawer.querySelector('audio'); if (old) old.remove();
+    if (TAPE_AUDIO[code]) {
+      soon.hidden = true;
+      tapeAudio = new Audio(TAPE_AUDIO[code]); tapeAudio.controls = true; tapeAudio.preload = 'none';
+      tapeAudio.style.width = '100%'; tapeAudio.style.marginTop = '18px';
+      soon.after(tapeAudio);
+    } else { soon.hidden = false; tapeAudio = null; }
+    drawer.classList.add('open'); drawerBack.classList.add('open');
+    drawer.setAttribute('aria-hidden','false');
+    setBackgroundInert(true); document.body.style.overflow = 'hidden';
+    setTimeout(() => drawerClose.focus(), 30);
+    drawerOpen = true;
+  }
+  function closeDrawer(returnFocus=true){
+    drawerOpen = false;
+    if (tapeAudio) tapeAudio.pause();
+    drawer.classList.remove('open'); drawerBack.classList.remove('open');
+    drawer.setAttribute('aria-hidden','true');
+    setBackgroundInert(false); document.body.style.overflow = '';
+    if (returnFocus && lastTape) lastTape.focus();
+  }
+  drawerClose.addEventListener('click', () => closeDrawer());
+  drawerBack.addEventListener('click', () => closeDrawer());
+  $('#drawerListen').addEventListener('click', () => closeDrawer(false));
+  drawer.addEventListener('keydown', e => trap(drawer, e));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    if (drawerOpen) closeDrawer(); else if (menuOpen) closeMenu();
+  });
+
+  /* ---------- Live player ---------- */
+  const deck = $('#deck'), playBtn = $('#playButton'), muteBtn = $('#muteButton'), vol = $('#volume');
+  const badge = $('#statusBadge'), statusText = $('#statusText'), msg = $('#playerMsg'), now = $('#nowPlaying');
+  const iconPlay = $('#iconPlay'), iconPause = $('#iconPause'), iconVol = $('#iconVol'), iconMute = $('#iconMute');
+  const hasStream = typeof STREAM_URL === 'string' && /^https?:\/\//.test(STREAM_URL.trim());
+  let audio = null;
+
+  function setState(state, text){
+    badge.dataset.state = state; statusText.textContent = text;
+    const playing = state === 'live' || state === 'connecting';
+    deck.classList.toggle('is-playing', state === 'live');
+    iconPlay.hidden = playing; iconPause.hidden = !playing;
+    playBtn.setAttribute('aria-pressed', String(playing));
+    playBtn.setAttribute('aria-label', playing ? 'Pause live stream' : 'Play live stream');
+  }
+
+  if (!hasStream) {
+    setState('soon', 'Stream coming soon');
+  } else {
+    audio = new Audio(); audio.preload = 'none'; audio.volume = vol.value / 100;
+    audio.addEventListener('playing', () => { setState('live','Live'); now.textContent = 'LIVE: DIRTTT NAP RADIO · WDNR 66.6 FM'; msg.textContent = 'You are tuned in to WDNR 66.6 FM.'; });
+    audio.addEventListener('waiting', () => setState('connecting','Tuning in…'));
+    audio.addEventListener('pause', () => { if (badge.dataset.state !== 'error') setState('paused','Paused'); });
+    audio.addEventListener('error', () => { setState('error','Signal lost'); msg.textContent = "The stream isn't answering right now. Try again in a moment."; });
+    setState('paused', 'Ready');
+    msg.textContent = 'Press play to tune in to WDNR 66.6 FM.';
+  }
+
+  playBtn.addEventListener('click', async () => {
+    if (!hasStream) {
+      msg.innerHTML = '<strong>Stream coming soon.</strong> The live broadcast isn\u2019t on air yet. Pull a tape from the archive below while the station warms up.';
+      return;
+    }
+    if (audio.paused || badge.dataset.state === 'error') {
+      setState('connecting','Tuning in…'); msg.textContent = 'Tuning in…';
+      audio.src = STREAM_URL.trim() + (STREAM_URL.includes('?') ? '&' : '?') + 't=' + Date.now();
+      try { await audio.play(); }
+      catch (err) { setState('error','Signal lost'); msg.textContent = "The stream couldn't start. Check the connection and press play again."; }
+    } else {
+      audio.pause(); audio.removeAttribute('src'); audio.load();
+      setState('paused','Paused'); msg.textContent = 'Paused. Press play to tune back in.';
+    }
+  });
+
+  function applyMute(m){
+    if (audio) audio.muted = m;
+    iconVol.hidden = m; iconMute.hidden = !m;
+    muteBtn.setAttribute('aria-pressed', String(m));
+    muteBtn.setAttribute('aria-label', m ? 'Unmute' : 'Mute');
+  }
+  let muted = false;
+  muteBtn.addEventListener('click', () => { muted = !muted; applyMute(muted); });
+  vol.addEventListener('input', () => {
+    if (audio) audio.volume = vol.value / 100;
+    if (muted && vol.value > 0) { muted = false; applyMute(false); }
+  });
+
+  /* Header nav: mark the section in view */
+  const navLinks = [...document.querySelectorAll('.header-nav a.nav')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) navLinks.forEach(a => a.setAttribute('aria-current', String(a.getAttribute('href') === '#' + en.target.id))); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['home','listen','news','archive'].forEach(id => io.observe(document.getElementById(id)));
+  }
+})();
+</script>
+</body>
+</html>
