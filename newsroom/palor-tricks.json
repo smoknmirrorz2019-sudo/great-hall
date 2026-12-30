@@ -1,284 +1,242 @@
 {
-  "updated_at": "2026-12-29T07:04:44-06:00",
-  "method": "Coverage counts are a sample of rated outlets found carrying each story on Dec. 28-29, 2026, compiled from news-aggregator source listings (including Ground News) and Dirttt Nap News checks of the linked articles. Lean labels follow AllSides where it rates the outlet, otherwise the Ground News rating as marked. They are not a full census of all media.",
+  "updated_at": "2026-12-30T07:07:42-06:00",
+  "method": "Coverage counts are a sample of rated outlets found carrying each story on Dec. 29-30, 2026, taken from the share of left, center and right outlets in news-aggregator source listings (including Ground News) applied to its rated source count, plus Dirttt Nap News checks of the linked articles. Lean labels follow AllSides where it rates the outlet, otherwise the Ground News rating as marked. They are not a full census of all media.",
   "stories": [
     {
-      "id": "2026-12-29-tesla-door-handle-probe",
-      "headline": "Federal safety regulator widens Tesla door-handle probe to 3.7 million vehicles",
-      "date": "2026-12-29",
-      "lean_gap": "right",
-      "counts": {
-        "left": 0,
-        "center": 2,
-        "right": 4
-      },
-      "summary": "NHTSA upgraded its September 2025 preliminary evaluation of 174,000 Model Y cars to an engineering analysis covering about 3.7 million Model S, X, 3, Y and Cybertruck vehicles with electronic door handles and no exterior mechanical override, a step that can lead to a recall request. The agency logged 34 complaints of inoperative handles, 29 alleging occupants were trapped, including four in which parents broke windows to reach children. It recorded one injury and no crashes, fires or deaths.",
-      "smoke_screen": "Analysis: In this sample no left-rated outlet carried the story, though it is a consumer-safety issue rather than a partisan one. The under-covered angle is the remedy: Reuters notes China already ordered a recall of about 4.3 million vehicles and plans to ban flush handles from 2027, while Tesla's China fix was warning labels and a software update to lower windows after a crash. If NHTSA accepts the same fix, millions of U.S. cars would keep the hardware that the complaints describe.",
-      "spirit": "A door is one of the oldest symbols of freedom: the simple power to leave. When a sleek design quietly removes that power in the very moment it is needed, the story becomes a parable about trusting convenience over our own hands. The four parents who broke glass to reach their children remind us that natural humanity still acts first and asks questions later, and that good engineering should serve that instinct, not hide from it.",
-      "sources": [
-        {
-          "outlet": "Reuters (via WTVB)",
-          "lean": "Center",
-          "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
-          "url": "https://wtvbam.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/"
-        },
-        {
-          "outlet": "The Star (Malaysia)",
-          "lean": "Lean Right (Ground News rating)",
-          "title": "US expands Tesla door handle probe to 3.7 million vehicles",
-          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/29/us-expands-tesla-door-handle-probe-to-37-million-vehicles"
-        },
-        {
-          "outlet": "The Hindu BusinessLine",
-          "lean": "Lean Right (Ground News rating)",
-          "title": "US expands Tesla door handle probe to 3.7 million vehicles",
-          "url": "https://www.thehindubusinessline.com/companies/us-expands-tesla-door-handle-probe-to-37-million-vehicles/article71868231.ece"
-        },
-        {
-          "outlet": "Handelsblatt",
-          "lean": "Lean Right (Ground News rating)",
-          "title": "Tesla: US investigation over blocking door handles extended",
-          "url": "https://www.handelsblatt.com/unternehmen/industrie/tesla-us-untersuchung-wegen-blockierender-tesla-tuergriffe-ausgeweitet/100280820.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-wwa-climate-2026-report",
-      "headline": "Scientists link climate change to 19 of 24 extreme weather events they studied in 2026",
+      "id": "2026-12-30-izaguirre-ice-stroke",
+      "headline": "Man shot by an immigration officer in San Antonio suffers a stroke in hospital, attorney says",
       "date": "2026-12-29",
       "lean_gap": "left",
       "counts": {
-        "left": 6,
-        "center": 2,
+        "left": 13,
+        "center": 18,
         "right": 1
       },
-      "summary": "World Weather Attribution's annual report examined 24 of 142 severe events in 2026 and found a climate change signal in 19, with two inconclusive and three showing no evidence of change. It says a strong El Niño added to drought and fire in some regions but explained only part of the year's extremes. Copernicus data cited in coverage show November was the first month on record more than 2C above pre-industrial levels.",
-      "smoke_screen": "Analysis: Right-leaning outlets largely skipped the report (one in this sample, the Daily Mail). The angle that both sides tend to underplay is in the report itself: human choices about land use made several disasters worse. Al Jazeera's account notes about 130,000 people were already living in high-risk hillside areas of Juiz de Fora, Brazil, before February's floods, where the climate finding was inconclusive, and that flammable non-native pine plantations near homes added to Chile's fire danger. That points to local building and planning decisions as well as emissions.",
-      "spirit": "Every age has its floods, and every age must decide whether to read them as fate or as feedback. The report holds two truths at once: forces larger than us are shifting, and the choices of ordinary people about where and how to build still decide who suffers. Humility before nature and responsibility for our own hands are not rival beliefs; they belong together, and the wise have always kept both.",
+      "summary": "Jose Marcos Izaguirre, a Honduran man shot by an ICE officer on Dec. 4 at a San Antonio shopping plaza, suffered a stroke in the hospital last week, his attorney told a federal judge on Tuesday. She said it is unclear whether the stroke is related to the shooting, and that he has sued the federal government alleging officers gave no warning. ICE says he remains in federal custody and receives proper medical care; the shooting is under investigation.",
+      "smoke_screen": "Analysis: Most coverage in this sample came from center and left outlets, with almost none from the right. The under-covered angle is the gap between accounts. ICE said an officer shot a man in the shoulder during a 'physical altercation' with another officer, while witnesses said he was shot in the back fleeing, and court records say he was unarmed. Officials say agents were targeting someone with a final removal order, while the lawsuit says no proof of one has been provided. Those competing claims are still unresolved, and the investigation is the thing to watch.",
+      "spirit": "When force meets a person who is frightened and running, every society is tested on how it weighs authority against the dignity of the one it has power over. A body that suffers a stroke while in custody reminds us that bodies keep their own accounts, whatever the legal arguments say. Fear can live on both sides of an encounter, in the one who flees and in the one who pursues, and a mature community asks that the truth be found before judgment is passed.",
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "lean": "Lean Left",
-          "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-          "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+          "outlet": "ABC News (AP)",
+          "lean": "Lean Left (AllSides)",
+          "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
+          "url": "https://abcnews.com/US/wireStory/man-shot-ice-officer-san-antonio-recently-suffered-139248125"
         },
         {
-          "outlet": "The Independent",
-          "lean": "Lean Left",
-          "title": "Four in five extreme weather events in 2026 linked to climate crisis",
-          "url": "https://www.independent.co.uk/climate-change/news/extreme-weather-2026-nepal-floods-indonesia-wildfires-b3109511.html"
+          "outlet": "The Independent (AP)",
+          "lean": "Lean Left (AllSides)",
+          "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
+          "url": "https://www.independent.co.uk/news/san-antonio-democrats-department-of-homeland-security-texas-houston-b3109879.html"
         },
         {
-          "outlet": "La Libre",
-          "lean": "Center (Ground News rating)",
-          "title": "Climatologists warn after a year 2026 that will go down in history",
-          "url": "https://www.lalibre.be/planete/environnement/2026/12/29/les-climatologues-alertent-apres-une-annee-2026-qui-restera-dans-lhistoire-le-message-est-clair-MPUYGRDRTZGTHKIG2JFWHPYIDY/"
-        },
-        {
-          "outlet": "Daily Mail",
-          "lean": "Right",
-          "title": "The world is running out of time to curb climate change, scientists warn",
-          "url": "https://www.dailymail.com/sciencetech/article-16397437/world-running-time-curb-climate-change.html"
+          "outlet": "The Washington Times (AP)",
+          "lean": "Lean Right (AllSides)",
+          "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
+          "url": "https://www.washingtontimes.com/news/2026/dec/29/man-shot-ice-officer-san-antonio-recently-suffered-stroke-attorney/"
         }
       ]
     },
     {
-      "id": "2026-12-29-mamdani-cuba-guterres",
-      "headline": "NYC Mayor Mamdani calls the Cuba strike illegal after meeting UN chief Guterres",
-      "date": "2026-12-28",
-      "lean_gap": "right",
-      "counts": {
-        "left": 4,
-        "center": 2,
-        "right": 12
-      },
-      "summary": "New York City Mayor Zohran Mamdani called Monday's U.S. strike on Havana an act of war and a violation of international law, and said he discussed it with UN Secretary-General António Guterres at Gracie Mansion. He called for an end to military action and to the U.S. blockade of Cuba. New York Republican chairman Ed Cox said the mayor should focus on city issues instead.",
-      "smoke_screen": "Analysis: Right-leaning outlets covered this heavily, largely framing it around the mayor's politics, while left-leaning outlets gave it little space. What gets lost on both sides is the substance he raised: The Hill reports he cited the humanitarian toll of the earlier energy blockade on Cuban hospitals and food supply, and ABC reports Trump acknowledged the administration had no indication a Cuban attack was imminent. Those are questions about the policy itself, separate from who is asking them.",
-      "spirit": "It is easy to argue about the messenger and never open the message. When a story is told mainly through who said something rather than what was said, a society trains itself to judge tribes instead of claims. The older discipline is to weigh a word on its merits, whether it comes from a friend or a rival, and to keep the suffering of ordinary people, wherever they live, in view.",
-      "sources": [
-        {
-          "outlet": "The Hill",
-          "lean": "Center",
-          "title": "Mamdani says he discussed 'illegal' Cuba attack with UN chief",
-          "url": "https://thehill.com/homenews/6304903-mamdani-condemns-trump-cuba-strike/"
-        },
-        {
-          "outlet": "New York Post",
-          "lean": "Lean Right",
-          "title": "Mayor Zohran Mamdani condemns Trump administration's Cuba strike as an 'act of war'",
-          "url": "https://nypost.com/2026/12/28/us-news/mayor-zohran-mamdani-condemns-trump-administrations-cuba-strike-as-an-act-of-war/"
-        },
-        {
-          "outlet": "Washington Examiner",
-          "lean": "Lean Right",
-          "title": "Mamdani condemns Trump strikes on Cuba as act of war",
-          "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4845926/mamdani-condemns-trump-strikes-cuba-act-of-war/"
-        },
-        {
-          "outlet": "Townhall",
-          "lean": "Right",
-          "title": "Zohran Mamdani condemns 'illegal' attack on Cuba",
-          "url": "https://townhall.com/news/jeff-charles/2026/12/28/zohran-mamdani-condemns-illegal-attack-on-cuba-but-carefully-dodges-one-powerful-name-n2688806"
-        },
-        {
-          "outlet": "Joe.My.God.",
-          "lean": "Left (Ground News rating)",
-          "title": "Mamdani condemns “illegal act of war” against Cuba",
-          "url": "https://www.joemygod.com/2026/12/mamdani-condemns-illegal-act-of-war-against-cuba/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-texas-hinojosa-keeps-kidd",
-      "headline": "Texas Governor-elect Hinojosa keeps disaster chief Nim Kidd, putting climate risk at the center",
-      "date": "2026-12-28",
+      "id": "2026-12-30-south-asian-legislators",
+      "headline": "South Asian Americans set to hold more than 60 state legislative seats, with several firsts",
+      "date": "2026-12-29",
       "lean_gap": "left",
       "counts": {
-        "left": 3,
-        "center": 3,
+        "left": 8,
+        "center": 5,
         "right": 0
       },
-      "summary": "Texas Division of Emergency Management Chief Nim Kidd, in the post since 2010 under Gov. Rick Perry, agreed to stay on under incoming Democratic Gov. Gina Hinojosa. Her transition director Joe Madden told The Texas Tribune the new administration will plan around climate science and data and avoid partisan fights. Texas has had more billion-dollar disasters than any other state since 1980.",
-      "smoke_screen": "Analysis: No right-leaning outlet in this sample carried the story, though keeping a Perry-era appointee is a notable act of continuity across parties. The overlooked policy angle is money: the Tribune reports a federal review council that included Kidd urged FEMA to shift more disaster responsibility to states, and FEMA initially denied Texas individual aid after this year's floods. Bills Kidd sought on coordinator training and volunteer vetting failed last session, so the open question is who pays and legislates for the next disaster.",
-      "spirit": "Keeping a capable steward across a change of power is a quiet act of humility; it says the work matters more than the banner. Floods and fires do not check party registration, and neither does grief. A people that can hold on to competence through political change shows a maturity that slogans cannot manufacture.",
+      "summary": "The Associated Press reports that more than 60 South Asian lawmakers will serve in state legislatures in 2027, up from 13 a decade ago per Indian American Impact, with firsts in several states. Michigan's Ranjeev Puri is set to become House speaker, and Arizona and Florida each elected their first South Asian member of Congress. The report also notes a spike in online slurs and some campaign rhetoric aimed at South Asians.",
+      "smoke_screen": "Analysis: In this sample no right-rated outlet carried the story. The report itself says more than 100 legislative candidates with South Asian ties ran as Democrats and Republicans, and that several high-profile South Asians serve in the Trump administration but have said little publicly about comments within their party. The story is framed mainly as a Democratic-wave story, so the Republican South Asian candidates and officials in it get less attention than their presence in the data suggests.",
+      "spirit": "A person who stands for office is saying 'I belong here, and I will carry my neighbors' burdens.' Belonging is something every human community has to decide, again and again, whether to widen or guard. The old pattern of fear toward the newcomer, and of pride in the newcomer who then serves, shows up in every century. How a people greets its newest voices says a good deal about how secure it feels in itself.",
       "sources": [
         {
-          "outlet": "The Texas Tribune",
-          "lean": "Lean Left (Ground News rating)",
-          "title": "Gina Hinojosa keeping Texas' longtime disaster chief as she confronts risks from climate change",
-          "url": "https://www.texastribune.org/2026/12/28/nim-kidd-gina-hinojosa-texas-disaster-climate-change/"
+          "outlet": "ABC News (AP)",
+          "lean": "Lean Left (AllSides)",
+          "title": "South Asians to take elected offices across the US, a first in some states",
+          "url": "https://abcnews.com/Politics/wireStory/south-asians-elected-offices-us-new-year-states-139255168"
         },
         {
-          "outlet": "KSAT 12",
+          "outlet": "Associated Press",
+          "lean": "Center (AllSides)",
+          "title": "South Asians to take elected offices across the US in the new year, a first in some states",
+          "url": "https://apnews.com/article/south-asian-midterm-election-state-legislators-lawmakers-house-senate-61266871b8534b621f007e5d71395521"
+        },
+        {
+          "outlet": "WTOP (AP)",
           "lean": "Center (Ground News rating)",
-          "title": "Gina Hinojosa keeping Texas' longtime disaster chief as she confronts risks from climate change",
-          "url": "https://www.ksat.com/news/texas/2026/12/28/gina-hinojosa-keeping-texas-longtime-disaster-chief-as-she-confronts-risks-from-climate-change/"
-        },
-        {
-          "outlet": "CBS Austin",
-          "lean": "Center (Ground News rating)",
-          "title": "Gina Hinojosa to retain Texas' longtime disaster chief amid climate risks",
-          "url": "https://cbsaustin.com/news/local/gina-hinojosa-to-retain-texas-longtime-disaster-chief-amid-climate-risks"
-        },
-        {
-          "outlet": "Houston Public Media",
-          "lean": "Lean Left (Ground News rating)",
-          "title": "Gina Hinojosa keeping Texas' longtime disaster chief as she confronts risks from climate change",
-          "url": "https://www.houstonpublicmedia.org/articles/news/public-safety/2026/12/28/569814/gina-hinojosa-keeping-texas-longtime-disaster-chief-as-she-confronts-risks-from-climate-change/"
+          "title": "South Asians to take elected offices across the US in the new year, a first in some states",
+          "url": "https://wtop.com/national/2026/12/south-asians-to-take-elected-offices-across-the-us-in-the-new-year-a-first-in-some-states/"
         }
       ]
     },
     {
-      "id": "2026-12-29-iraq-disarm-iran-allied-groups",
-      "headline": "Iran admits 'misunderstandings' with Iraq as Baghdad presses Iran-allied militias to disarm",
+      "id": "2026-12-30-syria-israel-talks",
+      "headline": "No date set for new Syria-Israel talks as US envoy urges 'no preconditions' dialogue",
+      "date": "2026-12-29",
+      "lean_gap": "left",
+      "counts": {
+        "left": 9,
+        "center": 10,
+        "right": 0
+      },
+      "summary": "U.S. envoy Tom Barrack told the Associated Press that no date, venue or format has been set for the next round of U.S.-mediated Syria-Israel talks, though both sides signaled openness. Israeli Prime Minister Gadi Eisenkot says he agreed in principle to a dialogue but still wants a security zone inside Syria; Syria's foreign minister says the focus is a security deal, not recognition of Israel. Sweida, where Israel-backed Druze factions resist Damascus, is called the 'least finished' issue.",
+      "smoke_screen": "Analysis: Coverage in this sample came from left and center outlets, with no right-rated outlet. The overlooked point is the tension between positions: Israel says its zone is essential, Syria calls the occupation of the buffer zone an outrage, and the Jerusalem Post reports Eisenkot's office denying a report that he would accept partial withdrawal. The envoy's own words, that no side has yielded and Sweida's Druze security belongs in any settlement, suggest the hard issues are not yet on the table.",
+      "spirit": "Talks about borders are really talks about fear, and about whether two peoples can imagine each other's safety as part of their own. Every wall and buffer zone is a promise made out of mistrust, and trust is rebuilt slowly, one small honored word at a time. The Druze and other communities caught between the parties remind us that the dignity of ordinary people is the measure any agreement should be held to.",
+      "sources": [
+        {
+          "outlet": "ABC News (AP)",
+          "lean": "Lean Left (AllSides)",
+          "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
+          "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776"
+        },
+        {
+          "outlet": "Associated Press",
+          "lean": "Center (AllSides)",
+          "title": "No date yet for next US-mediated Syria-Israel talks, US envoy Barrack says",
+          "url": "https://apnews.com/article/syria-israel-us-tom-barrack-negotiations-security-agreement-d3ade8f379f8c27bacf8ed87565c2b9b"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "Center (Ground News rating)",
+          "title": "Eisenkot's office denies willingness for Syria withdrawal, calls report 'a lie'",
+          "url": "https://www.jpost.com/israel-news/article-919797"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-french-taxi-boat-unit",
+      "headline": "France to deploy new police unit against Channel 'taxi boats' from remote beaches",
+      "date": "2026-12-30",
+      "lean_gap": "left",
+      "counts": {
+        "left": 5,
+        "center": 4,
+        "right": 1
+      },
+      "summary": "The UK Home Office says a new French police unit based in Normandy will use specialist techniques to intercept 'taxi boats' that pick migrants up along the coast, funded under a payment-by-results UK-France deal. The announcement comes as 25,636 small-boat arrivals were recorded in 2026 through Dec. 22, down about 38% from 2025. The Home Office did not say how many officers will serve or how boats will be stopped.",
+      "smoke_screen": "Analysis: Left and center outlets led, and GB News was the main right-rated outlet in this sample. The angle that gets less attention is the dispute over why numbers fell: the Home Secretary credits government action, while Shadow Home Secretary Chris Philp says it is mainly fewer arrivals in Europe overall and rough seas, and that over 90% of crossers are allowed to stay. The BBC also reports that small boats are under 4% of overall UK migration and that the UK will pay France over 660 million pounds over three years.",
+      "spirit": "People in overcrowded dinghies in winter water are a stark picture of what desperation will risk for the hope of a safer life, and the officers on the beach are people too, asked to stand between that hope and a border. Nations have a right to order and compassion has a claim on conscience, and wise policy keeps both in view. The numbers matter, and so does the plain fact that at least 24 people died trying to cross this year, according to the BBC.",
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "lean": "Center (AllSides)",
+          "title": "New UK-funded French task force to target small boat crossings from remote spots",
+          "url": "https://www.bbc.co.uk/news/articles/cky887z36686o"
+        },
+        {
+          "outlet": "Euronews",
+          "lean": "Center (Ground News rating)",
+          "title": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
+          "url": "https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says"
+        },
+        {
+          "outlet": "GB News",
+          "lean": "Right (Ground News rating)",
+          "title": "French police swarm remote coastline to stop small boat migrants",
+          "url": "https://www.gbnews.com/news/world/migrant-crisis-french-police-unit-small-boats"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-indonesia-nvidia-chips",
+      "headline": "Indonesia says its Nvidia chips stay in domestic data centers amid US transshipment concerns",
+      "date": "2026-12-30",
+      "lean_gap": "right",
+      "counts": {
+        "left": 0,
+        "center": 4,
+        "right": 3
+      },
+      "summary": "Indonesia's chief economic minister Airlangga Hartarto said on Wednesday that Nvidia chips in the country's data centers serve domestic demand and are not re-exported, after U.S. concern about chip transshipment. An Indonesian unit of Singapore-based Megaspeed was among companies added to a U.S. trade blacklist by the Trump administration, and Singapore charged Megaspeed on Dec. 28 over the alleged transfer of 576 Nvidia-equipped servers, which the company says is unrelated to its operations. Indonesia says it is drafting rules on high-performance computing hardware.",
+      "smoke_screen": "Analysis: No left-rated outlet carried it in this sample. The under-covered angle is the policy tension: Indonesia wants more foreign data-center investment (800 MW now, 1.3 GW planned, and a $4.5 billion Batam project per Anadolu) while Washington tightens controls on chips reaching China. Sources also differ on when the blacklisting happened (Reuters says earlier in December, Anadolu says November), so exact dates should be checked against the official listing.",
+      "spirit": "A chip is a small thing that carries large ambitions, and the effort to control where it goes shows how fear of rivals shapes trade between nations. Trust between countries is built on whether words and shipments match. Behind the technical language lies an old question: whether power is shared as a gift or held as a lever.",
+      "sources": [
+        {
+          "outlet": "Reuters (via WTVB)",
+          "lean": "Center (AllSides)",
+          "title": "Indonesia says it does not re-export Nvidia chips",
+          "url": "https://wtvbam.com/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/"
+        },
+        {
+          "outlet": "The Straits Times (Reuters)",
+          "lean": "Center (Ground News rating)",
+          "title": "Indonesia says it does not re-export Nvidia chips",
+          "url": "https://www.straitstimes.com/asia/indonesia-says-it-does-not-re-export-nvidia-chips"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "lean": "Unrated; Turkish state-run agency",
+          "title": "Indonesia says Nvidia chips intended for domestic use, not re-export",
+          "url": "https://www.aa.com.tr/en/asia-pacific/indonesia-says-nvidia-chips-intended-for-domestic-use-not-re-export/4175771"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-china-bank-ai-cyberattacks",
+      "headline": "Chinese banks restore manual payment checks after AI-assisted attacks on business accounts",
+      "date": "2026-12-30",
+      "lean_gap": "right",
+      "counts": {
+        "left": 0,
+        "center": 3,
+        "right": 2
+      },
+      "summary": "Reuters reports that China's biggest banks are resuming manual checks on corporate payments after hackers siphoned millions of yuan from some businesses by planting malware in corporate software and submitting fraudulent payment instructions through third-party providers. Sources described the attacks as AI-assisted, though Reuters could not independently establish how AI was used. China's Ministry of Public Security confirmed breaches at 'multiple institutions' without naming them.",
+      "smoke_screen": "Analysis: In this sample no left-rated outlet ran it. The detail that matters most is the cause: the weak point was automated payments with no human approval, not the banks' core networks. Bloomberg adds that attacks hit more than 50 payment institutions, according to Caixin, and that banks elsewhere in Asia faced breaches too, including Maybank (138 customers, about $175,000). The 'AI' label rests on unnamed sources, so it is best read as claimed rather than confirmed.",
+      "spirit": "Automation promises that no human hand is needed, and this story shows what can follow when a system trusts a credential more than a conscience. An old crime became cheaper and faster, as one expert put it, yet the remedy is as old as commerce: a real person who confirms the act. Tools reflect the intent of whoever holds them, and wisdom keeps a human in the loop where trust is at stake.",
+      "sources": [
+        {
+          "outlet": "Reuters (via WTVB)",
+          "lean": "Center (AllSides)",
+          "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+          "url": "https://wtvbam.com/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say/"
+        },
+        {
+          "outlet": "The Straits Times (Reuters)",
+          "lean": "Center (Ground News rating)",
+          "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+          "url": "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say"
+        },
+        {
+          "outlet": "The Japan Times (Bloomberg)",
+          "lean": "Center (Ground News rating)",
+          "title": "China tightens corporate payment controls following cyberattacks",
+          "url": "https://www.japantimes.co.jp/business/2026/12/29/tech/china-corporate-payment-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-kalshi-coinbase-perps-blocked",
+      "headline": "Federal judge blocks regulator's approval of single-stock 'perpetual' trading on Kalshi, Coinbase and Bitnomial",
       "date": "2026-12-29",
       "lean_gap": "right",
       "counts": {
         "left": 0,
-        "center": 2,
+        "center": 5,
         "right": 4
       },
-      "summary": "Iranian Foreign Minister Abbas Araqchi said 'certain misunderstandings have arisen' with Baghdad as Iraqi Prime Minister Ali al-Zaidi presses Iran-aligned armed groups, including Kataib Hezbollah, to hand weapons to the state. Iraq put its forces on highest alert Saturday after Kataib Hezbollah told people near the U.S. embassy to move away and threatened the prime minister's business partners. An Iraqi delegation led by Badr Organization chief Hadi al-Amiri held talks in Tehran over the weekend.",
-      "smoke_screen": "Analysis: This drew no left-rated coverage in the sample and thin coverage overall, despite a direct militia threat around the U.S. embassy in Baghdad. The under-covered implication is that a state monopoly on arms in Iraq would shift a long proxy contest between Washington and Tehran, and that Iran is publicly offering to mediate a dispute involving groups it backs. With U.S. attention on Cuba, a flashpoint involving U.S. personnel is drawing little notice.",
-      "spirit": "A nation is tested by whether it can say that only the community, not factions, may carry the sword. Disarming armed groups asks men to trade the security of the gun for trust in shared law, one of the hardest exchanges in human life. When fear is high, that trust is fragile, and patient dialogue is a form of courage, not weakness.",
+      "summary": "U.S. District Judge Lorna Schofield in Manhattan blocked the CFTC's approval of perpetual contracts tied to individual stocks on Kalshi, Coinbase and Bitnomial, finding the agency likely misclassified them as futures rather than SEC-regulated security-based swaps. The order gives the agency seven days to comply, and the CFTC chairman says it will appeal. Retail investors are generally barred from security-based swaps because of leverage risk.",
+      "smoke_screen": "Analysis: In this sample no left-rated outlet carried it. The under-covered angle is the leverage the judge cited: IJR reports that margin levels could let a $2,000 deposit create up to $13,300 of exposure, and that Kalshi alone logged $10.75 billion in notional volume in November. The order does not say how existing positions should be closed, which is the practical question for people already holding them. The suit was brought by an industry group backed by Cboe and Citadel Securities, so competitors are on one side of it.",
+      "spirit": "Markets are a mirror of human appetite, and leverage is the hunger for more than one has. The judge's warning that small moves can wipe out a deposit echoes ancient advice about building on what you can hold. A fair system needs rules that protect the many from the speed and temptation of the few, and it also needs honest rivals who say plainly when they have something to gain.",
       "sources": [
         {
           "outlet": "Reuters (via WTVB)",
-          "lean": "Center",
-          "title": "Tehran sees 'misunderstandings' with Baghdad as Iraq moves to disarm Iran-allied groups",
-          "url": "https://wtvbam.com/2026/12/29/tehran-sees-misunderstandings-with-baghdad-as-iraq-moves-to-disarm-iran-allied-groups/"
+          "lean": "Center (AllSides)",
+          "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+          "url": "https://wtvbam.com/2026/12/29/us-judge-blocks-kalshi-coinnbase-stock-perpetuals/"
         },
         {
-          "outlet": "The Straits Times",
-          "lean": "Lean Right (Ground News rating)",
-          "title": "Iran-Iraq tensions over armed groups and disarmament",
-          "url": "https://www.straitstimes.com/asia/tehran-sees-misunderstandings-with-baghdad-as-iraq-moves-to-disarm-iran-allied-groups"
+          "outlet": "Independent Journal Review",
+          "lean": "Lean Right (AllSides)",
+          "title": "Judge Blocks CFTC Approvals for Kalshi and Coinbase Perps",
+          "url": "https://ijr.com/discover/finance-2026-12-29-us-court-halts-stockperp-approvals-three-platforms-41533ffc"
         },
         {
-          "outlet": "TimesLIVE",
-          "lean": "Lean Right (Ground News rating)",
-          "title": "Iran says misunderstandings have arisen with Iraq amid disarmament of militant groups",
-          "url": "https://www.timeslive.co.za/news/world/2026-12-29-iran-says-misunderstandings-have-arisen-with-iraq-amid-disarmament-of-militant-groups/"
-        },
-        {
-          "outlet": "Cyprus Mail",
-          "lean": "Lean Right (Ground News rating)",
-          "title": "Tehran sees 'misunderstandings' with Baghdad as Iraq moves to disarm Iran-allied groups",
-          "url": "https://cyprus-mail.com/2026/12/29/tehran-sees-misunderstandings-with-baghdad-as-iraq-moves-to-disarm-iran-allied-groups"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-cuba-un-ambassador",
-      "headline": "Cuba's UN envoy says the U.S. strikes had 'no justification' and seeks a Security Council meeting",
-      "date": "2026-12-28",
-      "lean_gap": "left",
-      "counts": {
-        "left": 4,
-        "center": 6,
-        "right": 0
-      },
-      "summary": "Cuban UN Ambassador Ernesto Soberón Guzmán told ABC News Live that Cuba never planned to attack the United States, called the strikes on a Havana shipyard a violation of international law, and asked for UN Security Council and General Assembly meetings. The Pentagon and State Department said the F-35 strikes targeted an air and sea drone program that threatened the U.S. Trump later acknowledged the administration had no indication an attack was imminent.",
-      "smoke_screen": "Analysis: No right-rated outlet in this sample ran the envoy's interview. The part both sides underplay is the verification gap: asked whether Cuba would let independent inspectors confirm it is not building offensive weapons, Guzmán said inspection was unnecessary. Meanwhile the U.S. has shown limited public evidence for the drone threat. Neither side's claim has been independently checked, and that gap is the real story.",
-      "spirit": "In every conflict each side insists the other is the liar, and the public is asked to choose a faith rather than weigh evidence. The honest posture is harder: to hold judgment open until what can be checked has been checked. Fear rushes to certainty; wisdom is willing to sit in not knowing yet, and to ask for the light to be turned on.",
-      "sources": [
-        {
-          "outlet": "ABC News",
-          "lean": "Lean Left",
-          "title": "Cuba's UN ambassador denounces US strikes: 'No justification'",
-          "url": "https://abcnews.com/International/cubas-ambassador-denounces-us-strikes-justification/story?id=139218697"
-        },
-        {
-          "outlet": "ABC7 Chicago",
-          "lean": "Center (Ground News rating)",
-          "title": "Cuba's UN ambassador denounces US strikes: 'No justification'",
-          "url": "https://abc7chicago.com/story/cubas-ambassador-denounces-us-strikes-no-justification/20202845/"
-        },
-        {
-          "outlet": "CGTN",
+          "outlet": "Quartz",
           "lean": "Lean Left (Ground News rating)",
-          "title": "Cuban ambassador to the United Nations speaks at UN",
-          "url": "https://news.cgtn.com/news/2026-12-29/Watch-Cuban-ambassador-to-the-United-Nations-speaks-at-UN-1TfGxgRrBcc/p.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-london-exodus-oecd",
-      "headline": "OECD: London lost a net 1.8 million domestic residents in two decades, most of any major capital",
-      "date": "2026-12-29",
-      "lean_gap": "right",
-      "counts": {
-        "left": 2,
-        "center": 1,
-        "right": 6
-      },
-      "summary": "An OECD report found London had a net loss of about 1.8 million residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025, the largest domestic outflow among major global capitals. It tied the trend mainly to housing: in 2023 London incomes were 28% above the metro average but housing costs 52% higher. The city still draws residents from overseas, and the mayor's office says it is building record levels of affordable housing.",
-      "smoke_screen": "Analysis: Right-leaning outlets led coverage, often framing it around Mayor Sadiq Khan. The under-covered detail in the OECD data is that the exodus is national, not just London's: GB News reports Birmingham and Manchester also lost residents on net, the UK ranked first of 38 OECD countries for internal mobility, and the OECD adviser quoted said major cities are not dying. That points to a housing-cost problem across British cities rather than one city's politics.",
-      "spirit": "People have always moved toward bread and away from what they cannot afford, and a city that prices out its own families slowly loses part of its soul. The numbers describe millions of quiet decisions about where children will grow up and where elders will be cared for. A healthy community measures itself not only by wealth but by whether ordinary people can still afford to belong.",
-      "sources": [
-        {
-          "outlet": "GB News",
-          "lean": "Lean Right (Ground News rating)",
-          "title": "London revealed to have 'biggest exodus of residents among global capitals'",
-          "url": "https://www.gbnews.com/money/london-exodus-residents-global-capitals-sadiq-khan"
-        },
-        {
-          "outlet": "The National Pulse",
-          "lean": "Right (Ground News rating)",
-          "title": "London suffers biggest capital exodus in the industrialised world",
-          "url": "https://thenationalpulse.com/2026/12/29/london-suffers-biggest-capital-exodus-in-the-industrialised-world/"
-        },
-        {
-          "outlet": "Evening Standard",
-          "lean": "Center (Ground News rating)",
-          "title": "OECD report on London housing crisis",
-          "url": "https://www.standard.co.uk/news/politics/economic-report-oecd-london-housing-crisis-b1310426.html"
-        },
-        {
-          "outlet": "HotNews.ro",
-          "lean": "Lean Left (Ground News rating)",
-          "title": "A major European capital recorded the largest population exodus among industrialized countries",
-          "url": "https://hotnews.ro/o-capitala-importanta-din-europa-a-inregistrat-cel-mai-mare-exod-al-populatiei-din-randul-tarilor-industrializate-2444694"
+          "title": "Judge temporarily halts single-stock perps on Kalshi and Coinbase",
+          "url": "https://qz.com/judge-halts-single-stock-perpetual-futures-kalshi-coinbase-122926"
         }
       ]
     }
