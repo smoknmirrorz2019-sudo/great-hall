@@ -1,244 +1,332 @@
 {
-  "updated_at": "2026-12-30T07:07:42-06:00",
-  "method": "Coverage counts are a sample of rated outlets found carrying each story on Dec. 29-30, 2026, taken from the share of left, center and right outlets in news-aggregator source listings (including Ground News) applied to its rated source count, plus Dirttt Nap News checks of the linked articles. Lean labels follow AllSides where it rates the outlet, otherwise the Ground News rating as marked. They are not a full census of all media.",
-  "stories": [
+ "updated_at": "2026-12-31T07:03:58-06:00",
+ "method": "Coverage counts are a sample of rated outlets found carrying each story on Dec. 30-31, 2026, taken from news-aggregator source listings (including Ground News), plus Dirttt Nap News checks of the linked articles. Lean labels follow AllSides where it rates the outlet, otherwise the Ground News rating as marked. They are not a full census of all media.",
+ "stories": [
+  {
+   "id": "2026-12-31-canada-auto-steel-tariffs",
+   "headline": "US 50% tariffs on Canadian cars, auto parts and steel are due to start New Year's Day",
+   "date": "2026-12-31",
+   "lean_gap": "left",
+   "counts": {
+    "left": 13,
+    "center": 9,
+    "right": 0
+   },
+   "summary": "President Trump's 50 percent tariffs on Canadian cars, auto parts and steel are set to take effect on Jan. 1, after trade talks broke down in August and both countries imposed retaliatory duties. The Hill reports Trump has not said whether he will go through with them or delay them for negotiations. U.S. Trade Representative Jamieson Greer says the two sides had been quite close on a deal for months.",
+   "smoke_screen": "Analysis: In our sample of 22 rated outlets, none were on the right, and most came from Canadian regional papers. The angle that gets lost is the U.S. side of the ledger. The Hill cites an Oxford Economics analysis that Kentucky, Michigan and Indiana are exposed disproportionately, and notes that Toyota and Honda made 76.5 percent of Canada's vehicle output in 2025. It also quotes Greer's argument that loosening the tariffs would undermine progress in reshoring autos and steel. Both the cost argument and the reshoring argument deserve to be read side by side.",
+   "spirit": "A trade war is rarely about steel alone; it is about who owes whom, and whether a neighbor is still trusted as a neighbor. When trust frays, both sides reach for walls and call it strength, while the ordinary workers on either side of the line carry the weight. The old question underneath the numbers is whether security is built by pulling closer or by pushing away.",
+   "sources": [
     {
-      "id": "2026-12-30-izaguirre-ice-stroke",
-      "headline": "Man shot by an immigration officer in San Antonio suffers a stroke in hospital, attorney says",
-      "date": "2026-12-29",
-      "lean_gap": "left",
-      "counts": {
-        "left": 13,
-        "center": 18,
-        "right": 1
-      },
-      "summary": "Jose Marcos Izaguirre, a Honduran man shot by an ICE officer on Dec. 4 at a San Antonio shopping plaza, suffered a stroke in the hospital last week, his attorney told a federal judge on Tuesday. She said it is unclear whether the stroke is related to the shooting, and that he has sued the federal government alleging officers gave no warning. ICE says he remains in federal custody and receives proper medical care; the shooting is under investigation.",
-      "smoke_screen": "Analysis: Most coverage in this sample came from center and left outlets, with almost none from the right. The under-covered angle is the gap between accounts. ICE said an officer shot a man in the shoulder during a 'physical altercation' with another officer, while witnesses said he was shot in the back fleeing, and court records say he was unarmed. Officials say agents were targeting someone with a final removal order, while the lawsuit says no proof of one has been provided. Those competing claims are still unresolved, and the investigation is the thing to watch.",
-      "spirit": "When force meets a person who is frightened and running, every society is tested on how it weighs authority against the dignity of the one it has power over. A body that suffers a stroke while in custody reminds us that bodies keep their own accounts, whatever the legal arguments say. Fear can live on both sides of an encounter, in the one who flees and in the one who pursues, and a mature community asks that the truth be found before judgment is passed.",
-      "sources": [
-        {
-          "outlet": "ABC News (AP)",
-          "lean": "Lean Left (AllSides)",
-          "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
-          "url": "https://abcnews.com/US/wireStory/man-shot-ice-officer-san-antonio-recently-suffered-139248125"
-        },
-        {
-          "outlet": "The Independent (AP)",
-          "lean": "Lean Left (AllSides)",
-          "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
-          "url": "https://www.independent.co.uk/news/san-antonio-democrats-department-of-homeland-security-texas-houston-b3109879.html"
-        },
-        {
-          "outlet": "The Washington Times (AP)",
-          "lean": "Lean Right (AllSides)",
-          "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
-          "url": "https://www.washingtontimes.com/news/2026/dec/29/man-shot-ice-officer-san-antonio-recently-suffered-stroke-attorney/"
-        }
-      ]
+     "outlet": "The Hill",
+     "lean": "Center",
+     "title": "New US tariffs on Canadian autos, steel set to go into effect on New Year's Day",
+     "url": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/"
     },
     {
-      "id": "2026-12-30-south-asian-legislators",
-      "headline": "South Asian Americans set to hold more than 60 state legislative seats, with several firsts",
-      "date": "2026-12-29",
-      "lean_gap": "left",
-      "counts": {
-        "left": 8,
-        "center": 5,
-        "right": 0
-      },
-      "summary": "The Associated Press reports that more than 60 South Asian lawmakers will serve in state legislatures in 2027, up from 13 a decade ago per Indian American Impact, with firsts in several states. Michigan's Ranjeev Puri is set to become House speaker, and Arizona and Florida each elected their first South Asian member of Congress. The report also notes a spike in online slurs and some campaign rhetoric aimed at South Asians.",
-      "smoke_screen": "Analysis: In this sample no right-rated outlet carried the story. The report itself says more than 100 legislative candidates with South Asian ties ran as Democrats and Republicans, and that several high-profile South Asians serve in the Trump administration but have said little publicly about comments within their party. The story is framed mainly as a Democratic-wave story, so the Republican South Asian candidates and officials in it get less attention than their presence in the data suggests.",
-      "spirit": "A person who stands for office is saying 'I belong here, and I will carry my neighbors' burdens.' Belonging is something every human community has to decide, again and again, whether to widen or guard. The old pattern of fear toward the newcomer, and of pride in the newcomer who then serves, shows up in every century. How a people greets its newest voices says a good deal about how secure it feels in itself.",
-      "sources": [
-        {
-          "outlet": "ABC News (AP)",
-          "lean": "Lean Left (AllSides)",
-          "title": "South Asians to take elected offices across the US, a first in some states",
-          "url": "https://abcnews.com/Politics/wireStory/south-asians-elected-offices-us-new-year-states-139255168"
-        },
-        {
-          "outlet": "Associated Press",
-          "lean": "Center (AllSides)",
-          "title": "South Asians to take elected offices across the US in the new year, a first in some states",
-          "url": "https://apnews.com/article/south-asian-midterm-election-state-legislators-lawmakers-house-senate-61266871b8534b621f007e5d71395521"
-        },
-        {
-          "outlet": "WTOP (AP)",
-          "lean": "Center (Ground News rating)",
-          "title": "South Asians to take elected offices across the US in the new year, a first in some states",
-          "url": "https://wtop.com/national/2026/12/south-asians-to-take-elected-offices-across-the-us-in-the-new-year-a-first-in-some-states/"
-        }
-      ]
+     "outlet": "The Toronto Star",
+     "lean": "Lean Left (Ground News rating)",
+     "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026",
+     "url": "https://www.thestar.com/news/canada/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_724b443b-58d9-57a2-bf60-f32af5ca76ba.html"
     },
     {
-      "id": "2026-12-30-syria-israel-talks",
-      "headline": "No date set for new Syria-Israel talks as US envoy urges 'no preconditions' dialogue",
-      "date": "2026-12-29",
-      "lean_gap": "left",
-      "counts": {
-        "left": 9,
-        "center": 10,
-        "right": 0
-      },
-      "summary": "U.S. envoy Tom Barrack told the Associated Press that no date, venue or format has been set for the next round of U.S.-mediated Syria-Israel talks, though both sides signaled openness. Israeli Prime Minister Gadi Eisenkot says he agreed in principle to a dialogue but still wants a security zone inside Syria; Syria's foreign minister says the focus is a security deal, not recognition of Israel. Sweida, where Israel-backed Druze factions resist Damascus, is called the 'least finished' issue.",
-      "smoke_screen": "Analysis: Coverage in this sample came from left and center outlets, with no right-rated outlet. The overlooked point is the tension between positions: Israel says its zone is essential, Syria calls the occupation of the buffer zone an outrage, and the Jerusalem Post reports Eisenkot's office denying a report that he would accept partial withdrawal. The envoy's own words, that no side has yielded and Sweida's Druze security belongs in any settlement, suggest the hard issues are not yet on the table.",
-      "spirit": "Talks about borders are really talks about fear, and about whether two peoples can imagine each other's safety as part of their own. Every wall and buffer zone is a promise made out of mistrust, and trust is rebuilt slowly, one small honored word at a time. The Druze and other communities caught between the parties remind us that the dignity of ordinary people is the measure any agreement should be held to.",
-      "sources": [
-        {
-          "outlet": "ABC News (AP)",
-          "lean": "Lean Left (AllSides)",
-          "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-          "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776"
-        },
-        {
-          "outlet": "Associated Press",
-          "lean": "Center (AllSides)",
-          "title": "No date yet for next US-mediated Syria-Israel talks, US envoy Barrack says",
-          "url": "https://apnews.com/article/syria-israel-us-tom-barrack-negotiations-security-agreement-d3ade8f379f8c27bacf8ed87565c2b9b"
-        },
-        {
-          "outlet": "The Jerusalem Post",
-          "lean": "Center (Ground News rating)",
-          "title": "Eisenkot's office denies willingness for Syria withdrawal, calls report 'a lie'",
-          "url": "https://www.jpost.com/israel-news/article-919797"
-        }
-      ]
+     "outlet": "The Globe and Mail",
+     "lean": "Center (Ground News rating)",
+     "title": "Canada, U.S. quiet on trade talks as Trump's auto tariff deadline nears",
+     "url": "https://www.theglobeandmail.com/world/us-politics/article-canada-us-trade-talks-auto-tariff-deadline-january-1/"
     },
     {
-      "id": "2026-12-30-french-taxi-boat-unit",
-      "headline": "France to deploy new police unit against Channel 'taxi boats' from remote beaches",
-      "date": "2026-12-30",
-      "lean_gap": "left",
-      "counts": {
-        "left": 5,
-        "center": 4,
-        "right": 1
-      },
-      "summary": "The UK Home Office says a new French police unit based in Normandy will use specialist techniques to intercept 'taxi boats' that pick migrants up along the coast, funded under a payment-by-results UK-France deal. The announcement comes as 25,636 small-boat arrivals were recorded in 2026 through Dec. 22, down about 38% from 2025. The Home Office did not say how many officers will serve or how boats will be stopped.",
-      "smoke_screen": "Analysis: Left and center outlets led, and GB News was the main right-rated outlet in this sample. The angle that gets less attention is the dispute over why numbers fell: the Home Secretary credits government action, while Shadow Home Secretary Chris Philp says it is mainly fewer arrivals in Europe overall and rough seas, and that over 90% of crossers are allowed to stay. The BBC also reports that small boats are under 4% of overall UK migration and that the UK will pay France over 660 million pounds over three years.",
-      "spirit": "People in overcrowded dinghies in winter water are a stark picture of what desperation will risk for the hope of a safer life, and the officers on the beach are people too, asked to stand between that hope and a border. Nations have a right to order and compassion has a claim on conscience, and wise policy keeps both in view. The numbers matter, and so does the plain fact that at least 24 people died trying to cross this year, according to the BBC.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "lean": "Center (AllSides)",
-          "title": "New UK-funded French task force to target small boat crossings from remote spots",
-          "url": "https://www.bbc.co.uk/news/articles/cky887z36686o"
-        },
-        {
-          "outlet": "Euronews",
-          "lean": "Center (Ground News rating)",
-          "title": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
-          "url": "https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says"
-        },
-        {
-          "outlet": "GB News",
-          "lean": "Right (Ground News rating)",
-          "title": "French police swarm remote coastline to stop small boat migrants",
-          "url": "https://www.gbnews.com/news/world/migrant-crisis-french-police-unit-small-boats"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-indonesia-nvidia-chips",
-      "headline": "Indonesia says its Nvidia chips stay in domestic data centers amid US transshipment concerns",
-      "date": "2026-12-30",
-      "lean_gap": "right",
-      "counts": {
-        "left": 0,
-        "center": 4,
-        "right": 3
-      },
-      "summary": "Indonesia's chief economic minister Airlangga Hartarto said on Wednesday that Nvidia chips in the country's data centers serve domestic demand and are not re-exported, after U.S. concern about chip transshipment. An Indonesian unit of Singapore-based Megaspeed was among companies added to a U.S. trade blacklist by the Trump administration, and Singapore charged Megaspeed on Dec. 28 over the alleged transfer of 576 Nvidia-equipped servers, which the company says is unrelated to its operations. Indonesia says it is drafting rules on high-performance computing hardware.",
-      "smoke_screen": "Analysis: No left-rated outlet carried it in this sample. The under-covered angle is the policy tension: Indonesia wants more foreign data-center investment (800 MW now, 1.3 GW planned, and a $4.5 billion Batam project per Anadolu) while Washington tightens controls on chips reaching China. Sources also differ on when the blacklisting happened (Reuters says earlier in December, Anadolu says November), so exact dates should be checked against the official listing.",
-      "spirit": "A chip is a small thing that carries large ambitions, and the effort to control where it goes shows how fear of rivals shapes trade between nations. Trust between countries is built on whether words and shipments match. Behind the technical language lies an old question: whether power is shared as a gift or held as a lever.",
-      "sources": [
-        {
-          "outlet": "Reuters (via WTVB)",
-          "lean": "Center (AllSides)",
-          "title": "Indonesia says it does not re-export Nvidia chips",
-          "url": "https://wtvbam.com/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/"
-        },
-        {
-          "outlet": "The Straits Times (Reuters)",
-          "lean": "Center (Ground News rating)",
-          "title": "Indonesia says it does not re-export Nvidia chips",
-          "url": "https://www.straitstimes.com/asia/indonesia-says-it-does-not-re-export-nvidia-chips"
-        },
-        {
-          "outlet": "Anadolu Agency",
-          "lean": "Unrated; Turkish state-run agency",
-          "title": "Indonesia says Nvidia chips intended for domestic use, not re-export",
-          "url": "https://www.aa.com.tr/en/asia-pacific/indonesia-says-nvidia-chips-intended-for-domestic-use-not-re-export/4175771"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-china-bank-ai-cyberattacks",
-      "headline": "Chinese banks restore manual payment checks after AI-assisted attacks on business accounts",
-      "date": "2026-12-30",
-      "lean_gap": "right",
-      "counts": {
-        "left": 0,
-        "center": 3,
-        "right": 2
-      },
-      "summary": "Reuters reports that China's biggest banks are resuming manual checks on corporate payments after hackers siphoned millions of yuan from some businesses by planting malware in corporate software and submitting fraudulent payment instructions through third-party providers. Sources described the attacks as AI-assisted, though Reuters could not independently establish how AI was used. China's Ministry of Public Security confirmed breaches at 'multiple institutions' without naming them.",
-      "smoke_screen": "Analysis: In this sample no left-rated outlet ran it. The detail that matters most is the cause: the weak point was automated payments with no human approval, not the banks' core networks. Bloomberg adds that attacks hit more than 50 payment institutions, according to Caixin, and that banks elsewhere in Asia faced breaches too, including Maybank (138 customers, about $175,000). The 'AI' label rests on unnamed sources, so it is best read as claimed rather than confirmed.",
-      "spirit": "Automation promises that no human hand is needed, and this story shows what can follow when a system trusts a credential more than a conscience. An old crime became cheaper and faster, as one expert put it, yet the remedy is as old as commerce: a real person who confirms the act. Tools reflect the intent of whoever holds them, and wisdom keeps a human in the loop where trust is at stake.",
-      "sources": [
-        {
-          "outlet": "Reuters (via WTVB)",
-          "lean": "Center (AllSides)",
-          "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-          "url": "https://wtvbam.com/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say/"
-        },
-        {
-          "outlet": "The Straits Times (Reuters)",
-          "lean": "Center (Ground News rating)",
-          "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-          "url": "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say"
-        },
-        {
-          "outlet": "The Japan Times (Bloomberg)",
-          "lean": "Center (Ground News rating)",
-          "title": "China tightens corporate payment controls following cyberattacks",
-          "url": "https://www.japantimes.co.jp/business/2026/12/29/tech/china-corporate-payment-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-kalshi-coinbase-perps-blocked",
-      "headline": "Federal judge blocks regulator's approval of single-stock 'perpetual' trading on Kalshi, Coinbase and Bitnomial",
-      "date": "2026-12-29",
-      "lean_gap": "right",
-      "counts": {
-        "left": 0,
-        "center": 5,
-        "right": 4
-      },
-      "summary": "U.S. District Judge Lorna Schofield in Manhattan blocked the CFTC's approval of perpetual contracts tied to individual stocks on Kalshi, Coinbase and Bitnomial, finding the agency likely misclassified them as futures rather than SEC-regulated security-based swaps. The order gives the agency seven days to comply, and the CFTC chairman says it will appeal. Retail investors are generally barred from security-based swaps because of leverage risk.",
-      "smoke_screen": "Analysis: In this sample no left-rated outlet carried it. The under-covered angle is the leverage the judge cited: IJR reports that margin levels could let a $2,000 deposit create up to $13,300 of exposure, and that Kalshi alone logged $10.75 billion in notional volume in November. The order does not say how existing positions should be closed, which is the practical question for people already holding them. The suit was brought by an industry group backed by Cboe and Citadel Securities, so competitors are on one side of it.",
-      "spirit": "Markets are a mirror of human appetite, and leverage is the hunger for more than one has. The judge's warning that small moves can wipe out a deposit echoes ancient advice about building on what you can hold. A fair system needs rules that protect the many from the speed and temptation of the few, and it also needs honest rivals who say plainly when they have something to gain.",
-      "sources": [
-        {
-          "outlet": "Reuters (via WTVB)",
-          "lean": "Center (AllSides)",
-          "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
-          "url": "https://wtvbam.com/2026/12/29/us-judge-blocks-kalshi-coinnbase-stock-perpetuals/"
-        },
-        {
-          "outlet": "Independent Journal Review",
-          "lean": "Lean Right (AllSides)",
-          "title": "Judge Blocks CFTC Approvals for Kalshi and Coinbase Perps",
-          "url": "https://ijr.com/discover/finance-2026-12-29-us-court-halts-stockperp-approvals-three-platforms-41533ffc"
-        },
-        {
-          "outlet": "Quartz",
-          "lean": "Lean Left (Ground News rating)",
-          "title": "Judge temporarily halts single-stock perps on Kalshi and Coinbase",
-          "url": "https://qz.com/judge-halts-single-stock-perpetual-futures-kalshi-coinbase-122926"
-        }
-      ]
+     "outlet": "Winnipeg Free Press",
+     "lean": "Center (Ground News rating)",
+     "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026",
+     "url": "https://www.winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026"
     }
-  ]
+   ]
+  },
+  {
+   "id": "2026-12-30-hillhouse-ice-release",
+   "headline": "Canadian online creator held by US immigration agents since Dec. 3 is granted release, his sister says",
+   "date": "2026-12-30",
+   "lean_gap": "left",
+   "counts": {
+    "left": 12,
+    "center": 13,
+    "right": 0
+   },
+   "summary": "Jacob Hillhouse, a 28-year-old Canadian social media creator, was granted release from ICE detention in California a day after a judge denied bail, his sister Megan Hillhouse told The Canadian Press. The Department of Homeland Security has said he entered the country legally last January but overstayed his visa. He was arrested days after a river stunt during a storm that drew more than 100 Los Angeles fire personnel and two helicopters.",
+   "smoke_screen": "Analysis: In our sample none of the 25 rated outlets were on the right, and almost all were Canadian. The part that is easy to miss is how the two sides of the story fit together. The visa-overstay claim comes from DHS and the family's account comes from his sister; the reports we read say it is not clear what the next legal steps are, and ICE did not immediately respond to a request for comment. A fuller read keeps the enforcement rationale and the family's account in the same frame.",
+   "spirit": "One young man's detention becomes a mirror for a country's argument about borders, rules and mercy. Law asks for order, and conscience asks what order is for; most people hold both and feel the pull. How a society treats a stranger who has broken a rule, and the families waiting outside the door, says much about what it thinks a person is worth.",
+   "sources": [
+    {
+     "outlet": "Winnipeg Free Press (Canadian Press)",
+     "lean": "Center (Ground News rating)",
+     "title": "Canadian influencer granted release from ICE detention in California: sister",
+     "url": "https://www.winnipegfreepress.com/canada/2026/12/30/canadian-influencer-granted-release-from-ice-detention-in-california-sister"
+    },
+    {
+     "outlet": "CTV News",
+     "lean": "Center (Ground News rating)",
+     "title": "Canadian influencer granted release from ICE detention in California: sister",
+     "url": "https://www.ctvnews.ca/canada/article/canadian-influencer-granted-release-from-ice-detention-in-california-sister/"
+    },
+    {
+     "outlet": "The Hamilton Spectator",
+     "lean": "Lean Left (Ground News rating)",
+     "title": "Canadian influencer granted release from ICE detention in California: sister",
+     "url": "https://www.thespec.com/news/canada/canadian-influencer-granted-release-from-ice-detention-in-california-sister/article_48a68416-f402-55b6-a731-42b0c5c974b0.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-wapo-iran-war-messaging",
+   "headline": "Washington Post report says officials describe a gap between public Iran-war messaging and internal assessments",
+   "date": "2026-12-30",
+   "lean_gap": "left",
+   "counts": {
+    "left": 10,
+    "center": 2,
+    "right": 3
+   },
+   "summary": "The Washington Post reported that current and former officials say the Trump administration's public statements on the Iran war diverged from internal intelligence and Pentagon data on casualties, costs, missile stocks and Iran's leadership. Summaries of the report say internal tracking shows Iran kept more than 70 percent of its prewar missile stockpile and put the war's cost at $47.1 billion. The sources we read do not include a detailed White House rebuttal.",
+   "smoke_screen": "Analysis: Left-leaning outlets carried most of the 15 rated pieces in our sample, and only a few right-leaning outlets ran it. The report rests on anonymous officials and documents the Post says it obtained, so readers cannot check them directly. The Hill separately reports Trump is weighing resuming major strikes, and a Reuters wire item says Iran warns it is ready for a return to war, so the question of what the public is being told is not academic. The missing angle is the administration's own response, which the pieces we read do not detail.",
+   "spirit": "War asks a people to trust what they cannot see, and that is where truth and fear meet. Leaders are tempted to tell comforting stories, and citizens are tempted to believe the story that suits their side. A society stays healthy when it can bear an unwelcome fact from either direction, and loses something when it can't.",
+   "sources": [
+    {
+     "outlet": "The Washington Post",
+     "lean": "Lean Left",
+     "title": "Inside Trump's deceptive war on Iran",
+     "url": "https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran/"
+    },
+    {
+     "outlet": "Asia Times",
+     "lean": "Lean Left (Ground News rating)",
+     "title": "Washington Post: Trump misled on 'nearly every' Iran war element",
+     "url": "https://asiatimes.com/2026/12/washington-post-trump-misled-at-nearly-every-point-in-iran-war/"
+    },
+    {
+     "outlet": "Daily Kos",
+     "lean": "Left (Ground News rating)",
+     "title": "New report proves Trump's Iran war is a massive flop",
+     "url": "https://www.dailykos.com/stories/2026/12/30/800148661/world/report-trump-iran-war-a-massive-flop/"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "lean": "Center (Ground News rating)",
+     "title": "Trump declared Iran war victory, but Tehran retains 70% of missile stockpile: Report",
+     "url": "https://www.hindustantimes.com/world-news/us-news/trump-declared-iran-war-victory-but-tehran-retains-70-of-missile-stockpile-report-101798681934132.html"
+    },
+    {
+     "outlet": "India Today",
+     "lean": "Lean Right (Ground News rating)",
+     "title": "From US losses to nuclear threat, how Trump misled Americans on Iran war: Report",
+     "url": "https://www.indiatoday.in/world/story/iran-war-us-losses-pickaxe-nuclear-facilities-donald-trump-misled-americans-claims-false-bombshell-report-3072329-2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-texas-data-centers-hinojosa",
+   "headline": "Texas's incoming Democratic governor promises tougher data-center rules as a permit rush builds",
+   "date": "2026-12-30",
+   "lean_gap": "left",
+   "counts": {
+    "left": 7,
+    "center": 9,
+    "right": 1
+   },
+   "summary": "Gov.-elect Gina Hinojosa, sworn in Jan. 19 as Texas's first Democratic governor in decades, campaigned on blocking data-center permits unless they benefit Texans, and wants to end subsidies, give local zoning power and regulate water use. The AP reports nearly 70 air-pollution permits have been applied for by data-center-connected gas power projects since the election. Her plans face a Republican-controlled state Senate.",
+   "smoke_screen": "Analysis: Only one right-leaning outlet in our 17-outlet sample ran the AP story. The practical angle is how little is settled: Hinojosa has not said what actions she would take to halt permitting, and a Public Citizen analyst says it is an open question what she can do. Meanwhile developers say projects already permitted will continue, and some are rushing approvals before she takes office. For a state drought and a power grid under strain, both the growth case and the regulation case rest on facts not yet in evidence.",
+   "spirit": "Every age builds temples to what it fears losing, and ours are humming warehouses of servers drinking power and water. The tension is old: the hunger for speed and abundance against the quiet claims of land, community and the common good. What a people chooses to protect first reveals what it truly worships.",
+   "sources": [
+    {
+     "outlet": "ABC News (AP)",
+     "lean": "Lean Left",
+     "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
+     "url": "https://abcnews.com/US/wireStory/democrats-promises-tough-data-centers-face-big-test-139266831"
+    },
+    {
+     "outlet": "Washington Times (AP)",
+     "lean": "Lean Right",
+     "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/democrats-promises-get-tough-data-centers-face-big-test-booming-texas/"
+    },
+    {
+     "outlet": "Spectrum Local News",
+     "lean": "Center (Ground News rating)",
+     "title": "Democrats' promises to get tough on data centers face a big test in Texas",
+     "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/12/30/democrats-face-big-test-in-texas-on-data-centers"
+    },
+    {
+     "outlet": "Quartz",
+     "lean": "Center (Ground News rating)",
+     "title": "Texas and local governments pushed back on data centers in 2026",
+     "url": "https://qz.com/ways-texas-and-local-governments-pushed-back-on-data-centers-in-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-khanna-senate-committees",
+   "headline": "Rep. Ro Khanna says Senate Democrats left Gaza critics off foreign-policy committees",
+   "date": "2026-12-30",
+   "lean_gap": "right",
+   "counts": {
+    "left": 1,
+    "center": 1,
+    "right": 7
+   },
+   "summary": "Rep. Ro Khanna (D-Calif.) wrote that three incoming senators who criticized Israel's war in Gaza, Abdul El-Sayed, Peggy Flanagan and Troy Jackson, were not placed on the Foreign Relations, Armed Services or Intelligence committees. He urged putting 'real anti-war voices' on them. The Hill reports several newly assigned Democrats, including Adam Hamilton and James Talarico, have backed blocking offensive aid to Israel.",
+   "smoke_screen": "Analysis: Seven of nine outlets in our sample were on the right, and only two were left or center. Much right-leaning coverage focused on the intra-party clash. The Hill adds context that gets less attention: some Democrats who did get the seats have advocated limits on offensive aid to Israel while avoiding the word 'genocide,' and El-Sayed was assigned to the Health committee. The disagreement is about vocabulary and committee choices as much as policy direction, and Khanna has clashed with Schumer before.",
+   "spirit": "Power gathers in rooms where seats are few, and every seat given is a voice weighed. Movements that hold a moral cause often find the hardest test is not the opponent outside but the compromise inside. Conscience and strategy pull against each other in every party, and honest people disagree about where one should yield to the other.",
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "lean": "Center",
+     "title": "Khanna calls out lack of 'anti-war voices' in Senate committee assignments",
+     "url": "https://thehill.com/the-120/6308999-khanna-calls-antiwar-committee-seats/"
+    },
+    {
+     "outlet": "Common Dreams",
+     "lean": "Left (Ground News rating)",
+     "title": "'Put Real Anti-War Voices' on Key House and Senate Panels, Says Ro Khanna",
+     "url": "https://www.commondreams.org/news/congress-foreign-relations"
+    },
+    {
+     "outlet": "Washington Examiner",
+     "lean": "Lean Right",
+     "title": "Ro Khanna calls out Schumer for excluding anti-Israel senators from key committees",
+     "url": "https://www.washingtonexaminer.com/news/senate/4847920/ro-khanna-knocks-chuck-schumer-committee-exclusions-israel/"
+    },
+    {
+     "outlet": "RedState",
+     "lean": "Right (Ground News rating)",
+     "title": "Ro Khanna Melts Down, Alleges 'Anti-Genocide' Leftists Got Shafted on Senate Committee Assignments",
+     "url": "https://redstate.com/nick-arama/2026/12/30/ro-khanna-has-a-meltdown-accuses-schumer-of-shafting-leftists-on-committee-assignments-n2211071"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-copper-tariff-15-percent",
+   "headline": "Trump signs 15% tariff on refined copper starting Jan. 1, rising to 30% in 2028",
+   "date": "2026-12-31",
+   "lean_gap": "right",
+   "counts": {
+    "left": 7,
+    "center": 19,
+    "right": 30
+   },
+   "summary": "President Trump signed a proclamation setting a 15 percent tariff on refined copper imports from Jan. 1, 2027, rising to 30 percent on Jan. 1, 2028. Copper prices jumped on the London Metal Exchange and U.S. copper futures rose about 11 percent, Quartz reports. The Commerce Department is to propose adding copper derivatives within weeks.",
+   "smoke_screen": "Analysis: Of 56 rated outlets in our sample, 30 were right-leaning and only 7 left-leaning. Coverage skewed toward the national-security and domestic-refining rationale, and toward mining-stock gains: Freeport-McMoRan rose 14 percent in extended trading. The angle less visible in the pieces we read is the downstream effect: both rates stack on top of existing duties, and derivatives are next, so costs for builders, utilities and manufacturers using copper are the open question. Quartz also notes large amounts of copper already moved into the U.S. this year, leaving less supply elsewhere.",
+   "spirit": "Metal runs through the wires that carry light into our homes, and so a tax on it touches nearly everyone, though few will feel it by name. Nations speak of security while markets speak of price, and both are expressions of one old desire: to be needed by others but never at their mercy. Prudence asks who gains in the short run, and who pays in the long.",
+   "sources": [
+    {
+     "outlet": "Quartz",
+     "lean": "Center (Ground News rating)",
+     "title": "Copper jumps after U.S. sets 15% tariff on refined copper imports",
+     "url": "https://qz.com/copper-jumps-us-tariff-refined-copper-imports-123126"
+    },
+    {
+     "outlet": "The White House",
+     "lean": "Primary source",
+     "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+    },
+    {
+     "outlet": "La Nacion",
+     "lean": "Lean Right (Ground News rating)",
+     "title": "Donald Trump impuso un arancel de 15% a las importaciones de cobre",
+     "url": "https://www.lanacion.com.ar/estados-unidos/donald-trump-impuso-un-arancel-de-15-a-las-importaciones-de-cobre-nid31122026/"
+    },
+    {
+     "outlet": "Voz",
+     "lean": "Right (Ground News rating)",
+     "title": "Trump anuncia un arancel del 15% a las importaciones de cobre",
+     "url": "https://voz.us/es/politica/261231/1001687/trump-anuncia-un-arancel-del-15-a-las-importaciones-de-cobre.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-xi-economic-goals-met",
+   "headline": "Xi says China met its main 2026 economic goals, with growth around 4.6%",
+   "date": "2026-12-31",
+   "lean_gap": "right",
+   "counts": {
+    "left": 0,
+    "center": 3,
+    "right": 3
+   },
+   "summary": "China's President Xi Jinping said at a New Year's tea party that the country completed its main economic and social goals for 2026, with growth expected around 4.6 percent, according to Xinhua. That would fall within the 4.5 to 5 percent target set in March. The National Bureau of Statistics is expected to publish annual GDP on Jan. 18.",
+   "smoke_screen": "Analysis: No left-leaning outlets appeared in this small sample of six rated pieces. Reuters adds context that tends to get trimmed in shorter write-ups: growth momentum sputtered in October and November as consumption stayed sluggish and the property downturn persisted, exports boosted by the AI-investment race carried the year, and trade tension with the EU and U.S. could weigh on 2027. The 4.6 percent figure is the state news agency's quote of Xi, ahead of official statistics.",
+   "spirit": "Every government loves a year-end accounting that says the work was done. Numbers can be true and still leave out the quiet worry of the household and the shopkeeper. A wise listener holds both the headline and the hush behind it, and asks whose experience the figure includes.",
+   "sources": [
+    {
+     "outlet": "Reuters (via WTVB)",
+     "lean": "Center",
+     "title": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
+     "url": "https://wtvbam.com/2026/12/31/xi-says-china-attains-years-major-economic-goals-expects-growth-of-about-4-6/"
+    },
+    {
+     "outlet": "RTE",
+     "lean": "Center (Ground News rating)",
+     "title": "Xi says China attains year's major economic goals",
+     "url": "https://www.rte.ie/news/business/2026/1231/1604405-chinas-growth-figures-meet-expectations/"
+    },
+    {
+     "outlet": "The Straits Times",
+     "lean": "Lean Right (Ground News rating)",
+     "title": "China GDP growth set to hit 4.6% in 2026",
+     "url": "https://www.straitstimes.com/asia/xi-says-china-attains-years-major-economic-goals-expects-growth-of-about-4-6"
+    },
+    {
+     "outlet": "Yonhap News Agency",
+     "lean": "Lean Right (Ground News rating)",
+     "title": "Xi Jinping: Economic growth of 4.6% this year",
+     "url": "https://www.yna.co.kr/view/AKR20261231154100083"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-china-factory-pmi-december",
+   "headline": "China's official factory index stays below 50 for a third month, at 49.5",
+   "date": "2026-12-31",
+   "lean_gap": "right",
+   "counts": {
+    "left": 1,
+    "center": 7,
+    "right": 7
+   },
+   "summary": "China's official manufacturing purchasing managers' index was 49.5 in December, up from 49.4 in November and below the 50 line that separates growth from contraction, the National Bureau of Statistics said. The reading matched economists' forecasts. The non-manufacturing index came in at 50, ending two months of contraction.",
+   "smoke_screen": "Analysis: Business and Asia-based outlets with right-leaning ratings dominated this sample, with one left-leaning outlet among 15. CNBC ties the weakness to higher costs after the war in the Middle East pushed up global energy prices, plus weak consumer demand and a property downturn that make it hard for producers to pass costs on. That links this story to the Iran-war coverage elsewhere on this desk, an angle US coverage of either side rarely draws.",
+   "spirit": "A number like 49.5 is a breath held just below the line, neither collapse nor recovery. Distant wars and distant factories are tied together by the cost of a day's energy and a family's decision whether to spend. The world's separateness is thinner than any border suggests.",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "lean": "Center",
+     "title": "China's factory activity contracts for a third straight month",
+     "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    },
+    {
+     "outlet": "RTTNews",
+     "lean": "Center (Ground News rating)",
+     "title": "China Manufacturing Activity Continues To Shrink",
+     "url": "https://www.rttnews.com/3726212/china-manufacturing-activity-continues-to-shrink.aspx"
+    },
+    {
+     "outlet": "Business Times",
+     "lean": "Lean Right (Ground News rating)",
+     "title": "China's factory slump persists in December as demand sags",
+     "url": "https://www.businesstimes.com.sg/international/global/chinas-factory-slump-persists-december-demand-sags"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "lean": "Lean Right (Ground News rating)",
+     "title": "China's Factory Activity Contracts for 3rd Straight Month as Demand Weakens",
+     "url": "https://www.aa.com.tr/en/economy/china-s-factory-activity-contracts-for-3rd-straight-month-as-demand-weakens/4176501"
+    },
+    {
+     "outlet": "RTHK",
+     "lean": "Lean Left (Ground News rating)",
+     "title": "PMI climbs for China's manufacturing sector",
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1883503-20261231.htm"
+    }
+   ]
+  }
+ ]
 }
