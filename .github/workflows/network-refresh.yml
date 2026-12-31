@@ -1,0 +1,44 @@
+# DIRTTT NAP NETWORK: weekly episode refresh.
+# Every Monday 11:00 UTC (5:00 AM Central), re-reads each podcast's public RSS feed,
+# rewrites network/episodes.json on the live gh-pages branch, and commits only if it changed.
+# Uses the built-in GITHUB_TOKEN (no secrets). Run it by hand from the Actions tab too.
+name: Network weekly refresh
+on:
+  schedule:
+    - cron: "0 11 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: network-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the refresh script (main)
+        uses: actions/checkout@v4
+        with:
+          path: src
+      - name: Get the live site (gh-pages)
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh episodes.json from RSS
+        run: |
+          cp src/network/guide.json site/network/guide.json
+          python3 src/tools/network/refresh_episodes.py site/network
+      - name: Commit to gh-pages if anything changed
+        working-directory: site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git add network/episodes.json network/guide.json
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "Network: weekly episode refresh $(date -u +%Y-%m-%d)"
+          git push origin HEAD:gh-pages
