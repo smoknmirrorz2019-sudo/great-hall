@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MENFINITY Magazine | Menfinity Suits</title>
+<meta name="description" content="MENFINITY, the digital magazine of Menfinity Suits, a house of SmoknMirrorz A.C.T. (Artist Co-operative Trust).">
+<meta name="theme-color" content="#faf6ee">
+<link rel="stylesheet" href="mag.css">
+</head>
+<body>
+<header class="bar">
+  <a class="bar-mark" href="#cover">MENFINITY</a>
+  <nav class="bar-nav">
+    <a href="#contents">Contents</a>
+    <a href="#lookbook">Lookbook</a>
+    <a href="../">The House</a>
+    <a href="../book/">House Book</a>
+  </nav>
+</header>
+
+<main>
+  <section class="reader" id="reader" aria-label="Magazine pages">
+    <div class="track" id="track"></div>
+    <button class="turn prev" id="prev" aria-label="Previous page">&#8249;</button>
+    <button class="turn next" id="next" aria-label="Next page">&#8250;</button>
+    <div class="folio" id="folio" aria-live="polite"></div>
+  </section>
+
+  <section class="lookbook" id="lookbook">
+    <header class="lb-head">
+      <p class="kicker">The Index</p>
+      <h2>Lookbook</h2>
+      <p class="lb-dek">Every look in this issue. Tap any image to see it full screen.</p>
+      <div class="chips" id="chips"></div>
+    </header>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <footer class="colophon">
+    <p class="mast">MENFINITY</p>
+    <p>Published by Menfinity Suits, a house of SmoknMirrorz A.C.T. (Artist Co-operative Trust).</p>
+    <p><a href="../">Return to the House</a> &middot; <a href="../book/">Read the House Book</a> &middot; <a href="#cover">Back to the cover</a></p>
+  </footer>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-screen look" hidden>
+  <button class="lx-close" id="lxClose" aria-label="Close">&times;</button>
+  <button class="lx-nav lx-prev" id="lxPrev" aria-label="Previous look">&#8249;</button>
+  <figure class="lx-fig">
+    <img id="lxImg" alt="">
+    <figcaption><span class="lx-dept" id="lxDept"></span><strong id="lxTitle"></strong><span id="lxCap"></span><span class="lx-count" id="lxCount"></span></figcaption>
+  </figure>
+  <button class="lx-nav lx-next" id="lxNext" aria-label="Next look">&#8250;</button>
+</div>
+
+<script src="looks.js"></script>
+<script src="mag.js"></script>
+</body>
+</html>
