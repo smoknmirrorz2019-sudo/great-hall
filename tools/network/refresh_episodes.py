@@ -7,8 +7,8 @@ pointing straight at the publisher's own enclosure URL (nothing is re-hosted).
 
 Usage: python3 refresh_episodes.py [path/to/network]   (default: ./network)
 
-A feed that fails to load, or has no audio enclosures, is dropped from this
-week's episodes.json and listed under "dropped". If most feeds fail at once
+A feed that fails to load, or has no audio enclosures, is listed under "dropped";
+it keeps its previous episodes for up to MAX_MISSES weekly runs in a row, then drops out. If most feeds fail at once
 (a network problem, not dead feeds), the old file is kept and nothing is written.
 """
 import json, os, sys, re, html, datetime, concurrent.futures as cf
@@ -16,6 +16,7 @@ import urllib.request, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
 PER_SHOW = 3
+MAX_MISSES = 4
 UA = "Mozilla/5.0 (compatible; DirtttNapNetwork/1.0; +https://smoknmirrorz2019-sudo.github.io/great-hall/network/)"
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
 
@@ -99,18 +100,32 @@ def main():
                 shows.append(f.result())
             except Exception as e:
                 dropped.append(dict(name=s["name"], feed=s["feed"], why=str(e)[:120]))
+    # A feed that fails keeps last week's episodes for up to MAX_MISSES runs in a row
+    # (some hosts block cloud runners now and then); after that it is dropped as dead.
+    path = os.path.join(folder, "episodes.json")
+    try:
+        old = {x["name"]: x for x in json.load(open(path, encoding="utf-8")).get("shows", [])}
+    except Exception:
+        old = {}
+    for d in dropped[:]:
+        prev = old.get(d["name"])
+        misses = (prev or {}).get("misses", 0) + 1
+        if prev and misses < MAX_MISSES:
+            prev["misses"] = misses
+            shows.append(prev)
+            d["kept_previous"] = True
     order = {s["name"]: i for i, (s, _) in enumerate(jobs)}
     shows.sort(key=lambda x: order[x["name"]])
     dropped.sort(key=lambda x: order[x["name"]])
-    print(f"{len(shows)} feeds ok, {len(dropped)} dropped")
+    fresh = len(shows) - sum(1 for d in dropped if d.get("kept_previous"))
+    print(f"{fresh} feeds ok, {len(dropped)} failed")
     for d in dropped:
-        print("  dropped:", d["name"], "-", d["why"])
-    if len(shows) < len(jobs) / 2:
+        print("  failed:", d["name"], "-", d["why"], "(kept last week's episodes)" if d.get("kept_previous") else "(dropped)")
+    if fresh < len(jobs) / 2:
         print("Most feeds failed at once; keeping the previous episodes.json.")
         return 0
     out = dict(updated=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                shows=shows, dropped=dropped)
-    path = os.path.join(folder, "episodes.json")
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)
     print("wrote", path)
