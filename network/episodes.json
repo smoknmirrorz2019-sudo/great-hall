@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:04:16Z",
+ "updated": "2026-12-31T01:23:54Z",
  "shows": [
   {
    "name": "This is Cohousing (The Cohousing Company)",
@@ -271,7 +271,8 @@
      "duration": "111",
      "link": "https://taoismteachings.substack.com/p/the-tao-te-ching-podcast-chapter-911"
     }
-   ]
+   ],
+   "misses": 1
   },
   {
    "name": "The Tao Te Ching for Everyday Living",
@@ -1056,5 +1057,12 @@
    ]
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "name": "Words of Taoism",
+   "feed": "https://api.substack.com/feed/podcast/2742048.rss",
+   "why": "HTTP Error 403: Forbidden",
+   "kept_previous": true
+  }
+ ]
 }
