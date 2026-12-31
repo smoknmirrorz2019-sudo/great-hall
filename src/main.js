@@ -42,6 +42,13 @@ const colorOf = (k) => PALETTE[k] || PALETTE.white;
 const ui = createUI({ isTouch, hints: HINTS, brand: BRAND, plaque: PLAQUE });
 const audio = createAudio();
 
+// ---------------------------------------------------------------- the launch film on the front door
+// First visit shows the poster with Play the Film / Enter the Hall (see film.js); the arrival flight waits behind it.
+// A replay from "The Film" in the top bar rests the hall (no drawing, no sound) until the film closes.
+// public/film/film.js runs before this bundle and leaves window.__ghFilm; without it the hall simply has no film.
+const film = window.__ghFilm || { firstShown: false, isOpen: () => false, open() {}, close() {}, setHooks() {}, video: null };
+const filmFirst = !!film.firstShown;
+
 // ---------------------------------------------------------------- the Jewelry Studio overlay
 // Walking into the door, clicking it (or a framed piece), the Rooms menu, the tour or ?room=jewelry opens the studio
 // full screen inside the hall. While it is open the hall stops drawing and its sound rests.
@@ -915,7 +922,7 @@ const PATH = [
 ];
 const INTRO_LEN = 10.5;
 // optional hyperspace clip before the arrival flight (see intro.js for when it plays)
-const intro = createIntro({ enabled: introWanted({ params, high: HIGH, isTouch, shot: autoplayShots }), onDone: () => {} });
+const intro = createIntro({ enabled: !filmFirst && introWanted({ params, high: HIGH, isTouch, shot: autoplayShots }), onDone: () => {} });
 const state = {
   mode: 'intro', t: 0,
   yaw: 0, pitch: 0, pos: END_POSE.pos.clone(),
@@ -970,6 +977,7 @@ function ignite() {
 // ---------------------------------------------------------------- input
 const keys = new Set();
 window.addEventListener('keydown', (e) => {
+  if (film.isOpen()) return; // the film handles its own keys (Escape enters the hall)
   if (studio.isOpen()) return; // the overlay handles its own keys (Escape closes it)
   if (intro.active) { intro.skip(); return; }
   if (ui.isOpen()) { if (e.key === 'Escape') ui.close(); return; }
@@ -1020,6 +1028,21 @@ canvas.addEventListener('pointercancel', (e) => pointers.delete(e.pointerId));
 canvas.addEventListener('wheel', (e) => { e.preventDefault(); if (state.mode === 'free') { moveForward(-e.deltaY * 0.01); state.glide = null; } }, { passive: false });
 canvas.addEventListener('contextmenu', (e) => e.preventDefault());
 ui.onSkip(() => endIntro(true));
+
+// the film: replays rest the hall; the first-visit showing only holds the arrival flight (the hall keeps warming up behind it)
+let filmResting = false;
+film.setHooks({ open: () => {
+  if (state.mode !== 'intro' && !studio.isOpen()) { filmResting = true; app.autoRender = false; keys.clear(); state.glide = null; pointers.clear(); audio.pause(true); }
+}, close: () => {
+  if (filmResting) { filmResting = false; app.autoRender = true; app.renderNextFrame = true; audio.pause(false); }
+} });
+for (const id of ['film-btn', 'film-menu-btn']) {
+  document.getElementById(id).addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (ui.roomsOpen()) ui.closeRooms();
+    film.open({ autoplay: true });
+  });
+}
 
 function moveForward(amount) {
   const yaw = state.yaw * pc.math.DEG_TO_RAD;
@@ -1283,13 +1306,15 @@ let first = true, frames = 0, perfAcc = 0, perfN = 0, downgraded = false;
 app.on('update', (dt) => {
   dt = Math.min(dt, 0.05);
   // the Jewelry Studio overlay is open: the hall holds still and draws nothing until it closes
-  if (studio.isOpen()) { frames++; if (first && frames > 2) { first = false; ui.ready(); } return; }
+  // first visit: once the hall has drawn enough frames to warm up, it rests behind the opaque film overlay
+  if (!filmResting && film.isOpen() && !first && frames > 30 && !studio.isOpen()) { filmResting = true; app.autoRender = false; }
+  if (studio.isOpen() || filmResting) { frames++; if (first && frames > 2) { first = false; ui.ready(); } return; }
   state.time += dt;
   const t = state.time;
 
   // camera
   if (state.mode === 'intro') {
-    if (!intro.active) state.t += dt / INTRO_LEN;
+    if (!intro.active && !film.isOpen()) state.t += dt / INTRO_LEN;
     const u = ease(Math.min(1, state.t));
     const pos = catmull(PATH, u, 'pos');
     const tgt = catmull(PATH, u, 'target');
@@ -1500,6 +1525,6 @@ app.start();
   }
 }
 window.__hall = { app, state, ignite, endIntro, pickables, castRay, click, glideTo, ui, PORTALS: portalObjs, tier,
-  hq, casbah, organ, hangar, TOUR, intro, khephra, audio, NAV, mood, MOODS, openNewsroom, goRoom, openOfficeAt, greet, startTour, nextStop, endTour, tourState, ROOM_VIEW, camera, room: () => currentRoom,
+  hq, casbah, organ, hangar, TOUR, intro, film, khephra, audio, NAV, mood, MOODS, openNewsroom, goRoom, openOfficeAt, greet, startTour, nextStop, endTour, tourState, ROOM_VIEW, camera, room: () => currentRoom,
   studio, openJewelry, JEWEL, jewelTrig, loadJewelPieces, openAlley, alleyTrig, openMenfinity, menfTrig };
 if (autoplayShots) window.__hall.ready = true;

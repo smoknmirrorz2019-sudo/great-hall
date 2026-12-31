@@ -88,3 +88,9 @@ Test: `node tools/studio-alley-test.mjs hall,deeplink,lot,stage,phone [outdir] [
 ## IPFS package size and sealed edition
 
 See [the measured size report](report.md) and [build instructions](docs/SEALED-BUILD.md) for the complete optimized edition, an online-dependent hybrid, and the tiny doorway alternative. The current Unstoppable IPFS uploader cap has not been confirmed; these builds do not claim live upload acceptance.
+
+## The launch film (front door)
+
+`public/film/` holds the Great Hall launch film (`great-hall-film.mp4`, 32 s, 1920x1080 H.264 + AAC 128k, faststart, ~4.9 MB; web encode of the Bloodshot master) and its poster (`great-hall-film-poster.jpg`, the THE GREAT HALL title frame at 7.5 s). `public/film/film.js` is a small classic script that runs before the hall's bundle: on a first visit it shows the poster full screen with **Play the Film** and **Enter the Hall**. Play loads and plays the film inline with sound (only after the tap; `preload="none"`, nothing is fetched before Play). When it ends, or on Enter the Hall / Escape, it fades into the hall and `localStorage` `gh.filmSeen` remembers the visit. The arrival flight waits behind the poster, and the hall stops drawing behind it once warmed up. **The Film** in the top bar (icon only on phones) and **Watch the launch film** in the Rooms menu replay it; a replay rests the hall (no drawing, no sound) until it closes. `?film=1` forces the overlay, `?film=0` hides it; `?room=` deep links and `?shot` never show it on load. The old hyperspace intro is skipped on the visit the film is shown.
+
+Test: `node tools/film-test.mjs <width> <height> [touch|x] <phases>` (`a` first visit, play, skip; `c` Enter the Hall + return visit; `e` film end; `d` flight held then resumed; `b` top bar replay; `m` Rooms menu replay). `DIST=/path` serves another build folder.
