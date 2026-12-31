@@ -1,0 +1,812 @@
+{
+ "title": "DIRTTT NAP NETWORK",
+ "built": "2026-12-30",
+ "lanes": [
+  {
+   "name": "Community Access",
+   "blurb": "Public-access and community media stations, in the spirit of Brooklyn's BCAT: made by neighbors, for neighbors.",
+   "channels": [
+    {
+     "name": "Access Nashua",
+     "country": "US",
+     "website": "https://www.nashuanh.gov/825/Access-Nashua-Live-Stream"
+    },
+    {
+     "name": "Access Tuolumne",
+     "country": "US",
+     "website": "https://accesstuolumne.org/"
+    },
+    {
+     "name": "Access 19",
+     "country": "US",
+     "website": "https://montgomerycommunitymediatv.org/CablecastPublicSite/watch/3?channel=1"
+    },
+    {
+     "name": "Access 4 PAC",
+     "country": "US",
+     "website": "https://channel18vod.springfield.il.us/CablecastPublicSite/watch/4?channel=1"
+    },
+    {
+     "name": "AccessVision Channel 16",
+     "country": "US",
+     "website": "https://www.accessvision.tv/live-16"
+    },
+    {
+     "name": "BATV Public Channel",
+     "country": "US",
+     "website": "http://www.batvinc.org/publiclivestream.html"
+    },
+    {
+     "name": "Berks Community TV",
+     "country": "US",
+     "website": "https://www.bctv.org/"
+    },
+    {
+     "name": "BIG Community Channel",
+     "country": "US",
+     "website": "https://brooklineinteractive.org/live/"
+    },
+    {
+     "name": "CVC Public",
+     "country": "US",
+     "website": "https://www.cvcct.org/"
+    },
+    {
+     "name": "FC Public Media",
+     "country": "US",
+     "website": "https://www.fcpublicmedia.org/"
+    },
+    {
+     "name": "HCTV Public Access Channel",
+     "country": "US",
+     "website": "http://www.hudsonctv.com/CablecastPublicSite/watch-now?site=1"
+    },
+    {
+     "name": "HCTV Educational Access Channel",
+     "country": "US",
+     "website": "http://www.hudsonctv.com/CablecastPublicSite/?site=2"
+    },
+    {
+     "name": "Leominster TV Public",
+     "country": "US",
+     "website": "https://www.leominster.tv/"
+    },
+    {
+     "name": "Monroe Community Media Public Access Channel",
+     "country": "US",
+     "website": "https://www.monroecommunitymedia.org/"
+    },
+    {
+     "name": "Monroe Community Media Education Channel",
+     "country": "US",
+     "website": "https://www.monroecommunitymedia.org/"
+    },
+    {
+     "name": "Natick Public Access Channel",
+     "country": "US",
+     "website": "https://videoplayer.telvue.com/player/994DtmGEsi0VDYK3jJI2BJ72GfgNIpU2/categories/1296/stream/439"
+    },
+    {
+     "name": "Ontario Public Access Channel",
+     "country": "US",
+     "website": "https://www.ontarioca.gov/ontario-public-access-channel"
+    },
+    {
+     "name": "Sound View Community Media",
+     "country": "US",
+     "website": "https://videoplayer.telvue.com/player/TZ8khYX7RlRx6tH0saPsaK0nFpap97BM/home?autostart=false&showtabssearch=true"
+    },
+    {
+     "name": "White Plains Community Media",
+     "country": "US",
+     "website": null
+    },
+    {
+     "name": "CommunityTV Channel 189",
+     "country": "US",
+     "website": "https://www.tacm.tv/communitytvnow.asp"
+    },
+    {
+     "name": "Dublin Community Television",
+     "country": "IE",
+     "website": "https://www.dctv.ie/"
+    }
+   ]
+  },
+  {
+   "name": "People's News",
+   "blurb": "Independent and international newsrooms, beyond the usual cable lineup.",
+   "channels": [
+    {
+     "name": "Free Speech TV",
+     "country": "US",
+     "website": "https://freespeech.org/"
+    },
+    {
+     "name": "DW",
+     "country": "DE",
+     "website": "https://www.dw.com/"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "QA",
+     "website": "https://www.aljazeera.net/"
+    },
+    {
+     "name": "NHK World-Japan",
+     "country": "JP",
+     "website": "https://www3.nhk.or.jp/nhkworld/"
+    },
+    {
+     "name": "Arirang TV",
+     "country": "KR",
+     "website": "https://www.arirang.com/"
+    }
+   ]
+  },
+  {
+   "name": "Indigenous Voices",
+   "blurb": "Indigenous-run broadcasters from Turtle Island, Aotearoa and Taiwan.",
+   "channels": [
+    {
+     "name": "FNX",
+     "country": "US",
+     "website": "http://fnx.org/"
+    },
+    {
+     "name": "Whakaata Maori",
+     "country": "NZ",
+     "website": "https://www.maoritelevision.com/live"
+    },
+    {
+     "name": "Taiwan Indigenous TV",
+     "country": "TW",
+     "website": null
+    }
+   ]
+  },
+  {
+   "name": "Land, Farm and Homestead",
+   "blurb": "Growing, building, cooking and living on the land.",
+   "channels": [
+    {
+     "name": "Create",
+     "country": "US",
+     "website": "https://createtv.com/"
+    },
+    {
+     "name": "BBC Home & Garden",
+     "country": "US",
+     "website": "https://pluto.tv/en/live-tv/bbc-home"
+    },
+    {
+     "name": "Outdoor America",
+     "country": "US",
+     "website": "https://www.outdooramerica.tv/"
+    }
+   ]
+  },
+  {
+   "name": "Whole Earth Catalog",
+   "blurb": "Access to tools: science, nature, space and making.",
+   "channels": [
+    {
+     "name": "PBS",
+     "country": "US",
+     "website": "https://www.pbs.org/"
+    },
+    {
+     "name": "PBS Nature",
+     "country": "US",
+     "website": "https://watch.plex.tv/live-tv/channel/pbs-nature"
+    },
+    {
+     "name": "BBC Earth",
+     "country": "UK",
+     "website": null
+    },
+    {
+     "name": "WildEarth",
+     "country": "ZA",
+     "website": "https://wildearth.tv/"
+    },
+    {
+     "name": "Pluto TV Science",
+     "country": "US",
+     "website": "https://pluto.tv/en/live-tv/pluto-tv-science"
+    },
+    {
+     "name": "Popular Science",
+     "country": "US",
+     "website": null
+    },
+    {
+     "name": "Hobby Maker",
+     "country": "UK",
+     "website": "https://www.hobbymaker.co.uk/"
+    },
+    {
+     "name": "Curiosity NOW",
+     "country": "DE",
+     "website": "https://www.autentic.com/117/Channels.htm#curiosity_now"
+    },
+    {
+     "name": "MagellanTV Now",
+     "country": "US",
+     "website": "https://watch.plex.tv/live-tv/channel/magellantv-now"
+    },
+    {
+     "name": "Documentary+",
+     "country": "US",
+     "website": "https://docplus.com/live-channels"
+    }
+   ]
+  },
+  {
+   "name": "East and Spirit",
+   "blurb": "Tao, mantra, nature and stillness.",
+   "channels": [
+    {
+     "name": "CGTN Documentary",
+     "country": "CN",
+     "website": "https://www.cgtn.com/channel/documentary"
+    },
+    {
+     "name": "ZenLIFE by Stingray",
+     "country": "CA",
+     "website": "https://stingray.com/consumer/products/zen-life/"
+    },
+    {
+     "name": "Stingray Naturescape",
+     "country": "CA",
+     "website": "https://www.stingray.com/stingray-naturescape"
+    },
+    {
+     "name": "Better Life Nature Channel",
+     "country": "US",
+     "website": "https://betterlifetv.tv/"
+    },
+    {
+     "name": "Vedic",
+     "country": "IN",
+     "website": "https://www.aasthatv.tv/"
+    }
+   ]
+  },
+  {
+   "name": "Night Signals",
+   "blurb": "The late-night lane, for the Art Bell in all of us.",
+   "channels": [
+    {
+     "name": "Pluto TV Paranormal",
+     "country": "US",
+     "website": "https://pluto.tv/en/live-tv/pluto-tv-paranormal"
+    },
+    {
+     "name": "Paranormal State",
+     "country": "US",
+     "website": "https://pluto.tv/en/live-tv/paranormal-state-gb"
+    }
+   ]
+  },
+  {
+   "name": "Black Culture and Community",
+   "blurb": "Black film, culture, music and HBCU sports.",
+   "channels": [
+    {
+     "name": "ALLBLK Gems",
+     "country": "US",
+     "website": "https://allblk.tv/"
+    },
+    {
+     "name": "AfroLandTV",
+     "country": "US",
+     "website": "https://www.afrolandtv.com/"
+    },
+    {
+     "name": "Maverick Black Cinema",
+     "country": "US",
+     "website": "https://www.maverickentertainment.cc/"
+    },
+    {
+     "name": "HBCU-GO Sports",
+     "country": "US",
+     "website": "https://hbcugo.tv/"
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "name": "Intentional Living",
+   "sources": [
+    {
+     "name": "This is Cohousing (The Cohousing Company)",
+     "kind": "podcast",
+     "url": "https://anchor.fm/s/1101d9410/podcast/rss",
+     "why": "Hosted by architect Charles Durrett, who brought cohousing to the US.",
+     "feed": "https://anchor.fm/s/1101d9410/podcast/rss"
+    },
+    {
+     "name": "Tell Me More About Cohousing",
+     "kind": "podcast",
+     "url": "https://rss.buzzsprout.com/1721568.rss",
+     "why": "Weekly member conversations on day-to-day cohousing life; 200+ episodes.",
+     "feed": "https://rss.buzzsprout.com/1721568.rss"
+    },
+    {
+     "name": "Foundation for Intentional Community",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/channel/UC_bjpd6qhVcA1SuuF8pLRIg",
+     "why": "FIC (ic.org) virtual community tours and webinars; the movement's main US nonprofit."
+    },
+    {
+     "name": "Global Ecovillage Network",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@GlobalEcovillageNetwork",
+     "why": "International ecovillage network's talks and community profiles."
+    },
+    {
+     "name": "Earthaven Ecovillage Podcast",
+     "kind": "podcast",
+     "url": "https://rss.libsyn.com/shows/305144/destinations/2439068.xml",
+     "why": "Archive-quality: 12 interviews from a long-running NC ecovillage (last ep 2023).",
+     "feed": "https://rss.libsyn.com/shows/305144/destinations/2439068.xml"
+    }
+   ]
+  },
+  {
+   "name": "Co-op Economics",
+   "sources": [
+    {
+     "name": "Everything Co-op with Vernon Oakes",
+     "kind": "podcast",
+     "url": "https://feeds.soundcloud.com/users/soundcloud:users:381264350/sounds.rss",
+     "why": "Weekly co-op interviews since 2018; 450+ episodes.",
+     "feed": "https://feeds.soundcloud.com/users/soundcloud:users:381264350/sounds.rss"
+    },
+    {
+     "name": "Co-op Developer Stories (CooperationWorks!)",
+     "kind": "podcast",
+     "url": "https://media.rss.com/cooperative-developer-stories-cw/feed.xml",
+     "why": "From the national co-op developer network; practical how co-ops get built.",
+     "feed": "https://media.rss.com/cooperative-developer-stories-cw/feed.xml"
+    },
+    {
+     "name": "Upstream",
+     "kind": "podcast",
+     "url": "https://rss.libsyn.com/shows/435210/destinations/3632352.xml",
+     "why": "Interviews and documentaries on economic alternatives, co-ops and solidarity economy.",
+     "feed": "https://rss.libsyn.com/shows/435210/destinations/3632352.xml"
+    },
+    {
+     "name": "Democracy at Work (Richard D. Wolff)",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@democracyatwrk",
+     "why": "Economic Update and worker-co-op advocacy; also hosts Cooperation Jackson's Build & Fight series."
+    }
+   ]
+  },
+  {
+   "name": "Whole Earth Catalog",
+   "sources": [
+    {
+     "name": "Whole Earth Index (full scans)",
+     "kind": "archive",
+     "url": "https://wholeearth.info/",
+     "why": "Nearly complete high-res archive of the Catalog, CoEvolution Quarterly and Whole Earth Review, 1968-2002."
+    },
+    {
+     "name": "Internet Archive Whole Earth collection",
+     "kind": "archive",
+     "url": "https://archive.org/details/wholeearth",
+     "why": "Same scans hosted at archive.org; downloadable PDFs/EPUBs."
+    },
+    {
+     "name": "Long Now (Stewart Brand's foundation)",
+     "kind": "podcast",
+     "url": "https://longnow.org/podcast.xml",
+     "why": "Stewart Brand co-founded Long Now; 335 lectures, the living descendant of the Catalog's thinking.",
+     "feed": "https://longnow.org/podcast.xml"
+    },
+    {
+     "name": "The Long Now Foundation",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@LongNow",
+     "why": "Video versions of the Long Now talks."
+    }
+   ]
+  },
+  {
+   "name": "Tao",
+   "sources": [
+    {
+     "name": "Tao Talks with Derek Lin",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@taotalkswithdereklin",
+     "why": "Chapter-by-chapter Tao Te Ching lectures by a translator; weekly."
+    },
+    {
+     "name": "Damo Mitchell - Lotus Nei Gong",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@LotusNeiGong",
+     "why": "Daoist nei gong and classical practice from a long-established school."
+    },
+    {
+     "name": "Words of Taoism",
+     "kind": "podcast",
+     "url": "https://api.substack.com/feed/podcast/2742048.rss",
+     "why": "Plain-language Taoist reflections (wordsoftaoism.com).",
+     "feed": "https://api.substack.com/feed/podcast/2742048.rss"
+    },
+    {
+     "name": "The Tao Te Ching for Everyday Living",
+     "kind": "podcast",
+     "url": "https://rss.buzzsprout.com/732839.rss",
+     "why": "Archive-quality: complete 81-verse walkthrough (finished 2021).",
+     "feed": "https://rss.buzzsprout.com/732839.rss"
+    }
+   ]
+  },
+  {
+   "name": "Yantra and Mantra",
+   "sources": [
+    {
+     "name": "Tantra Illuminated with Dr. Christopher Wallis",
+     "kind": "podcast",
+     "url": "https://feeds.acast.com/public/shows/65aeff0ab5f0e200172e6f36",
+     "why": "Sanskrit scholar on classical Tantra, including mantra and yantra practice.",
+     "feed": "https://feeds.acast.com/public/shows/65aeff0ab5f0e200172e6f36"
+    },
+    {
+     "name": "Wisdom of the Sages",
+     "kind": "podcast",
+     "url": "https://rss.libsyn.com/shows/236501/destinations/1755320.xml",
+     "why": "Daily Bhakti-yoga show; mantra and kirtan tradition; 1,800+ episodes.",
+     "feed": "https://rss.libsyn.com/shows/236501/destinations/1755320.xml"
+    },
+    {
+     "name": "The Garland of Letters: Studies in the Mantra-Shastra (Woodroffe, 1922)",
+     "kind": "archive",
+     "url": "https://archive.org/details/in.ernet.dli.2015.274061",
+     "why": "Classic scholarly text on mantra theory; free full scan."
+    }
+   ]
+  },
+  {
+   "name": "I-Ching",
+   "sources": [
+    {
+     "name": "I Ching with Clarity (Hilary Barrett)",
+     "kind": "podcast",
+     "url": "https://www.onlineclarity.co.uk/feed/podcast/",
+     "why": "Long-standing I Ching teacher and translator working through real readings.",
+     "feed": "https://www.onlineclarity.co.uk/feed/podcast/"
+    },
+    {
+     "name": "Chicken Philosophy: I Ching (Wilhelm)",
+     "kind": "podcast",
+     "url": "https://edward-reib.com/cpicw.xml",
+     "why": "Reads the Wilhelm translation hexagram by hexagram.",
+     "feed": "https://edward-reib.com/cpicw.xml"
+    },
+    {
+     "name": "I Ching: The Book of Changes (James Legge, 1899)",
+     "kind": "archive",
+     "url": "https://archive.org/details/iching00jame",
+     "why": "Public-domain Legge translation; full scan."
+    }
+   ]
+  },
+  {
+   "name": "Traditional Chinese Medicine",
+   "sources": [
+    {
+     "name": "Qiological Podcast",
+     "kind": "podcast",
+     "url": "https://feeds.captivate.fm/qiological-podcast/",
+     "why": "Practitioner-to-practitioner conversations on East Asian medicine; 555 episodes.",
+     "feed": "https://feeds.captivate.fm/qiological-podcast/"
+    },
+    {
+     "name": "Chinese Medicine in the Modern World",
+     "kind": "podcast",
+     "url": "https://feeds.captivate.fm/chinese-medicine-in-the-modern-world/",
+     "why": "A Doctor of TCM on how TCM approaches modern conditions.",
+     "feed": "https://feeds.captivate.fm/chinese-medicine-in-the-modern-world/"
+    },
+    {
+     "name": "eLotus CEUs (Lotus Institute)",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@eLotusCEUs",
+     "why": "Free lectures from an acupuncture continuing-education provider; 1,000+ videos."
+    },
+    {
+     "name": "Yo San University of Traditional Chinese Medicine",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@yosanuniversity",
+     "why": "Accredited TCM graduate school; lectures and the 39GEN podcast."
+    }
+   ]
+  },
+  {
+   "name": "Indigenous Traditions",
+   "sources": [
+    {
+     "name": "All My Relations Podcast",
+     "kind": "podcast",
+     "url": "https://rss.buzzsprout.com/262196.rss",
+     "why": "Hosted by Matika Wilbur (Swinomish/Tulalip); relationship to land, ancestors and each other.",
+     "feed": "https://rss.buzzsprout.com/262196.rss"
+    },
+    {
+     "name": "Native America Calling",
+     "kind": "podcast",
+     "url": "https://www.nativeamericacalling.com/feed/podcast/",
+     "why": "Daily Native-produced national call-in show (Koahnic Broadcast).",
+     "feed": "https://www.nativeamericacalling.com/feed/podcast/"
+    },
+    {
+     "name": "Seedcast (Nia Tero)",
+     "kind": "podcast",
+     "url": "https://rss.buzzsprout.com/1206521.rss",
+     "why": "Archive-quality: Indigenous storytelling from around the world (last ep 2024).",
+     "feed": "https://rss.buzzsprout.com/1206521.rss"
+    },
+    {
+     "name": "Turtle Lodge",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@TurtleLodge",
+     "why": "Anishinaabe teaching centre (Elder Dave Courchene's lodge); Knowledge Keeper teachings."
+    }
+   ]
+  },
+  {
+   "name": "Blockchain (technical)",
+   "sources": [
+    {
+     "name": "Zero Knowledge Podcast",
+     "kind": "podcast",
+     "url": "https://feeds.captivate.fm/zeroknowledge/",
+     "why": "Deep technical interviews on cryptography and protocol engineering.",
+     "feed": "https://feeds.captivate.fm/zeroknowledge/"
+    },
+    {
+     "name": "Epicenter",
+     "kind": "podcast",
+     "url": "https://anchor.fm/s/10901e500/podcast/rss",
+     "why": "Long-running in-depth interviews on the technical and social side of blockchains.",
+     "feed": "https://anchor.fm/s/10901e500/podcast/rss"
+    },
+    {
+     "name": "MIT OCW 15.S12 Blockchain and Money (2018)",
+     "kind": "archive",
+     "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/",
+     "why": "Full free MIT course with lecture videos."
+    },
+    {
+     "name": "MIT OCW MAS.S62 Cryptocurrency Engineering and Design (2018)",
+     "kind": "archive",
+     "url": "https://ocw.mit.edu/courses/mas-s62-cryptocurrency-engineering-and-design-spring-2018/",
+     "why": "Engineering-level MIT course; how the systems actually work."
+    }
+   ]
+  },
+  {
+   "name": "Raspberry Pi",
+   "sources": [
+    {
+     "name": "The Raspberry Pi Podcast (official)",
+     "kind": "podcast",
+     "url": "https://anchor.fm/s/11214d4e0/podcast/rss",
+     "why": "Raspberry Pi's own podcast (new, 5 episodes so far).",
+     "feed": "https://anchor.fm/s/11214d4e0/podcast/rss"
+    },
+    {
+     "name": "Jeff Geerling",
+     "kind": "podcast",
+     "url": "https://feeds.megaphone.fm/jeff-geerling",
+     "why": "Audio of Jeff Geerling's Pi and homelab videos; the best-known Pi tester.",
+     "feed": "https://feeds.megaphone.fm/jeff-geerling"
+    },
+    {
+     "name": "Raspberry Pi (official)",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@raspberrypi",
+     "why": "Official projects, product launches and tutorials."
+    },
+    {
+     "name": "Raspberry Pi Official Magazine (back issues)",
+     "kind": "archive",
+     "url": "https://magazine.raspberrypi.com/issues",
+     "why": "Formerly The MagPi; back-issue archive (magpi.raspberrypi.com redirects here)."
+    }
+   ]
+  },
+  {
+   "name": "Meshtastic and LoRa",
+   "sources": [
+    {
+     "name": "The Comms Channel",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@The_Comms_Channel",
+     "why": "Getting Started and Advanced Meshtastic series; widely recommended."
+    },
+    {
+     "name": "Ham Radio 2.0",
+     "kind": "podcast",
+     "url": "https://www.spreaker.com/show/2042782/episodes/feed",
+     "why": "Weekly ham radio show that covers Meshtastic often.",
+     "feed": "https://www.spreaker.com/show/2042782/episodes/feed"
+    },
+    {
+     "name": "Hackaday Podcast",
+     "kind": "podcast",
+     "url": "https://rss.libsyn.com/shows/305027/destinations/2437685.xml",
+     "why": "Weekly hardware hacking roundup; LoRa/mesh projects regularly.",
+     "feed": "https://rss.libsyn.com/shows/305027/destinations/2437685.xml"
+    },
+    {
+     "name": "FOSDEM 2025: Meshtastic, off-grid communication for everyone",
+     "kind": "archive",
+     "url": "https://archive.org/details/fosdem-2025-Thomas_G_ottgens_Meshtastic_off_grid_communication_for_everyone",
+     "why": "Conference talk recording from a Meshtastic contributor."
+    }
+   ]
+  },
+  {
+   "name": "Pirate Radio",
+   "sources": [
+    {
+     "name": "The Shortwave Radio Audio Archive",
+     "kind": "podcast",
+     "url": "https://shortwavearchive.com/archive?format=rss",
+     "why": "Off-air shortwave recordings, pirates included; long-running.",
+     "feed": "https://shortwavearchive.com/archive?format=rss",
+     "note": "Listener-recorded off-air archive, not official releases."
+    },
+    {
+     "name": "Irish Pirate Radio Audio Archive (pirate.ie)",
+     "kind": "podcast",
+     "url": "https://pirate.ie/archive/feed/podcast/",
+     "why": "Digitised Irish pirate radio tapes with station histories; new items daily.",
+     "feed": "https://pirate.ie/archive/feed/podcast/",
+     "note": "Independent listener archive of off-air tapes, not official releases."
+    },
+    {
+     "name": "Shortwave Pirate Radio (archive.org) + continuation",
+     "kind": "archive",
+     "url": "https://archive.org/details/ShortwavePirateRadio",
+     "why": "Hundreds of off-air pirate recordings 1990s-2011; part 2 at archive.org/details/ShortwavePirateRadioCont.",
+     "note": "Listener uploads of off-air recordings on archive.org, not official releases."
+    },
+    {
+     "name": "UK Pirate Radio archive",
+     "kind": "archive",
+     "url": "https://ukpirateradio.co.uk/",
+     "why": "Independent archive of 1,400 British pirate stations, offshore ships to tower blocks.",
+     "note": "Independent archive of off-air history, not official releases."
+    }
+   ]
+  },
+  {
+   "name": "Art Bell and Kin",
+   "sources": [
+    {
+     "name": "The Art Bell Archive",
+     "kind": "podcast",
+     "url": "https://artbellarchive.org/podcast.xml",
+     "why": "Unofficial fan archive: Art Bell shows in date order, one added daily.",
+     "feed": "https://artbellarchive.org/podcast.xml",
+     "note": "Fan archive: unofficial uploads of Art Bell broadcasts, not an official release."
+    },
+    {
+     "name": "The Best of Coast to Coast AM",
+     "kind": "podcast",
+     "url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/61c1535a-56bb-431a-ad6b-ae2b00350f5c/b95f0c24-c199-4939-b52c-ae2b00350f65/podcast.rss",
+     "why": "Official iHeart feed of the show Art Bell founded, now hosted by George Noory.",
+     "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/61c1535a-56bb-431a-ad6b-ae2b00350f5c/b95f0c24-c199-4939-b52c-ae2b00350f65/podcast.rss"
+    },
+    {
+     "name": "The Paranormal Podcast (Jim Harold)",
+     "kind": "podcast",
+     "url": "https://feeds.megaphone.fm/JIMHAROLDMEDIALLC5311493271",
+     "why": "Long-running interview show in the same vein.",
+     "feed": "https://feeds.megaphone.fm/JIMHAROLDMEDIALLC5311493271"
+    },
+    {
+     "name": "The Ultimate Art Bell Collection (archive.org)",
+     "kind": "archive",
+     "url": "https://archive.org/details/the-ultimate-art-bell-collection_202201",
+     "why": "Biggest archive of Coast to Coast, Dreamland and Dark Matter episodes.",
+     "note": "Fan upload on archive.org of broadcast recordings, not an official release."
+    },
+    {
+     "name": "Art Bell - Midnight in the Desert (2015, archive.org)",
+     "kind": "archive",
+     "url": "https://archive.org/details/Art-Bell_Midnight_In_the_Desert",
+     "why": "Art Bell's last show, 99 episodes.",
+     "note": "Fan upload on archive.org of broadcast recordings, not an official release."
+    }
+   ]
+  },
+  {
+   "name": "Community Cable (BRIC, BCAT and peers)",
+   "sources": [
+    {
+     "name": "BRIC TV",
+     "kind": "web",
+     "url": "https://bricartsmedia.org/tv-films-podcasts/bric-tv/",
+     "why": "BRIC's own Watch Now page: Brooklyn news, arts and music."
+    },
+    {
+     "name": "BCAT TV (Brooklyn public access)",
+     "kind": "web",
+     "url": "https://bricartsmedia.org/tv-films-podcasts/bcat-tv/",
+     "why": "Community-produced channels 1, 2, 3 and HD, on air since 1990."
+    },
+    {
+     "name": "BRIC TV",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@BRICTV",
+     "why": "BRIC TV on demand plus its YouTube live stream."
+    },
+    {
+     "name": "MNN Manhattan Neighborhood Network: Watch Live",
+     "kind": "web",
+     "url": "https://www.mnn.org/watch-live",
+     "why": "Manhattan's public-access channels streamed live."
+    },
+    {
+     "name": "Milwaukee City Channel",
+     "kind": "web",
+     "url": "https://city.milwaukee.gov/cityclerk/CityChannel",
+     "why": "Milwaukee's government-access channel; live streams and archived meetings."
+    }
+   ]
+  },
+  {
+   "name": "Black Homesteads, Farms and Co-ops",
+   "sources": [
+    {
+     "name": "Federation of Southern Cooperatives",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@FederationSouthernCooperatives",
+     "why": "Black farmer co-op federation since 1967; land retention and heirs' property."
+    },
+    {
+     "name": "Jackson Rising (Cooperation Jackson)",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@jacksonrising",
+     "why": "Jackson, MS solidarity-economy network; Build & Fight series."
+    },
+    {
+     "name": "Soul Fire Farm",
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@SoulFireFarm",
+     "why": "Black-led farm and training centre (Leah Penniman); farm skillshares."
+    },
+    {
+     "name": "Collective Courage: A Conversation on Cooperation in African-American Communities (2014)",
+     "kind": "archive",
+     "url": "https://archive.org/details/Collective_Courage_-_A_Conversation_on_Cooperation_in_African-American_Communities",
+     "why": "Talk with Jessica Gordon Nembhard, author of the standard history of Black co-ops."
+    },
+    {
+     "name": "Black Yield Podcast",
+     "kind": "podcast",
+     "url": "https://rss.buzzsprout.com/1509811.rss",
+     "why": "Archive-quality: Black land and food sovereignty (last ep 2022).",
+     "feed": "https://rss.buzzsprout.com/1509811.rss"
+    },
+    {
+     "name": "Women In Cooperation: Co-op Queens - Herstory In Black",
+     "kind": "podcast",
+     "url": "https://media.rss.com/icm/feed.xml",
+     "why": "Short 2025 series on Black women in the co-op movement.",
+     "feed": "https://media.rss.com/icm/feed.xml"
+    }
+   ]
+  }
+ ]
+}

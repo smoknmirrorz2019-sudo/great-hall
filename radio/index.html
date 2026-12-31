@@ -122,6 +122,12 @@ svg[hidden]{display:none!important}
 input[type=range]{flex:1;accent-color:var(--gold-ink);height:44px;min-width:100px;cursor:pointer}
 .player-msg{margin-top:16px;font-size:17px;color:var(--ink-2);min-height:1.6em}
 .player-msg strong{color:var(--ink)}
+.tune-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:18px}
+.tune-row .btn{font-size:17px}
+#tuneIn{min-width:170px}
+.via-line{margin-top:8px;font-family:var(--mono);font-size:14px;letter-spacing:.06em;color:var(--blue-ink);min-height:1.4em}
+.via-line a{color:var(--blue-ink)}
+.doors-row{display:flex;flex-wrap:wrap;gap:4px 20px}
 .studio-card{border-radius:24px;overflow:hidden;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column}
 .studio-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .studio-card div{padding:20px 22px 24px}
@@ -256,6 +262,7 @@ footer{background:var(--cream-2);color:var(--ink);border-top:1px solid var(--lin
       <a class="nav" href="#listen">Listen</a>
       <a class="nav" href="#news">News</a>
       <a class="nav" href="#archive">Archive</a>
+      <a class="nav" href="../network/">Network</a>
       <button id="menuBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="deckOverlay">
         <span id="menuBtnText">Menu</span>
       </button>
@@ -326,7 +333,13 @@ footer{background:var(--cream-2);color:var(--ink);border-top:1px solid var(--lin
               <input type="range" id="volume" min="0" max="100" value="80" aria-label="Volume">
             </div>
           </div>
-          <p class="player-msg" id="playerMsg" role="status" aria-live="polite">The 24/7 stream is being wired up. The archive tapes are on the shelf below while you wait.</p>
+          <div class="tune-row">
+            <button class="btn primary" id="tuneIn" type="button">&#9654; Tune In</button>
+            <button class="btn" id="nextShow" type="button" hidden>Next show &#9654;&#9654;</button>
+            <a class="text-link" href="../network/">DIRTTT NAP NETWORK &rarr;</a>
+          </div>
+          <p class="player-msg" id="playerMsg" role="status" aria-live="polite">The 24/7 stream is being wired up. Tap Tune In to hear the newest shows from the DIRTTT NAP NETWORK while you wait.</p>
+          <p class="via-line" id="viaLine"></p>
         </div>
         <figure class="studio-card">
           <picture>
@@ -421,7 +434,7 @@ footer{background:var(--cream-2);color:var(--ink);border-top:1px solid var(--lin
   <div class="shell footer-inner">
     <span>SMOKNMIRRORZ A.C.T. PRESENTS [ DIRTTT NAP RADIO ]</span>
     <span>WDNR 66.6 FM · ALL SIGNALS ARCHIVED</span>
-    <a href="https://smoknmirrorz2019-sudo.github.io/great-hall/newsroom/" target="_blank" rel="noopener">DIRTTT NAP NEWS ↗</a>
+    <span class="doors-row"><a href="../">&larr; Great Hall</a><a href="../network/">DIRTTT NAP NETWORK</a><a href="../directory/">Master Directory</a><a href="https://smoknmirrorz2019-sudo.github.io/great-hall/newsroom/" target="_blank" rel="noopener">DIRTTT NAP NEWS ↗</a></span>
   </div>
 </footer>
 
@@ -440,6 +453,7 @@ footer{background:var(--cream-2);color:var(--ink);border-top:1px solid var(--lin
     </div>
     <div class="menu-foot">
       <a class="text-link" href="https://smoknmirrorz2019-sudo.github.io/great-hall/newsroom/" target="_blank" rel="noopener">The newsroom ↗</a>
+      <a class="text-link" href="../network/">The Network →</a>
       <div class="keys" aria-hidden="true"><i></i><i></i><i></i></div>
     </div>
   </nav>
@@ -583,9 +597,57 @@ const TAPE_AUDIO = {};
     playBtn.setAttribute('aria-label', playing ? 'Pause live stream' : 'Play live stream');
   }
 
+  /* ---------- Network queue (plays only while STREAM_URL is empty) ----------
+     Rotates the newest episode of each DIRTTT NAP NETWORK podcast, straight from
+     each publisher's own feed (../network/episodes.json, refreshed weekly).
+     Once STREAM_URL is set, the live stream takes over this same player. */
+  const tuneBtn = $('#tuneIn'), nextBtn = $('#nextShow'), via = $('#viaLine');
+  let queue = null, qi = -1;
+  async function loadQueue(){
+    if (queue) return queue;
+    const r = await fetch('../network/episodes.json', {cache:'no-cache'});
+    const d = await r.json();
+    queue = (d.shows || []).filter(s => !s.note && s.episodes && s.episodes.length)
+      .map(s => ({show:s.name, publisher:s.publisher, site:s.site, ep:s.episodes[0]}))
+      .sort((a,b) => (b.ep.date||'').localeCompare(a.ep.date||''));
+    return queue;
+  }
+  function esc(t){ return String(t||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+  function labelQueue(it){
+    now.textContent = it.show + ' \u2014 ' + it.ep.title;
+    via.innerHTML = 'via ' + esc(it.publisher) + (/^https?:\/\//.test(it.site||'') ? ' \u00b7 <a href="' + esc(it.site) + '" target="_blank" rel="noopener">show\u2019s site \u2197</a>' : '') + ' \u00b7 <a href="../network/">more on the Network</a>';
+  }
+  async function playQueue(i){
+    try { await loadQueue(); } catch (e) { setState('error','Network offline'); msg.textContent = "The Network shelf didn't load. Try again in a moment."; return; }
+    if (!queue.length) { msg.textContent = 'The Network shelf is empty right now.'; return; }
+    qi = ((i % queue.length) + queue.length) % queue.length;
+    const it = queue[qi];
+    setState('connecting','Tuning in…'); labelQueue(it);
+    msg.innerHTML = '<strong>Playing from the DIRTTT NAP NETWORK</strong> while the WDNR stream warms up. Show ' + (qi + 1) + ' of ' + queue.length + '.';
+    nextBtn.hidden = false;
+    audio.src = it.ep.audio;
+    try { await audio.play(); }
+    catch (err) { setState('error','Signal lost'); msg.textContent = "That show didn't start. Tap Next show to try another."; }
+  }
+  function toggleQueue(){
+    if (audio.paused || badge.dataset.state === 'error' || qi < 0) {
+      if (qi >= 0 && audio.getAttribute('src') && badge.dataset.state !== 'error') { setState('connecting','Tuning in…'); audio.play().catch(() => {}); }
+      else playQueue(qi < 0 ? 0 : qi);
+    } else { audio.pause(); msg.textContent = 'Paused. Tap play or Tune In to pick back up.'; }
+  }
+
   if (!hasStream) {
     setState('soon', 'Stream coming soon');
+    audio = new Audio(); audio.preload = 'none'; audio.volume = vol.value / 100;
+    audio.addEventListener('playing', () => setState('live','Network queue'));
+    audio.addEventListener('waiting', () => setState('connecting','Tuning in…'));
+    audio.addEventListener('pause', () => { if (badge.dataset.state !== 'error' && !audio.ended) setState('paused','Paused'); });
+    audio.addEventListener('ended', () => playQueue(qi + 1));
+    audio.addEventListener('error', () => { if (!audio.getAttribute('src')) return; setState('error','Signal lost'); msg.textContent = "That show isn't answering. Moving to the next one."; setTimeout(() => playQueue(qi + 1), 1500); });
+    tuneBtn.addEventListener('click', toggleQueue);
+    nextBtn.addEventListener('click', () => playQueue(qi + 1));
   } else {
+    tuneBtn.addEventListener('click', () => playBtn.click());
     audio = new Audio(); audio.preload = 'none'; audio.volume = vol.value / 100;
     audio.addEventListener('playing', () => { setState('live','Live'); now.textContent = 'LIVE: DIRTTT NAP RADIO · WDNR 66.6 FM'; msg.textContent = 'You are tuned in to WDNR 66.6 FM.'; });
     audio.addEventListener('waiting', () => setState('connecting','Tuning in…'));
@@ -596,10 +658,7 @@ const TAPE_AUDIO = {};
   }
 
   playBtn.addEventListener('click', async () => {
-    if (!hasStream) {
-      msg.innerHTML = '<strong>Stream coming soon.</strong> The live broadcast isn\u2019t on air yet. Pull a tape from the archive below while the station warms up.';
-      return;
-    }
+    if (!hasStream) { toggleQueue(); return; }
     if (audio.paused || badge.dataset.state === 'error') {
       setState('connecting','Tuning in…'); msg.textContent = 'Tuning in…';
       audio.src = STREAM_URL.trim() + (STREAM_URL.includes('?') ? '&' : '?') + 't=' + Date.now();

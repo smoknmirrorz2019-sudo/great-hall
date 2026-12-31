@@ -1,0 +1,1060 @@
+{
+ "updated": "2026-12-31T01:04:16Z",
+ "shows": [
+  {
+   "name": "This is Cohousing (The Cohousing Company)",
+   "subject": "Intentional Living",
+   "publisher": "The Cohousing Company",
+   "site": "https://www.cohousingco.com/",
+   "feed": "https://anchor.fm/s/1101d9410/podcast/rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "This is Cohousing | EP 22 | Beyond Consensus: Building Harmony in the Face of Conflict",
+     "date": "2026-12-24",
+     "audio": "https://anchor.fm/s/1101d9410/podcast/play/132161145/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440453456-44100-2-f0656fc3c6f148.m4a",
+     "type": "audio/x-m4a",
+     "duration": "00:49:55",
+     "link": "https://podcasters.spotify.com/pod/show/thecohousingpodcast/episodes/This-is-Cohousing--EP-22--Beyond-Consensus-Building-Harmony-in-the-Face-of-Conflict-e3uvo5p"
+    },
+    {
+     "title": "This is Cohousing | Ep 21 | The Wisdom of Belonging: How We Heal Together with Michael Stone",
+     "date": "2026-12-14",
+     "audio": "https://anchor.fm/s/1101d9410/podcast/play/131203853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F439139392-44100-2-2958f427bf629.m4a",
+     "type": "audio/x-m4a",
+     "duration": "00:34:20",
+     "link": "https://podcasters.spotify.com/pod/show/thecohousingpodcast/episodes/This-is-Cohousing--Ep-21--The-Wisdom-of-Belonging-How-We-Heal-Together-with-Michael-Stone-e3u2had"
+    },
+    {
+     "title": "This is Cohousing | Ep 20 | New Ground Cohousing: Our Later Years, Together with Rachel Douglas",
+     "date": "2026-12-01",
+     "audio": "https://anchor.fm/s/1101d9410/podcast/play/130416185/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438046139-44100-2-b5b2d5bdcf9b5.m4a",
+     "type": "audio/x-m4a",
+     "duration": "00:49:28",
+     "link": "https://podcasters.spotify.com/pod/show/thecohousingpodcast/episodes/This-is-Cohousing--Ep-20--New-Ground-Cohousing-Our-Later-Years--Together-with-Rachel-Douglas-e3tag3p"
+    }
+   ]
+  },
+  {
+   "name": "Tell Me More About Cohousing",
+   "subject": "Intentional Living",
+   "publisher": "Lynn Morstead & Kelli Soika",
+   "site": "https://www.buzzsprout.com/1721568",
+   "feed": "https://rss.buzzsprout.com/1721568.rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "S4 Episode 20 - Hello! Connecting construction to a live community",
+     "date": "2026-06-02",
+     "audio": "https://www.buzzsprout.com/1721568/episodes/19281720-s4-episode-20-hello-connecting-construction-to-a-live-community.mp3",
+     "type": "audio/mpeg",
+     "duration": "1244",
+     "link": ""
+    },
+    {
+     "title": "S4 Episode 19 - Living in cohousing at all stages of life",
+     "date": "2026-02-27",
+     "audio": "https://www.buzzsprout.com/1721568/episodes/18761087-s4-episode-19-living-in-cohousing-at-all-stages-of-life.mp3",
+     "type": "audio/mpeg",
+     "duration": "1956",
+     "link": ""
+    },
+    {
+     "title": "S4 Episode 18 - 2026 Update - What is going on in Houston!?",
+     "date": "2026-02-13",
+     "audio": "https://www.buzzsprout.com/1721568/episodes/18678522-s4-episode-18-2026-update-what-is-going-on-in-houston.mp3",
+     "type": "audio/mpeg",
+     "duration": "1420",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "name": "Earthaven Ecovillage Podcast",
+   "subject": "Intentional Living",
+   "publisher": "Earthaven Ecovillage",
+   "site": "http://soil-podcast.libsyn.com/website",
+   "feed": "https://rss.libsyn.com/shows/305144/destinations/2439068.xml",
+   "note": "",
+   "episodes": [
+    {
+     "title": "On Storytelling with Doug Elliott",
+     "date": "2023-07-24",
+     "audio": "https://traffic.libsyn.com/secure/soil-podcast/doug-lia_mixdown2.mp3?dest-id=2439068",
+     "type": "audio/mpeg",
+     "duration": "21:46",
+     "link": "https://www.earthaven.org/earthaven-education/podcast/on-storytelling-with-doug-elliott/"
+    },
+    {
+     "title": "My Journey with Natural Building with Mollie Curry",
+     "date": "2022-08-12",
+     "audio": "https://traffic.libsyn.com/secure/soil-podcast/mollie-podcast.mp3?dest-id=2439068",
+     "type": "audio/mpeg",
+     "duration": "33:29",
+     "link": "https://schoolofintegratedliving.org/natural-building-journey-mollie-curry"
+    },
+    {
+     "title": "Creating Culture and Community Through Ritual with Kaitlin Ilya Wolf",
+     "date": "2022-07-03",
+     "audio": "https://traffic.libsyn.com/secure/soil-podcast/kaitlin-podcast-mono.mp3?dest-id=2439068",
+     "type": "audio/mpeg",
+     "duration": "29:24",
+     "link": "https://www.earthaven.org/earthaven-education/podcast/creating-culture-and-community-through-ritual-with-kaitlin-ilya-wolf"
+    }
+   ]
+  },
+  {
+   "name": "Everything Co-op with Vernon Oakes",
+   "subject": "Co-op Economics",
+   "publisher": "Everything Co-op",
+   "site": "https://soundcloud.com/user-913981455",
+   "feed": "https://feeds.soundcloud.com/users/soundcloud:users:381264350/sounds.rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "The Cooperative Journey of Kimberly Britt: From Food Justice to Cooperative Economic Development",
+     "date": "2026-12-18",
+     "audio": "https://feeds.soundcloud.com/stream/2459369592-user-913981455-the-cooperative-journey-of.mp3",
+     "type": "audio/mpeg",
+     "duration": "00:55:22",
+     "link": "https://soundcloud.com/user-913981455/the-cooperative-journey-of"
+    },
+    {
+     "title": "Cristine Nardi: Building Stronger Communities Through Cooperative Development",
+     "date": "2026-11-20",
+     "audio": "https://feeds.soundcloud.com/stream/2441504067-user-913981455-cristine-nardi-building.mp3",
+     "type": "audio/mpeg",
+     "duration": "00:50:52",
+     "link": "https://soundcloud.com/user-913981455/cristine-nardi-building"
+    },
+    {
+     "title": "Adria Powell, Peggy Powell & Rick Surpin discuss the Legacy of CHCA, and the Power of Cooperative Homecare",
+     "date": "2026-11-08",
+     "audio": "https://feeds.soundcloud.com/stream/2434539792-user-913981455-adria-powell-peggy-powell-rick.mp3",
+     "type": "audio/mpeg",
+     "duration": "00:53:13",
+     "link": "https://soundcloud.com/user-913981455/adria-powell-peggy-powell-rick"
+    }
+   ]
+  },
+  {
+   "name": "Co-op Developer Stories (CooperationWorks!)",
+   "subject": "Co-op Economics",
+   "publisher": "CooperationWorks!",
+   "site": "https://rss.com/podcasts/cooperative-developer-stories-cw",
+   "feed": "https://media.rss.com/cooperative-developer-stories-cw/feed.xml",
+   "note": "",
+   "episodes": [
+    {
+     "title": "17-Systems building for cooperation with Kristin Forde Hurckes",
+     "date": "2026-12-15",
+     "audio": "https://content.rss.com/episodes/398224/3414614/cooperative-developer-stories-cw/2026_12_14_01_08_25_b50075cf-1c8f-425c-9b5d-37d8555fe923.mp3",
+     "type": "audio/mpeg",
+     "duration": "2031",
+     "link": "https://rss.com/podcasts/cooperative-developer-stories-cw/3414614"
+    },
+    {
+     "title": "16 - The Power of Strategic Patience: Building the Road for Future Cooperators with Mavery Davis",
+     "date": "2026-12-08",
+     "audio": "https://content.rss.com/episodes/398224/3393869/cooperative-developer-stories-cw/2026_12_08_01_25_31_6d8d2d46-7d1f-4a4f-aa05-d06f112096a2.mp3",
+     "type": "audio/mpeg",
+     "duration": "1600",
+     "link": "https://rss.com/podcasts/cooperative-developer-stories-cw/3393869"
+    },
+    {
+     "title": "15- From Dreaming to Doing: Building a Cooperative Economy with Matthew Epperson.",
+     "date": "2026-12-01",
+     "audio": "https://content.rss.com/episodes/398224/3371591/cooperative-developer-stories-cw/2026_12_01_00_52_44_880398ef-1c5d-4268-b542-0f081d689075.mp3",
+     "type": "audio/mpeg",
+     "duration": "2153",
+     "link": "https://rss.com/podcasts/cooperative-developer-stories-cw/3371591"
+    }
+   ]
+  },
+  {
+   "name": "Upstream",
+   "subject": "Co-op Economics",
+   "publisher": "Upstream",
+   "site": "http://www.upstreampodcast.org",
+   "feed": "https://rss.libsyn.com/shows/435210/destinations/3632352.xml",
+   "note": "",
+   "episodes": [
+    {
+     "title": "False Profits w/ Jennifer Hinton",
+     "date": "2026-12-29",
+     "audio": "https://traffic.libsyn.com/secure/bb336368-b933-4b06-88b6-e51256ac6d81/Upstream-Jennifer_Hinton_Game_Changer.mp3?dest-id=3632352",
+     "type": "audio/mpeg",
+     "duration": "01:20:29",
+     "link": "https://bb336368-b933-4b06-88b6-e51256ac6d81.libsyn.com/false-profits-w-jennifer-hinton"
+    },
+    {
+     "title": "[UNLOCKED] Alliance of Sahel States Ep. 4: The Life, Politics and Legacies of Thomas Sankara w/ Amber Murrey",
+     "date": "2026-12-21",
+     "audio": "https://traffic.libsyn.com/secure/bb336368-b933-4b06-88b6-e51256ac6d81/Upstream-Amber_Murrey.mp3?dest-id=3632352",
+     "type": "audio/mpeg",
+     "duration": "01:05:48",
+     "link": "https://bb336368-b933-4b06-88b6-e51256ac6d81.libsyn.com/unlocked-alliance-of-sahel-states-ep-4-the-life-politics-and-legacies-of-thomas-sankara-w-amber-murrey"
+    },
+    {
+     "title": "[BONUS] A 2026 Solstice Celebration w/ Manda Scott and Nathalie Nahai",
+     "date": "2026-12-21",
+     "audio": "https://traffic.libsyn.com/secure/bb336368-b933-4b06-88b6-e51256ac6d81/Upstream-Solstice_2026.mp3?dest-id=3632352",
+     "type": "audio/mpeg",
+     "duration": "01:16:13",
+     "link": "https://bb336368-b933-4b06-88b6-e51256ac6d81.libsyn.com/bonus-a-2026-solstice-celebration-w-manda-scott-and-nathalie-nahai"
+    }
+   ]
+  },
+  {
+   "name": "Long Now (Stewart Brand's foundation)",
+   "subject": "Whole Earth Catalog",
+   "publisher": "The Long Now Foundation",
+   "site": "https://longnow.org/talks/",
+   "feed": "https://longnow.org/podcast.xml",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Entangled Intelligences",
+     "date": "2026-11-24",
+     "audio": "https://podcast.longnow.org/salt/redirect/02026-entangled-intelligences-podcast.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:43:11",
+     "link": "https://longnow.org/talks/02026-entangledintelligences"
+    },
+    {
+     "title": "Baratunde Thurston & Blaise Agüera y Arcas: On Interdependence",
+     "date": "2026-11-04",
+     "audio": "https://podcast.longnow.org/salt/redirect/02026-thurston-aguera-y-arcas-podcast-v4.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:14:32",
+     "link": "https://longnow.org/talks/02026-thurston-aguera-y-arcas"
+    },
+    {
+     "title": "Anne Heggli, Jonathon Keats, & Adam Csank: Art & Science at the Nevada Bristlecone Preserve",
+     "date": "2026-10-08",
+     "audio": "https://podcast.longnow.org/salt/redirect/02026-heggli-keats-csank-podcast-v2.mp3",
+     "type": "audio/mpeg",
+     "duration": "00:53:36",
+     "link": "https://longnow.org/talks/02026-heggli-keats-csank"
+    }
+   ]
+  },
+  {
+   "name": "Words of Taoism",
+   "subject": "Tao",
+   "publisher": "Words of Taoism",
+   "site": "https://taoismteachings.substack.com/podcast",
+   "feed": "https://api.substack.com/feed/podcast/2742048.rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "The Tao Te Ching Podcast - Chapter 30: Knowing When to Stop",
+     "date": "2026-12-09",
+     "audio": "https://api.substack.com/feed/podcast/226506622/3bcfd1c036174e2d0b0132305c5fcb23.mp3",
+     "type": "audio/mpeg",
+     "duration": "159",
+     "link": "https://taoismteachings.substack.com/p/the-tao-te-ching-podcast-chapter-ca4"
+    },
+    {
+     "title": "The Tao Te Ching Podcast - Chapter 29: The wish to get everything exactly right",
+     "date": "2026-12-02",
+     "audio": "https://api.substack.com/feed/podcast/226505901/1da4e97ee9fceee3a0dca2f16326989e.mp3",
+     "type": "audio/mpeg",
+     "duration": "89",
+     "link": "https://taoismteachings.substack.com/p/the-tao-te-ching-podcast-chapter-251"
+    },
+    {
+     "title": "The Tao Te Ching Podcast - Chapter 28: Know your strength",
+     "date": "2026-11-25",
+     "audio": "https://api.substack.com/feed/podcast/226505241/f11f0440f3b5479ade99f17a61c36442.mp3",
+     "type": "audio/mpeg",
+     "duration": "111",
+     "link": "https://taoismteachings.substack.com/p/the-tao-te-ching-podcast-chapter-911"
+    }
+   ]
+  },
+  {
+   "name": "The Tao Te Ching for Everyday Living",
+   "subject": "Tao",
+   "publisher": "Dan Casas-Murray",
+   "site": "http://ttcfel.com",
+   "feed": "https://rss.buzzsprout.com/732839.rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Tao Te Ching Verse 81: Staying Connected with Truth",
+     "date": "2021-04-09",
+     "audio": "https://www.buzzsprout.com/732839/episodes/8266031-tao-te-ching-verse-81-staying-connected-with-truth.mp3",
+     "type": "audio/mpeg",
+     "duration": "1776",
+     "link": ""
+    },
+    {
+     "title": "Tao Te Ching Verse 80: Accessing the Utopia Within",
+     "date": "2021-04-02",
+     "audio": "https://www.buzzsprout.com/732839/episodes/8178252-tao-te-ching-verse-80-accessing-the-utopia-within.mp3",
+     "type": "audio/mpeg",
+     "duration": "1917",
+     "link": ""
+    },
+    {
+     "title": "Tao Te Ching Verse 79: Staying Forgiving",
+     "date": "2021-03-26",
+     "audio": "https://www.buzzsprout.com/732839/episodes/8178190-tao-te-ching-verse-79-staying-forgiving.mp3",
+     "type": "audio/mpeg",
+     "duration": "1483",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "name": "Tantra Illuminated with Dr. Christopher Wallis",
+   "subject": "Yantra and Mantra",
+   "publisher": "Christopher Hareesh Wallis",
+   "site": "https://shows.acast.com/65aeff0ab5f0e200172e6f36",
+   "feed": "https://feeds.acast.com/public/shows/65aeff0ab5f0e200172e6f36",
+   "note": "",
+   "episodes": [
+    {
+     "title": "The River of Light",
+     "date": "2026-12-18",
+     "audio": "https://sphinx.acast.com/p/open/s/65aeff0ab5f0e200172e6f36/e/6b25813aad7843f389661b02/media.mp3",
+     "type": "audio/mpeg",
+     "duration": "29:04",
+     "link": "https://shows.acast.com/tantra-illuminated-with-dr-christopher-wallis/episodes/the-river-of-light-meditation"
+    },
+    {
+     "title": "Sacred Sound & Mantra with Sheela Bringi",
+     "date": "2026-11-20",
+     "audio": "https://sphinx.acast.com/p/open/s/65aeff0ab5f0e200172e6f36/e/6b0099948e8174f9838a329c/media.mp3",
+     "type": "audio/mpeg",
+     "duration": "1:11:02",
+     "link": "https://shows.acast.com/tantra-illuminated-with-dr-christopher-wallis/episodes/sacred-sound-mantra-with-sheela-bringi"
+    },
+    {
+     "title": "Consciously Speaking with Michael Neeley",
+     "date": "2026-10-30",
+     "audio": "https://sphinx.acast.com/p/open/s/65aeff0ab5f0e200172e6f36/e/6ae4aaa5e8cdbf26ddd791c7/media.mp3",
+     "type": "audio/mpeg",
+     "duration": "43:46",
+     "link": "https://shows.acast.com/tantra-illuminated-with-dr-christopher-wallis/episodes/consciously-speaking-with-michael-neeley"
+    }
+   ]
+  },
+  {
+   "name": "Wisdom of the Sages",
+   "subject": "Yantra and Mantra",
+   "publisher": "Raghunath Cappo & Kaustubha Das",
+   "site": "http://wisdomofthesages.libsyn.com/website",
+   "feed": "https://rss.libsyn.com/shows/236501/destinations/1755320.xml",
+   "note": "",
+   "episodes": [
+    {
+     "title": "1860: Why Krishna Fights | Nonviolence and the Love That Risks Everything",
+     "date": "2026-12-30",
+     "audio": "https://traffic.libsyn.com/secure/wisdomofthesages/EP_1860_A_online-audio-converter.com_1.mp3?dest-id=1755320",
+     "type": "audio/mpeg",
+     "duration": "01:01:54",
+     "link": "https://wisdomofthesages.libsyn.com/1860-why-krishna-fights-nonviolence-and-the-love-that-risks-everything"
+    },
+    {
+     "title": "1859: Is This Love or People-Pleasing? | The Blind King in All of Us",
+     "date": "2026-12-29",
+     "audio": "https://traffic.libsyn.com/secure/wisdomofthesages/EP_1859_A_online-audio-converter.com.mp3?dest-id=1755320",
+     "type": "audio/mpeg",
+     "duration": "55:51",
+     "link": "https://wisdomofthesages.libsyn.com/1859-is-this-love-or-people-pleasing-the-blind-king-in-all-of-us"
+    },
+    {
+     "title": "1858: God Bless Us, Every One! | The Bhakti Wisdom in A Christmas Carol",
+     "date": "2026-12-25",
+     "audio": "https://traffic.libsyn.com/secure/wisdomofthesages/EP_1858_A_online-audio-converter.com.mp3?dest-id=1755320",
+     "type": "audio/mpeg",
+     "duration": "49:46",
+     "link": "https://wisdomofthesages.libsyn.com/1858-god-bless-us-every-one-the-bhakti-wisdom-in-a-christmas-carol"
+    }
+   ]
+  },
+  {
+   "name": "I Ching with Clarity (Hilary Barrett)",
+   "subject": "I-Ching",
+   "publisher": "Hilary Barrett",
+   "site": "https://www.onlineclarity.co.uk/answers/",
+   "feed": "https://www.onlineclarity.co.uk/feed/podcast/",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Returning to Belonging",
+     "date": "2026-12-10",
+     "audio": "https://media.blubrry.com/iching/livingchange.s3.us-east-1.amazonaws.com/episode74.mp3",
+     "type": "audio/mpeg",
+     "duration": "44:23",
+     "link": "https://www.onlineclarity.co.uk/answers/2026/12/10/returning-to-belonging/"
+    },
+    {
+     "title": "Being a composer…",
+     "date": "2026-11-12",
+     "audio": "https://media.blubrry.com/iching/livingchange.s3.us-east-1.amazonaws.com/episode73.mp3",
+     "type": "audio/mpeg",
+     "duration": "36:04",
+     "link": "https://www.onlineclarity.co.uk/answers/2026/11/12/being-a-composer/"
+    },
+    {
+     "title": "Entertaining synchronicity",
+     "date": "2026-10-08",
+     "audio": "https://media.blubrry.com/iching/livingchange.s3.us-east-1.amazonaws.com/episode72.mp3",
+     "type": "audio/mpeg",
+     "duration": "27:52",
+     "link": "https://www.onlineclarity.co.uk/answers/2026/10/08/entertaining-synchronicity/"
+    }
+   ]
+  },
+  {
+   "name": "Chicken Philosophy: I Ching (Wilhelm)",
+   "subject": "I-Ching",
+   "publisher": "Chicken Philosophy",
+   "site": "https://www.edward-reib.com/chicken-philosophy/i-ching/wilhelm",
+   "feed": "https://edward-reib.com/cpicw.xml",
+   "note": "",
+   "episodes": [
+    {
+     "title": "I Ching (Wilhelm) - Part 19",
+     "date": "2026-12-14",
+     "audio": "https://edward-reib.com/cpicw19.m4a",
+     "type": "audio/x-m4a",
+     "duration": "00:41:27",
+     "link": "https://edward-reib.com/chicken-philosophy/i-ching/wilhelm/part-19.html"
+    },
+    {
+     "title": "I Ching (Wilhelm) - Part 18",
+     "date": "2026-11-25",
+     "audio": "https://edward-reib.com/cpicw18.m4a",
+     "type": "audio/x-m4a",
+     "duration": "00:41:47",
+     "link": "https://edward-reib.com/chicken-philosophy/i-ching/wilhelm/part-18.html"
+    },
+    {
+     "title": "I Ching (Wilhelm) - Part 17",
+     "date": "2026-11-08",
+     "audio": "https://edward-reib.com/cpicw17.m4a",
+     "type": "audio/x-m4a",
+     "duration": "00:52:16",
+     "link": "https://edward-reib.com/chicken-philosophy/i-ching/wilhelm/part-17.html"
+    }
+   ]
+  },
+  {
+   "name": "Qiological Podcast",
+   "subject": "Traditional Chinese Medicine",
+   "publisher": "Michael Max",
+   "site": "https://qiological.com",
+   "feed": "https://feeds.captivate.fm/qiological-podcast/",
+   "note": "",
+   "episodes": [
+    {
+     "title": "493 Historical Development of Chinese Acupuncture • Corey Dillow",
+     "date": "2026-12-29",
+     "audio": "https://episodes.captivate.fm/episode/75f3463e-fc2c-4da7-a3da-e10ee39ff163.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:22:12",
+     "link": "https://qiological.com"
+    },
+    {
+     "title": "492 The Kampo of Yoshimasu Todo • Boris Shapiro",
+     "date": "2026-12-22",
+     "audio": "https://episodes.captivate.fm/episode/1c8a04df-1dd8-48c0-b3c5-b3856fba8693.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:24:52",
+     "link": "https://qiological.com"
+    },
+    {
+     "title": "491 Purpose, Pleasure and Belonging: Attending to the Heart in Chinese Medicine • Dennis von Elgg",
+     "date": "2026-12-15",
+     "audio": "https://episodes.captivate.fm/episode/3671e6b2-f30d-4938-8157-db3c6e36d120.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:24:34",
+     "link": "https://qiological.com"
+    }
+   ]
+  },
+  {
+   "name": "Chinese Medicine in the Modern World",
+   "subject": "Traditional Chinese Medicine",
+   "publisher": "Dr. Kelly Cmolik",
+   "site": "https://drcmolik.com/",
+   "feed": "https://feeds.captivate.fm/chinese-medicine-in-the-modern-world/",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Holiday flares explained: Triggers vs. drivers for psoriasis and eczema",
+     "date": "2026-12-07",
+     "audio": "https://episodes.captivate.fm/episode/ecfa9c75-0327-4768-9fe0-f433fc5cb530.mp3",
+     "type": "audio/mpeg",
+     "duration": "26:54",
+     "link": "https://drcmolik.com/"
+    },
+    {
+     "title": "Cold & Flu Season with Asthma or Eczema: A Chinese Medicine Guide",
+     "date": "2026-11-02",
+     "audio": "https://episodes.captivate.fm/episode/73163902-8d90-49e3-9984-248fcd36c258.mp3",
+     "type": "audio/mpeg",
+     "duration": "31:09",
+     "link": "https://drcmolik.com/"
+    },
+    {
+     "title": "Peptides & GLP-1s After 40: What Women Need to Know",
+     "date": "2026-10-05",
+     "audio": "https://episodes.captivate.fm/episode/3fa644ac-c10a-42a4-b10b-fc93a36530b8.mp3",
+     "type": "audio/mpeg",
+     "duration": "50:10",
+     "link": "https://drcmolik.com/"
+    }
+   ]
+  },
+  {
+   "name": "All My Relations Podcast",
+   "subject": "Indigenous Traditions",
+   "publisher": "Matika Wilbur",
+   "site": "http://www.allmyrelationspodcast.com",
+   "feed": "https://rss.buzzsprout.com/262196.rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Strong Enough to Be Gentle with Chef Nephi Craig",
+     "date": "2026-12-17",
+     "audio": "https://www.buzzsprout.com/262196/episodes/20290465-strong-enough-to-be-gentle-with-chef-nephi-craig.mp3",
+     "type": "audio/mpeg",
+     "duration": "1755",
+     "link": "https://www.allmyrelationspodcast.com/"
+    },
+    {
+     "title": "Fat n’ All Dat with Jana Schmieding",
+     "date": "2026-11-30",
+     "audio": "https://www.buzzsprout.com/262196/episodes/20201249-fat-n-all-dat-with-jana-schmieding.mp3",
+     "type": "audio/mpeg",
+     "duration": "2167",
+     "link": ""
+    },
+    {
+     "title": "Restoring Indigenous Justice Systems: One Courtroom at a Time",
+     "date": "2026-11-05",
+     "audio": "https://www.buzzsprout.com/262196/episodes/20079613-restoring-indigenous-justice-systems-one-courtroom-at-a-time.mp3",
+     "type": "audio/mpeg",
+     "duration": "3600",
+     "link": "https://www.allmyrelationspodcast.com/"
+    }
+   ]
+  },
+  {
+   "name": "Native America Calling",
+   "subject": "Indigenous Traditions",
+   "publisher": "Koahnic",
+   "site": "https://www.nativeamericacalling.com/",
+   "feed": "https://www.nativeamericacalling.com/feed/podcast/",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Wednesday, December 30, 2026 — The year in Native music",
+     "date": "2026-12-30",
+     "audio": "https://media.blubrry.com/nativeamericancalling/ins.blubrry.com/nativeamericancalling/123026.mp3",
+     "type": "audio/mpeg",
+     "duration": "56:30",
+     "link": "https://www.nativeamericacalling.com/wednesday-december-30-2026-the-year-in-native-music/"
+    },
+    {
+     "title": "Tuesday, December 29, 2026 — Notable Native TV and film in 2026",
+     "date": "2026-12-29",
+     "audio": "https://media.blubrry.com/nativeamericancalling/ins.blubrry.com/nativeamericancalling/122926.mp3",
+     "type": "audio/mpeg",
+     "duration": "56:30",
+     "link": "https://www.nativeamericacalling.com/tuesday-december-29-2026-notable-native-tv-and-film-in-2026/"
+    },
+    {
+     "title": "Monday, December 28, 2026 — College athletics sees steady progress in Native representation",
+     "date": "2026-12-28",
+     "audio": "https://media.blubrry.com/nativeamericancalling/ins.blubrry.com/nativeamericancalling/122826.mp3",
+     "type": "audio/mpeg",
+     "duration": "56:30",
+     "link": "https://www.nativeamericacalling.com/monday-december-28-2026-college-athletics-sees-steady-progress-in-native-representation/"
+    }
+   ]
+  },
+  {
+   "name": "Seedcast (Nia Tero)",
+   "subject": "Indigenous Traditions",
+   "publisher": "Nia Tero",
+   "site": "https://seedcast.buzzsprout.com",
+   "feed": "https://rss.buzzsprout.com/1206521.rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Seedcast em Português: 20 anos de Acampamento Terra Livre",
+     "date": "2024-07-17",
+     "audio": "https://www.buzzsprout.com/1206521/episodes/15387306-seedcast-em-portugues-20-anos-de-acampamento-terra-livre.mp3",
+     "type": "audio/mpeg",
+     "duration": "2120",
+     "link": ""
+    },
+    {
+     "title": "Twenty Years of Free Land Camp",
+     "date": "2024-06-26",
+     "audio": "https://www.buzzsprout.com/1206521/episodes/15189313-twenty-years-of-free-land-camp.mp3",
+     "type": "audio/mpeg",
+     "duration": "2212",
+     "link": ""
+    },
+    {
+     "title": "Seedcast em Português: Prévia do Acampamento Terra Livre com Dinamam Tuxá",
+     "date": "2024-04-24",
+     "audio": "https://www.buzzsprout.com/1206521/episodes/14942751-seedcast-em-portugues-previa-do-acampamento-terra-livre-com-dinamam-tuxa.mp3",
+     "type": "audio/mpeg",
+     "duration": "2004",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "name": "Zero Knowledge Podcast",
+   "subject": "Blockchain (technical)",
+   "publisher": "Zero Knowledge Podcast",
+   "site": "https://www.zeroknowledge.fm",
+   "feed": "https://feeds.captivate.fm/zeroknowledge/",
+   "note": "",
+   "episodes": [
+    {
+     "title": "2026 in Review: Quantum, Auto Research and AI Cryptanalysis",
+     "date": "2026-12-24",
+     "audio": "https://episodes.captivate.fm/episode/e563fa44-f9d8-4918-a48f-c893bf13b975.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:17:49",
+     "link": "https://zeroknowledge.fm/podcast/423"
+    },
+    {
+     "title": "Benedikt Bünz on PQSB and Hash-Based Cryptography in the Age of AI",
+     "date": "2026-12-22",
+     "audio": "https://episodes.captivate.fm/episode/bb6807b6-e864-4609-a1bc-4bafe0f0715a.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:02:32",
+     "link": "https://zeroknowledge.fm/podcast/422"
+    },
+    {
+     "title": "Breaking TEEs with Daniel Genkin",
+     "date": "2026-12-16",
+     "audio": "https://episodes.captivate.fm/episode/98b9e1c6-dec1-482b-b421-2901f1ad07a8.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:04:09",
+     "link": "https://zeroknowledge.fm/podcast/421"
+    }
+   ]
+  },
+  {
+   "name": "Epicenter",
+   "subject": "Blockchain (technical)",
+   "publisher": "Epicenter Media Ltd.",
+   "site": "https://epicenter.tv",
+   "feed": "https://anchor.fm/s/10901e500/podcast/rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "The DAO Security Fund: Turning a Historic Hack into Ethereum's Future | Griff Green",
+     "date": "2026-09-09",
+     "audio": "https://anchor.fm/s/10901e500/podcast/play/125459552/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-9%2F431522414-44100-2-c9e5f582cfaa2.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:14:18",
+     "link": "https://podcasters.spotify.com/pod/show/epicenterpodcast/episodes/The-DAO-Security-Fund-Turning-a-Historic-Hack-into-Ethereums-Future--Griff-Green-e3oj7l0"
+    },
+    {
+     "title": "Why Crypto Finally Makes Sense to Wall Street | Jason Yanowitz",
+     "date": "2026-07-30",
+     "audio": "https://anchor.fm/s/10901e500/podcast/play/123471039/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-29%2F428819844-44100-2-c291dd790927b.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:05:37",
+     "link": "https://podcasters.spotify.com/pod/show/epicenterpodcast/episodes/Why-Crypto-Finally-Makes-Sense-to-Wall-Street--Jason-Yanowitz-e3mmhnv"
+    },
+    {
+     "title": "Vitalik Buterin on The Economic Zone (EEZ) Ep. 642",
+     "date": "2026-07-03",
+     "audio": "https://anchor.fm/s/10901e500/podcast/play/122335310/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-3%2F427288002-44100-2-a4dbf8cb15366.mp3",
+     "type": "audio/mpeg",
+     "duration": "01:12:10",
+     "link": "https://podcasters.spotify.com/pod/show/epicenterpodcast/episodes/Vitalik-Buterin-on-The-Economic-Zone-EEZ-Ep--642-e3ljske"
+    }
+   ]
+  },
+  {
+   "name": "The Raspberry Pi Podcast (official)",
+   "subject": "Raspberry Pi",
+   "publisher": "Raspberry Pi",
+   "site": "https://www.raspberrypi.com/",
+   "feed": "https://anchor.fm/s/11214d4e0/podcast/rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Product compliance, demystified: how Raspberry Pi helps you get to market",
+     "date": "2026-10-08",
+     "audio": "https://anchor.fm/s/11214d4e0/podcast/play/127039302/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2F433603913-44100-2-a5cc418426a1d.mp3",
+     "type": "audio/mpeg",
+     "duration": "00:21:18",
+     "link": "https://podcasters.spotify.com/pod/show/raspberry-pi/episodes/Product-compliance--demystified-how-Raspberry-Pi-helps-you-get-to-market-e3q3ec6"
+    },
+    {
+     "title": "The EU Cyber Resilience Act: What It Means for Raspberry Pi (and You)",
+     "date": "2026-09-11",
+     "audio": "https://anchor.fm/s/11214d4e0/podcast/play/125539254/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-10%2F431626737-44100-2-8d3c70bf95db2.mp3",
+     "type": "audio/mpeg",
+     "duration": "00:38:45",
+     "link": "https://podcasters.spotify.com/pod/show/raspberry-pi/episodes/The-EU-Cyber-Resilience-Act-What-It-Means-for-Raspberry-Pi-and-You-e3ollfm"
+    },
+    {
+     "title": "The AI Edge: How Raspberry Pi Brings Big Brains to Tiny Boards",
+     "date": "2026-07-02",
+     "audio": "https://anchor.fm/s/11214d4e0/podcast/play/122290877/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-2%2F427227688-44100-2-d0ba2b2face95.mp3",
+     "type": "audio/mpeg",
+     "duration": "00:21:51",
+     "link": "https://podcasters.spotify.com/pod/show/raspberry-pi/episodes/The-AI-Edge-How-Raspberry-Pi-Brings-Big-Brains-to-Tiny-Boards-e3lih7t"
+    }
+   ]
+  },
+  {
+   "name": "Jeff Geerling",
+   "subject": "Raspberry Pi",
+   "publisher": "Jeff Geerling",
+   "site": "",
+   "feed": "https://feeds.megaphone.fm/jeff-geerling",
+   "note": "",
+   "episodes": [
+    {
+     "title": "SpaceX Starlink satellite internet - Roof mount install",
+     "date": "2026-12-29",
+     "audio": "https://traffic.megaphone.fm/PODAGEN3196376191.mp3",
+     "type": "audio/mpeg",
+     "duration": "2041",
+     "link": ""
+    },
+    {
+     "title": "This computer can't be hacked! (2023 Best of CM4)",
+     "date": "2026-12-29",
+     "audio": "https://traffic.megaphone.fm/PODAGEN5915733639.mp3",
+     "type": "audio/mpeg",
+     "duration": "1075",
+     "link": ""
+    },
+    {
+     "title": "I took SpaceX's Starlink 'Dishy' to my cousin's farm!",
+     "date": "2026-12-29",
+     "audio": "https://traffic.megaphone.fm/PODAGEN7040332354.mp3",
+     "type": "audio/mpeg",
+     "duration": "1282",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "name": "Ham Radio 2.0",
+   "subject": "Meshtastic and LoRa",
+   "publisher": "Jason Johnston - KC5HWB",
+   "site": "https://www.spreaker.com/podcast/ham-radio-2-0--2042782",
+   "feed": "https://www.spreaker.com/show/2042782/episodes/feed",
+   "note": "",
+   "episodes": [
+    {
+     "title": "E1834: The FCC’s New Rule What About Radios You Already Own",
+     "date": "2026-12-28",
+     "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76968162/utf_8_q_the_fcc_e2_80_99s_new_rule_what_abou_utf_8_q_t_radios_you_already_own_mp3.mp3",
+     "type": "audio/mpeg",
+     "duration": "616",
+     "link": "https://www.spreaker.com/episode/e1834-the-fcc-s-new-rule-what-about-radios-you-already-own--76968162"
+    },
+    {
+     "title": "E1833: Reticulum Off-Grid Comms with @TheTechPrepper",
+     "date": "2026-12-26",
+     "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77176874/reticulum_off_grid_comms_with_thetechprepper.mp3",
+     "type": "audio/mpeg",
+     "duration": "5531",
+     "link": "https://www.spreaker.com/episode/e1833-reticulum-off-grid-comms-with-thetechprepper--77176874"
+    },
+    {
+     "title": "E1832: I Took Ham Radio, Meshtastic and Meshcore to Las Vegas",
+     "date": "2026-12-24",
+     "audio": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76968294/i_took_ham_radio_meshtastic_and_meshcore_to_las_vegas.mp3",
+     "type": "audio/mpeg",
+     "duration": "840",
+     "link": "https://www.spreaker.com/episode/e1832-i-took-ham-radio-meshtastic-and-meshcore-to-las-vegas--76968294"
+    }
+   ]
+  },
+  {
+   "name": "Hackaday Podcast",
+   "subject": "Meshtastic and LoRa",
+   "publisher": "Hackaday",
+   "site": "https://hackaday.com",
+   "feed": "https://rss.libsyn.com/shows/305027/destinations/2437685.xml",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Ep 399: SDRs Aplenty, ESPNow Everywhere, And Random Rants",
+     "date": "2026-12-18",
+     "audio": "https://traffic.libsyn.com/secure/hackaday/Hackaday_Podcast-Ep399.mp3?dest-id=2437685",
+     "type": "audio/mpeg",
+     "duration": "01:13:31",
+     "link": "https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/"
+    },
+    {
+     "title": "Ep 398: Nipkow Drum Wristwatch, Snooping on Status LEDs, and Praise for Test Points",
+     "date": "2026-12-11",
+     "audio": "https://traffic.libsyn.com/secure/hackaday/Hackaday_Podcast-Ep398_2.mp3?dest-id=2437685",
+     "type": "audio/mpeg",
+     "duration": "01:27:09",
+     "link": "https://hackaday.com/2026/12/11/hackaday-podcast-episode-398-nipkow-drum-wristwatch-snooping-on-status-leds-and-praise-for-test-points/"
+    },
+    {
+     "title": "Ep 397: Polymaths, Packets, and Pocketwatches",
+     "date": "2026-12-04",
+     "audio": "https://traffic.libsyn.com/secure/hackaday/Hackaday_Podcast-Ep397.mp3?dest-id=2437685",
+     "type": "audio/mpeg",
+     "duration": "01:16:09",
+     "link": "https://hackaday.com/2026/12/04/hackaday-podcast-episode-397-polymaths-packets-and-pocketwatches/"
+    }
+   ]
+  },
+  {
+   "name": "The Shortwave Radio Audio Archive",
+   "subject": "Pirate Radio",
+   "publisher": "shortwavearchive.com",
+   "site": "https://shortwavearchive.com/",
+   "feed": "https://shortwavearchive.com/archive?format=rss",
+   "note": "Listener-recorded off-air archive, not official releases.",
+   "episodes": [
+    {
+     "title": "Estacion 4940: June 01, 2026",
+     "date": "2026-12-27",
+     "audio": "https://static1.squarespace.com/static/51a013dee4b0a2a2d2ef73e9/t/6b31094229f7a710213e08a1/1798375749626/Estacion+4940+%232+bon.twrmon.net_2026-06-01T01_56_04Z_4940.00_am.mp3",
+     "type": "audio/mpeg",
+     "duration": "",
+     "link": "https://shortwavearchive.com/archive/estacion-4940-june-01-2026"
+    },
+    {
+     "title": "Radio Afghanistan: December 28, 1979",
+     "date": "2026-12-11",
+     "audio": "https://static1.squarespace.com/static/51a013dee4b0a2a2d2ef73e9/t/6b1bfa19ffdc5c34feb1b3c5/1796995614113/Shortwave+Tapes-A01+-+Side+A.mp3",
+     "type": "audio/mpeg",
+     "duration": "",
+     "link": "https://shortwavearchive.com/archive/radio-afghanistan-december-28-1979"
+    },
+    {
+     "title": "Ibra Radio (via Radio Trans Europe): Circa 1971",
+     "date": "2026-11-28",
+     "audio": "https://static1.squarespace.com/static/51a013dee4b0a2a2d2ef73e9/t/6b0acf2ffd5e3954b3dde166/1795870514287/Ibra+Radio.mp3",
+     "type": "audio/mpeg",
+     "duration": "",
+     "link": "https://shortwavearchive.com/archive/ibra-radio-via-radio-trans-europe-circa-1971"
+    }
+   ]
+  },
+  {
+   "name": "Irish Pirate Radio Audio Archive (pirate.ie)",
+   "subject": "Pirate Radio",
+   "publisher": "pirate.ie",
+   "site": "https://pirate.ie/archive/",
+   "feed": "https://pirate.ie/archive/feed/podcast/",
+   "note": "Independent listener archive of off-air tapes, not official releases.",
+   "episodes": [
+    {
+     "title": "Closedown of Limerick’s Sound Channel/Power 98",
+     "date": "2026-12-30",
+     "audio": "https://pirate.ie/archive/wp-content/uploads/2026/12/AI2485-192.mp3",
+     "type": "audio/mpeg",
+     "duration": "1:31:18",
+     "link": "https://pirate.ie/archive/closedown-of-limericks-sound-channel-power-98/"
+    },
+    {
+     "title": "Christmas Day 1987 on ABC Waterford",
+     "date": "2026-12-25",
+     "audio": "https://pirate.ie/archive/wp-content/uploads/2026/12/8164AI-192.mp3",
+     "type": "audio/mpeg",
+     "duration": "1:53:03",
+     "link": "https://pirate.ie/archive/christmas-day-1987-on-abc-waterford/"
+    },
+    {
+     "title": "Final Christmas Eve on CLASS FM",
+     "date": "2026-12-24",
+     "audio": "https://pirate.ie/archive/wp-content/uploads/2026/12/AI2236-A-192.mp3",
+     "type": "audio/mpeg",
+     "duration": "46:22",
+     "link": "https://pirate.ie/archive/final-christmas-eve-on-class-fm/"
+    }
+   ]
+  },
+  {
+   "name": "The Art Bell Archive",
+   "subject": "Art Bell and Kin",
+   "publisher": "artbellarchive.org",
+   "site": "https://artbellarchive.org",
+   "feed": "https://artbellarchive.org/podcast.xml",
+   "note": "Fan archive: unofficial uploads of Art Bell broadcasts, not an official release.",
+   "episodes": [
+    {
+     "title": "September 3, 1995: Ancient Egypt - John Anthony West",
+     "date": "2026-12-30",
+     "audio": "https://audio.artbell.am/episodes/1995/0074-september-3-1995-ancient-egypt-john-anthony-west.mp3?cycle=2",
+     "type": "audio/mpeg",
+     "duration": "01:23:50",
+     "link": "https://artbellarchive.org/episode/september-3-1995-ancient-egypt-john-anthony-west"
+    },
+    {
+     "title": "August 25, 1995: Open Lines - Alien Hotline I",
+     "date": "2026-12-29",
+     "audio": "https://audio.artbell.am/episodes/1995/0097-august-25-1995-open-lines-alien-hotline-i.mp3?cycle=2",
+     "type": "audio/mpeg",
+     "duration": "02:42:41",
+     "link": "https://artbellarchive.org/episode/august-25-1995-open-lines-alien-hotline-i"
+    },
+    {
+     "title": "August 24, 1995: Open Lines - OJ, Windows 95",
+     "date": "2026-12-28",
+     "audio": "https://audio.artbell.am/episodes/1995/0073-august-24-1995-open-lines-oj-windows-95.mp3?cycle=2",
+     "type": "audio/mpeg",
+     "duration": "02:54:22",
+     "link": "https://artbellarchive.org/episode/august-24-1995-open-lines-oj-windows-95"
+    }
+   ]
+  },
+  {
+   "name": "The Best of Coast to Coast AM",
+   "subject": "Art Bell and Kin",
+   "publisher": "iHeartPodcasts and Coast to Coast AM",
+   "site": "https://www.iheart.com/podcast/coast-to-coast-18899828/",
+   "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/61c1535a-56bb-431a-ad6b-ae2b00350f5c/b95f0c24-c199-4939-b52c-ae2b00350f65/podcast.rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Dying - Best of Coast to Coast AM - 12/29/26",
+     "date": "2026-12-30",
+     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/61c1535a-56bb-431a-ad6b-ae2b00350f5c/6ad306d5-091a-4b2a-a381-b53000ad4019/audio.mp3?utm_source=Podcast&in_playlist=b95f0c24-c199-4939-b52c-ae2b00350f65",
+     "type": "audio/mpeg",
+     "duration": "1260",
+     "link": "https://omny.fm/shows/the-best-of-coast-to-coast-am/dying-best-of-coast-to-coast-am-12-29-26"
+    },
+    {
+     "title": "Episode 323: Still With Us: Extraordinary Signs from Beyond!",
+     "date": "2026-12-29",
+     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/eac88146-dcc8-48aa-b5e9-ae2d0173cb0a/8c5c73d4-2ab3-47af-ab61-b52f01089fe6/audio.mp3?utm_source=Podcast&in_playlist=b95f0c24-c199-4939-b52c-ae2b00350f65",
+     "type": "audio/mpeg",
+     "duration": "3077",
+     "link": "https://omny.fm/shows/shades-of-the-afterlife/episode-323-still-with-us-extraordinary-signs-from-beyond"
+    },
+    {
+     "title": "Episode 136: Contact Modalities with Rey Hernandez",
+     "date": "2026-12-29",
+     "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/01226d1c-c708-4abc-b06e-b15b00fe3849/d232c703-0742-4358-a8fc-b52f01070e8f/audio.mp3?utm_source=Podcast&in_playlist=b95f0c24-c199-4939-b52c-ae2b00350f65",
+     "type": "audio/mpeg",
+     "duration": "2336",
+     "link": "https://omny.fm/shows/beyond-contact/episode-136-contact-modalities-with-rey-hernandez"
+    }
+   ]
+  },
+  {
+   "name": "The Paranormal Podcast (Jim Harold)",
+   "subject": "Art Bell and Kin",
+   "publisher": "Jim Harold",
+   "site": "https://jimharold.com",
+   "feed": "https://feeds.megaphone.fm/JIMHAROLDMEDIALLC5311493271",
+   "note": "",
+   "episodes": [
+    {
+     "title": "What Do The Stars Say About 2027 - The Paranormal Podcast 970",
+     "date": "2026-12-30",
+     "audio": "https://pdst.fm/e/traffic.megaphone.fm/JIMHAROLDMEDIALLC4314928794.mp3",
+     "type": "audio/mpeg",
+     "duration": "3285",
+     "link": ""
+    },
+    {
+     "title": "Krampus and Other Wicked Christmas Creatures - The Paranormal Podcast 969",
+     "date": "2026-12-22",
+     "audio": "https://pdst.fm/e/traffic.megaphone.fm/JIMHAROLDMEDIALLC5695389167.mp3",
+     "type": "audio/mpeg",
+     "duration": "14420",
+     "link": ""
+    },
+    {
+     "title": "Supernatural Science - The Paranormal Podcast 968",
+     "date": "2026-12-15",
+     "audio": "https://pdst.fm/e/traffic.megaphone.fm/JIMHAROLDMEDIALLC4640979743.mp3",
+     "type": "audio/mpeg",
+     "duration": "3446",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "name": "Black Yield Podcast",
+   "subject": "Black Homesteads, Farms and Co-ops",
+   "publisher": "Black Yield",
+   "site": "https://blackyieldpodcast.buzzsprout.com",
+   "feed": "https://rss.buzzsprout.com/1509811.rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "Telling Our Own Stories",
+     "date": "2022-07-29",
+     "audio": "https://www.buzzsprout.com/1509811/episodes/11044212-telling-our-own-stories.mp3",
+     "type": "audio/mpeg",
+     "duration": "3810",
+     "link": ""
+    },
+    {
+     "title": "BoOTS: Liberation In The Masses And In The Margins Rawdio Book Preview",
+     "date": "2022-07-29",
+     "audio": "https://www.buzzsprout.com/1509811/episodes/11044206-boots-liberation-in-the-masses-and-in-the-margins-rawdio-book-preview.mp3",
+     "type": "audio/mpeg",
+     "duration": "661",
+     "link": ""
+    },
+    {
+     "title": "A Message From Brother Eric About Maroonteenth",
+     "date": "2022-06-01",
+     "audio": "https://www.buzzsprout.com/1509811/episodes/10627289-a-message-from-brother-eric-about-maroonteenth.mp3",
+     "type": "audio/mpeg",
+     "duration": "279",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "name": "Women In Cooperation: Co-op Queens - Herstory In Black",
+   "subject": "Black Homesteads, Farms and Co-ops",
+   "publisher": "LA Simons",
+   "site": "https://nationalcoopmedia.com",
+   "feed": "https://media.rss.com/icm/feed.xml",
+   "note": "",
+   "episodes": [
+    {
+     "title": "General Info-Shared Services Cooperative",
+     "date": "2025-08-26",
+     "audio": "https://content.rss.com/episodes/258651/2185160/icm/2025_08_26_22_13_24_1fc00cd0-2aad-422f-b307-58e4dc9639f4.mp3",
+     "type": "audio/mpeg",
+     "duration": "334",
+     "link": "https://rss.com/podcasts/icm/2185160"
+    },
+    {
+     "title": "Women In Cooperation: Co-op Queens - Herstory In Black Episode 3 Shirley Sherrod",
+     "date": "2024-08-01",
+     "audio": "https://content.rss.com/episodes/258651/1593698/icm/2024_08_01_05_10_37_880fe81d-71fc-4fb3-9732-b0d530e1a738.mp3",
+     "type": "audio/mpeg",
+     "duration": "4207",
+     "link": "https://rss.com/podcasts/icm/1593698"
+    },
+    {
+     "title": "Women In Cooperation: Co-op Queens Herstory in Black Episode 1 Dr. Jessica Gordon Nembhard",
+     "date": "2024-08-01",
+     "audio": "https://content.rss.com/episodes/258651/1593663/icm/2024_08_01_04_43_52_759da48d-d6d1-4903-b52e-c87fff7ac5ff.mp3",
+     "type": "audio/mpeg",
+     "duration": "4771",
+     "link": "https://rss.com/podcasts/icm/1593663"
+    }
+   ]
+  }
+ ],
+ "dropped": []
+}
