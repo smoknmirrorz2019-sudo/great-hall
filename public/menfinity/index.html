@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf8f1">
+<title>Menfinity Suits · Quantum Fusion · The House Walkthrough</title>
+<meta name="description" content="Walk the Menfinity Suits house: atrium, runway, tailoring atelier, fitting rooms, private shopper salon, dressing rooms, boudoir and leisure gallery, VIP lounge. Every design is proposed; nothing is for sale.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23070708'/%3E%3Crect x='9' y='9' width='46' height='46' rx='4' fill='none' stroke='%23d8202e' stroke-width='4'/%3E%3Cpath d='M32 15l8 17-8 17-8-17z' fill='%23f3efe6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./tour/tour.css">
+<style>:root{--accent:#c8102e}</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><b>MENFINITY SUITS</b><small>Quantum Fusion™ · The House</small></div>
+  <a class="tlink primary" href="./book/">House Book</a><a class="tlink to-hall hide-sm" href="../">← Great Hall</a>
+</header>
+<main class="stage" id="stage" aria-label="Room view. Drag or swipe to look around; use the arrow keys on a keyboard.">
+  <div class="pan" id="pan"><img class="room" id="roomImg" alt="" draggable="false" decoding="async"><div id="hotspots" style="position:absolute;inset:0"></div></div>
+  <div class="loading" id="loading">Opening the room…</div>
+  <div class="roomtag" aria-live="polite"><div class="n" id="tagN"></div><h1 id="tagT"></h1><p id="tagS"></p></div>
+  <div class="status">Proposed · not for sale</div>
+  <div class="hint" id="hint">↔ Drag to look around · tap a + for details</div>
+</main>
+<nav class="dock" aria-label="Rooms">
+  <button class="dbtn" id="prev" type="button" aria-label="Previous room">←</button>
+  <button class="dbtn gold" id="mapBtn" type="button">Rooms</button>
+  <div class="dots" id="dots"></div>
+  <button class="dbtn" id="motionBtn" type="button" aria-label="Play this room’s motion moment">▶ Motion</button>
+  <button class="dbtn" id="next" type="button" aria-label="Next room">→</button>
+</nav>
+<div class="sheet-bg" id="sheetBg"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Details"><div id="sheetBody"></div></section>
+<div class="movie" id="movie" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Motion moment">
+  <video id="movieVideo" muted playsinline loop preload="none"></video>
+  <div class="cap"><span id="movieCap"></span><button class="dbtn gold" id="movieClose" type="button">Close</button></div>
+  <p class="foot-note">Muted. Tap the picture to pause or play.</p>
+</div>
+<noscript><div><h2>Grand Atrium</h2><p>Roaring Twenties marble and brass, built for the 2030s.</p><img src="./tour/m01-atrium.webp" alt="a white marble atrium with a brass double staircase, suited mannequins in black, white and red, and patrons at a black marble desk" loading="lazy"><h2>Runway Hall</h2><p>The house walks: models in Quantum Fusion tailoring, front row full.</p><img src="./tour/m02-runway.webp" alt="a black lacquer runway with a red light line, three models in black, white and red tailoring and a full front row" loading="lazy"><h2>Tailoring Atelier</h2><p>Chalk, shears and bolts of tweed, mohair and flannel.</p><img src="./tour/m03-atelier.webp" alt="tailors chalking and cutting pinstripe wool on an oak table beneath shelves of cloth bolts" loading="lazy"><h2>Fitting Rooms</h2><p>A fitter pins the hem before the three-way mirror.</p><img src="./tour/m04-fitting.webp" alt="a client on a fitting pedestal in a navy three-piece suit, one fitter pinning the hem, another chalking the shoulder, a gilded three-way mirror" loading="lazy"><h2>Private Shopper Salon</h2><p>Champagne, swatch books and a patron who knows exactly what he does not want.</p><img src="./tour/m05-salon.webp" alt="a private shopper in a white suit presenting swatch books and a red tie to a seated older patron holding champagne" loading="lazy"><h2>Dressing Rooms</h2><p>Walnut wardrobes, overcoats, hats and two-tone shoes.</p><img src="./tour/m06-dressing.webp" alt="glass-front walnut wardrobes of coats, hats and shoes; a valet helps a man into a camel overcoat while a woman chooses a hat" loading="lazy"><h2>Boudoir &amp; Leisure Gallery</h2><p>Silk robes, velvet smoking jackets and the art of staying in.</p><img src="./tour/m07-boudoir.webp" alt="silk and velvet robes on dress forms and a rail, a red velvet chaise where a couple in loungewear relax" loading="lazy"><h2>VIP Lounge</h2><p>Members, decanters and a grand piano at dusk.</p><img src="./tour/m08-vip.webp" alt="a members lounge at dusk with a brass bar, red leather club chairs, a grand piano and well-dressed guests" loading="lazy"></div></noscript>
+<script src="./tour/rooms.js"></script>
+<script src="./tour/tour.js"></script>
+</body>
+</html>
