@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:21:54Z",
+ "updated": "2026-12-31T01:04:16Z",
  "shows": [
   {
    "name": "This is Cohousing (The Cohousing Company)",
@@ -236,6 +236,40 @@
      "type": "audio/mpeg",
      "duration": "00:53:36",
      "link": "https://longnow.org/talks/02026-heggli-keats-csank"
+    }
+   ]
+  },
+  {
+   "name": "Words of Taoism",
+   "subject": "Tao",
+   "publisher": "Words of Taoism",
+   "site": "https://taoismteachings.substack.com/podcast",
+   "feed": "https://api.substack.com/feed/podcast/2742048.rss",
+   "note": "",
+   "episodes": [
+    {
+     "title": "The Tao Te Ching Podcast - Chapter 30: Knowing When to Stop",
+     "date": "2026-12-09",
+     "audio": "https://api.substack.com/feed/podcast/226506622/3bcfd1c036174e2d0b0132305c5fcb23.mp3",
+     "type": "audio/mpeg",
+     "duration": "159",
+     "link": "https://taoismteachings.substack.com/p/the-tao-te-ching-podcast-chapter-ca4"
+    },
+    {
+     "title": "The Tao Te Ching Podcast - Chapter 29: The wish to get everything exactly right",
+     "date": "2026-12-02",
+     "audio": "https://api.substack.com/feed/podcast/226505901/1da4e97ee9fceee3a0dca2f16326989e.mp3",
+     "type": "audio/mpeg",
+     "duration": "89",
+     "link": "https://taoismteachings.substack.com/p/the-tao-te-ching-podcast-chapter-251"
+    },
+    {
+     "title": "The Tao Te Ching Podcast - Chapter 28: Know your strength",
+     "date": "2026-11-25",
+     "audio": "https://api.substack.com/feed/podcast/226505241/f11f0440f3b5479ade99f17a61c36442.mp3",
+     "type": "audio/mpeg",
+     "duration": "111",
+     "link": "https://taoismteachings.substack.com/p/the-tao-te-ching-podcast-chapter-911"
     }
    ]
   },
@@ -1022,11 +1056,5 @@
    ]
   }
  ],
- "dropped": [
-  {
-   "name": "Words of Taoism",
-   "feed": "https://api.substack.com/feed/podcast/2742048.rss",
-   "why": "HTTP Error 403: Forbidden"
-  }
- ]
+ "dropped": []
 }
