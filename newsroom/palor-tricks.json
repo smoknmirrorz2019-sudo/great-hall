@@ -1,330 +1,296 @@
 {
- "updated_at": "2026-12-31T07:03:58-06:00",
- "method": "Coverage counts are a sample of rated outlets found carrying each story on Dec. 30-31, 2026, taken from news-aggregator source listings (including Ground News), plus Dirttt Nap News checks of the linked articles. Lean labels follow AllSides where it rates the outlet, otherwise the Ground News rating as marked. They are not a full census of all media.",
+ "updated_at": "2027-01-01T07:04:10-06:00",
+ "method": "Coverage counts are a sample of rated outlets found carrying each story on Dec. 30, 2026 to Jan. 1, 2027, taken from news-aggregator source listings (including Ground News), plus Dirttt Nap News checks of the linked articles. Lean labels follow AllSides where it rates the outlet, otherwise the Ground News rating as marked. They are not a full census of all media.",
  "stories": [
   {
-   "id": "2026-12-31-canada-auto-steel-tariffs",
-   "headline": "US 50% tariffs on Canadian cars, auto parts and steel are due to start New Year's Day",
+   "id": "2027-01-01-cuba-southcom-contingency-plans",
+   "headline": "Pentagon orders updated plans for possible Cuban retaliation after the Havana shipyard strike",
    "date": "2026-12-31",
-   "lean_gap": "left",
+   "lean_gap": "right",
    "counts": {
-    "left": 13,
-    "center": 9,
-    "right": 0
+    "left": 1,
+    "center": 4,
+    "right": 6
    },
-   "summary": "President Trump's 50 percent tariffs on Canadian cars, auto parts and steel are set to take effect on Jan. 1, after trade talks broke down in August and both countries imposed retaliatory duties. The Hill reports Trump has not said whether he will go through with them or delay them for negotiations. U.S. Trade Representative Jamieson Greer says the two sides had been quite close on a deal for months.",
-   "smoke_screen": "Analysis: In our sample of 22 rated outlets, none were on the right, and most came from Canadian regional papers. The angle that gets lost is the U.S. side of the ledger. The Hill cites an Oxford Economics analysis that Kentucky, Michigan and Indiana are exposed disproportionately, and notes that Toyota and Honda made 76.5 percent of Canada's vehicle output in 2025. It also quotes Greer's argument that loosening the tariffs would undermine progress in reshoring autos and steel. Both the cost argument and the reshoring argument deserve to be read side by side.",
-   "spirit": "A trade war is rarely about steel alone; it is about who owes whom, and whether a neighbor is still trusted as a neighbor. When trust frays, both sides reach for walls and call it strength, while the ordinary workers on either side of the line carry the weight. The old question underneath the numbers is whether security is built by pulling closer or by pushing away.",
+   "summary": "The Pentagon has told U.S. Southern Command to refine short-term contingency plans in case Cuba retaliates against Guantanamo Bay or other U.S. assets, a source told The Hill. The order follows Monday's U.S. strike on a Havana naval shipyard, which President Trump said held Cuba's drone and unmanned-weapons development. Trump warned Cuba against retaliating, and Cuba's president said Havana will not surrender or kneel.",
+   "smoke_screen": "Analysis: In our sample, 6 of 11 rated outlets lean right and only 1 leans left, largely because the report rests on an anonymous defense source and was picked up by wire-style and international outlets. The under-covered angle is the justification gap: Ground News's summary notes a reported CIA assessment that the Cuban drones lacked the range to reach the U.S., a claim we could not confirm in the articles we opened. Contingency planning is routine, but the public record of why the strike was ordered, and Congress's role in it, deserves close reading on both sides.",
+   "spirit": "When one side calls a strike defense and the other calls it provocation, fear is doing most of the talking. Nations, like people, often prepare hardest for the retaliation their own actions invite. The moral question beneath the strategy is whether strength can be shown without the ordinary people of Havana and Guantanamo paying for it.",
    "sources": [
     {
      "outlet": "The Hill",
      "lean": "Center",
-     "title": "New US tariffs on Canadian autos, steel set to go into effect on New Year's Day",
-     "url": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/"
+     "title": "Pentagon directs military to 'refine' contingency plans if Cuba retaliates",
+     "url": "https://thehill.com/policy/defense/6310173-pentagon-orders-southcom-contingency-plans/"
     },
     {
-     "outlet": "The Toronto Star",
+     "outlet": "41NBC News",
+     "lean": "Center (Ground News rating)",
+     "title": "U.S. prepares for possible Cuban retaliation as stranded Americans seek answers",
+     "url": "https://www.41nbc.com/us-prepares-cuba-retaliation-stranded-americans/"
+    },
+    {
+     "outlet": "ANI News",
+     "lean": "Lean Right (Ground News rating)",
+     "title": "Pentagon directs US Southern Command to refine contingency plans for potential Cuban retaliation, regime collapse: Report",
+     "url": "https://www.aninews.in/news/world/us/pentagon-directs-us-southern-command-to-refine-contingency-plans-for-potential-cuban-retaliation-regime-collapse-report20261231110413"
+    },
+    {
+     "outlet": "Rediff",
+     "lean": "Lean Right (Ground News rating)",
+     "title": "Pentagon prepares for Cuban retaliation",
+     "url": "https://www.rediff.com/news/report/pentagon-prepares-for-cuban-retaliation/20261231.htm"
+    },
+    {
+     "outlet": "Fakti.bg",
      "lean": "Lean Left (Ground News rating)",
-     "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026",
-     "url": "https://www.thestar.com/news/canada/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_724b443b-58d9-57a2-bf60-f32af5ca76ba.html"
-    },
-    {
-     "outlet": "The Globe and Mail",
-     "lean": "Center (Ground News rating)",
-     "title": "Canada, U.S. quiet on trade talks as Trump's auto tariff deadline nears",
-     "url": "https://www.theglobeandmail.com/world/us-politics/article-canada-us-trade-talks-auto-tariff-deadline-january-1/"
-    },
-    {
-     "outlet": "Winnipeg Free Press",
-     "lean": "Center (Ground News rating)",
-     "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026",
-     "url": "https://www.winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026"
+     "title": "US Fears Retaliation From Cuba After Attack",
+     "url": "https://fakti.bg/world/1116342-sasht-se-opasavat-ot-otveten-udar-na-kuba-sled-atakata"
     }
    ]
   },
   {
-   "id": "2026-12-30-hillhouse-ice-release",
-   "headline": "Canadian online creator held by US immigration agents since Dec. 3 is granted release, his sister says",
-   "date": "2026-12-30",
-   "lean_gap": "left",
+   "id": "2027-01-01-jeffries-china-select-committee",
+   "headline": "Incoming Speaker Jeffries leaves the House China committee's future undecided",
+   "date": "2026-12-31",
+   "lean_gap": "right",
    "counts": {
-    "left": 12,
-    "center": 13,
-    "right": 0
+    "left": 1,
+    "center": 1,
+    "right": 4
    },
-   "summary": "Jacob Hillhouse, a 28-year-old Canadian social media creator, was granted release from ICE detention in California a day after a judge denied bail, his sister Megan Hillhouse told The Canadian Press. The Department of Homeland Security has said he entered the country legally last January but overstayed his visa. He was arrested days after a river stunt during a storm that drew more than 100 Los Angeles fire personnel and two helicopters.",
-   "smoke_screen": "Analysis: In our sample none of the 25 rated outlets were on the right, and almost all were Canadian. The part that is easy to miss is how the two sides of the story fit together. The visa-overstay claim comes from DHS and the family's account comes from his sister; the reports we read say it is not clear what the next legal steps are, and ICE did not immediately respond to a request for comment. A fuller read keeps the enforcement rationale and the family's account in the same frame.",
-   "spirit": "One young man's detention becomes a mirror for a country's argument about borders, rules and mercy. Law asks for order, and conscience asks what order is for; most people hold both and feel the pull. How a society treats a stranger who has broken a rule, and the families waiting outside the door, says much about what it thinks a person is worth.",
+   "summary": "Speaker-designate Hakeem Jeffries's office said he will decide early in the new Congress whether to continue the House Select Committee on the Chinese Communist Party, and in what form. A spokeswoman said the Armed Services, Foreign Affairs and Intelligence committees will stay engaged on China in the meantime. The panel's chair, Rep. John Moolenaar, has publicly urged its renewal.",
+   "smoke_screen": "Analysis: Right-leaning outlets carried this four to one over left-leaning ones in our sample, framing it as a threat to the panel. The fuller picture in The Hill's report is that the statement commits Democrats to competing with China through existing committees, and that the select panel was created in 2023 with broad bipartisan support. The real question left open is whether a standalone investigative panel or standing committees is the better tool, a procedural point both sides are skipping.",
+   "spirit": "Institutions are human promises made durable, and every change of power asks which promises survive. A committee can guard a nation's attention the way a watchman guards a gate, but attention itself is a choice made again each day. Vigilance and suspicion look alike from far away, and discipline is knowing the difference.",
    "sources": [
     {
-     "outlet": "Winnipeg Free Press (Canadian Press)",
-     "lean": "Center (Ground News rating)",
-     "title": "Canadian influencer granted release from ICE detention in California: sister",
-     "url": "https://www.winnipegfreepress.com/canada/2026/12/30/canadian-influencer-granted-release-from-ice-detention-in-california-sister"
+     "outlet": "The Hill",
+     "lean": "Center",
+     "title": "Jeffries won't commit to China select panel in new Congress",
+     "url": "https://thehill.com/homenews/house/6310255-jeffries-evaluates-china-select-committee-future/mlite/"
     },
     {
-     "outlet": "CTV News",
-     "lean": "Center (Ground News rating)",
-     "title": "Canadian influencer granted release from ICE detention in California: sister",
-     "url": "https://www.ctvnews.ca/canada/article/canadian-influencer-granted-release-from-ice-detention-in-california-sister/"
+     "outlet": "Washington Examiner",
+     "lean": "Lean Right",
+     "title": "Jeffries noncommittal on continuing key House China committee, jeopardizing its future",
+     "url": "https://www.washingtonexaminer.com/news/house/4849147/hakeem-jeffries-noncommittal-continuing-house-china-committee/"
     },
     {
-     "outlet": "The Hamilton Spectator",
-     "lean": "Lean Left (Ground News rating)",
-     "title": "Canadian influencer granted release from ICE detention in California: sister",
-     "url": "https://www.thespec.com/news/canada/canadian-influencer-granted-release-from-ice-detention-in-california-sister/article_48a68416-f402-55b6-a731-42b0c5c974b0.html"
+     "outlet": "Washington Times",
+     "lean": "Lean Right",
+     "title": "House Democrats punt on renewing panel focused on China threat",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/house-democrats-punt-renewing-panel-focused-china-threat/"
+    },
+    {
+     "outlet": "Newsmax",
+     "lean": "Right",
+     "title": "New Speaker Won't Commit to Keeping China Panel",
+     "url": "https://www.newsmax.com/newsfront/hakeem-jeffries-china-commitee/2026/12/31/id/1281311/"
+    },
+    {
+     "outlet": "Politico",
+     "lean": "Lean Left",
+     "title": "Jeffries remains noncommittal on preserving China select committee",
+     "url": "https://www.politico.com/news/2026/12/31/jeffries-china-select-committee-decision-01231784"
     }
    ]
   },
   {
-   "id": "2026-12-30-wapo-iran-war-messaging",
-   "headline": "Washington Post report says officials describe a gap between public Iran-war messaging and internal assessments",
-   "date": "2026-12-30",
+   "id": "2027-01-01-walz-harvard-fellowship",
+   "headline": "Outgoing Gov. Walz will spend spring 2027 as a Harvard Institute of Politics fellow",
+   "date": "2026-12-31",
+   "lean_gap": "right",
+   "counts": {
+    "left": 0,
+    "center": 1,
+    "right": 6
+   },
+   "summary": "Minnesota Gov. Tim Walz, who leaves office Jan. 4, will be a resident fellow at Harvard's Institute of Politics in spring 2027, The Hill reports, and plans to teach a course on federalism using Minnesota as a case study. He announced the move in a video on X. Walz dropped a third re-election bid in January as fraud scandals in state social service programs weighed on his administration.",
+   "smoke_screen": "Analysis: The right-leaning pieces we opened tied the move to the Minnesota fraud scandals, while one center outlet and no left-rated outlet carried it. What is missing is a plain account of the fellowship itself: The Hill notes previous fellows include Republicans such as former Arizona Gov. Doug Ducey, and one right-leaning article says Maine Gov. Janet Mills will also join. Whether it is a reward, an exit, or a normal post-office step is opinion; the verifiable part is the semester-long teaching role.",
+   "spirit": "We often read a person's departure as a verdict, and the story we tell depends on what we already believe about them. Public life asks people to carry the weight of many others' hopes and grievances, then lets the crowd decide what that weight meant. Accountability and mercy are both needed, and neither is served by contempt.",
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "lean": "Center",
+     "title": "Walz is trading in his governor's mansion for a Harvard classroom",
+     "url": "https://thehill.com/homenews/state-watch/6310974-tim-walz-harvard-teaching-fellowship/"
+    },
+    {
+     "outlet": "Twitchy",
+     "lean": "Far Right (Ground News rating)",
+     "title": "'Fleeing the Scene of the Crime'! Tim Walz's Moving Update Shocks Few",
+     "url": "https://twitchy.com/dougp/2026/12/31/destroys-mn-moves-to-boston-tim-walzs-career-update-shocks-few-n2435971"
+    },
+    {
+     "outlet": "The Daily BS",
+     "lean": "Lean Right (Ground News rating)",
+     "title": "Tim Walz is leaving Minnesota for Boston. The fraud mess stays behind",
+     "url": "https://thedailybs.com/2026/12/31/tim-walz-moving-to-boston-harvard-minnesota-fraud/"
+    },
+    {
+     "outlet": "TrendingPolitics",
+     "lean": "Right (Ground News rating)",
+     "title": "Tim Walz Announces Surprise Cross-Country Move",
+     "url": "https://trendingpoliticsnews.com/tim-walz-announces-surprise-cross-country-move-cmc/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-ny-transit-gun-ban-challenge",
+   "headline": "Gun-rights groups ask a federal judge to strike down New York's ban on carrying guns on public transit",
+   "date": "2026-12-31",
+   "lean_gap": "right",
+   "counts": {
+    "left": 0,
+    "center": 1,
+    "right": 6
+   },
+   "summary": "The Second Amendment Foundation and the Firearms Policy Coalition have asked a federal court in the Western District of New York for summary judgment against the state's ban on carrying firearms on buses, trains and subways, citing the Supreme Court's Bruen decision. Fox News reports the 2nd Circuit effectively upheld the state's sensitive-places law in September 2025, and that New York's attorney general says such laws save lives. The offices of the governor, the mayor and the attorney general did not respond to Fox's request for comment on the motion.",
+   "smoke_screen": "Analysis: Six of seven rated outlets in our sample lean right and none lean left, even though the case touches transit safety, a topic left-leaning outlets often cover. The angle left out by both sides is the competing evidence: the plaintiffs argue riders without cars are denied self-defense, while Fox itself cites a Manhattan Institute finding that subway murders have more than tripled since 2020, a fact used to argue in both directions. How courts weigh historical tradition against modern crowded transit is the open legal question.",
+   "spirit": "The right to defend oneself and the wish to live among the unarmed both spring from the same root, which is fear of being harmed. A society is measured by how it balances a person's dignity against the safety of the crowd around them. Laws can regulate tools, but peace is finally carried in the hearts of those who ride together.",
+   "sources": [
+    {
+     "outlet": "Fox News",
+     "lean": "Right",
+     "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
+     "url": "https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban"
+    },
+    {
+     "outlet": "Washington Times",
+     "lean": "Lean Right",
+     "title": "Second Amendment group goes to court to stop New York's ban on carrying guns on public transit",
+     "url": "https://www.washingtontimes.com/news/2026/dec/28/second-amendment-group-goes-court-stop-new-yorks-ban-carrying-guns/"
+    },
+    {
+     "outlet": "The Daily Caller",
+     "lean": "Right (Ground News rating)",
+     "title": "Blue State's 'Sensitive Places' Carry Ban Targeted By Pro-Gun Group",
+     "url": "https://dailycaller.com/2026/12/29/new-yorks-sensitive-places-carry-ban-targeted-by-pro-gun-group/"
+    },
+    {
+     "outlet": "Intellinews",
+     "lean": "Center (Ground News rating)",
+     "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
+     "url": "https://intelli.news/2027/01/01/gun-rights-group-asks-court-to-overturn-nys-unconstitutional-subway-gun-ban/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-ukraine-tps-extended",
+   "headline": "US automatically extends deportation protection for about 103,700 Ukrainians through April 19",
+   "date": "2026-12-31",
    "lean_gap": "left",
    "counts": {
-    "left": 10,
-    "center": 2,
+    "left": 15,
+    "center": 5,
     "right": 3
    },
-   "summary": "The Washington Post reported that current and former officials say the Trump administration's public statements on the Iran war diverged from internal intelligence and Pentagon data on casualties, costs, missile stocks and Iran's leadership. Summaries of the report say internal tracking shows Iran kept more than 70 percent of its prewar missile stockpile and put the war's cost at $47.1 billion. The sources we read do not include a detailed White House rebuttal.",
-   "smoke_screen": "Analysis: Left-leaning outlets carried most of the 15 rated pieces in our sample, and only a few right-leaning outlets ran it. The report rests on anonymous officials and documents the Post says it obtained, so readers cannot check them directly. The Hill separately reports Trump is weighing resuming major strikes, and a Reuters wire item says Iran warns it is ready for a return to war, so the question of what the public is being told is not academic. The missing angle is the administration's own response, which the pieces we read do not detail.",
-   "spirit": "War asks a people to trust what they cannot see, and that is where truth and fear meet. Leaders are tempted to tell comforting stories, and citizens are tempted to believe the story that suits their side. A society stays healthy when it can bear an unwelcome fact from either direction, and loses something when it can't.",
+   "summary": "Temporary Protected Status for Ukrainians in the U.S. was automatically extended six months, to April 19, 2027, after the Homeland Security secretary did not make a decision before the deadline. A Federal Register notice says events in Ukraine hampered the review, and encourages beneficiaries to prepare for a return if the status is not extended again. Al Jazeera cites DHS's estimate of 103,700 Ukrainians covered; the next decision deadline is Feb. 18, 2027.",
+   "smoke_screen": "Analysis: Left-leaning outlets outnumbered right-leaning ones five to one in our sample, largely by contrasting this extension with the administration's ending of TPS for 15 other countries. The angle right-leaning outlets skip is the legal mechanism: the extension is automatic under the statute because no timely decision was made, not a policy choice, and the notice itself tells beneficiaries to prepare to leave. Whether it is a reprieve or a countdown depends on the February decision.",
+   "spirit": "A piece of paper that says you may stay is also a clock. For a hundred thousand people the war is not a headline but a question of where a child will sleep in spring. How a nation treats the temporarily sheltered shows whether hospitality is a principle or only a season.",
    "sources": [
     {
-     "outlet": "The Washington Post",
+     "outlet": "The Hill",
+     "lean": "Center",
+     "title": "DHS extends temporary protections for Ukrainians through April",
+     "url": "https://thehill.com/homenews/administration/6310586-dhs-extends-ukraine-tps/"
+    },
+    {
+     "outlet": "Al Jazeera",
      "lean": "Lean Left",
-     "title": "Inside Trump's deceptive war on Iran",
-     "url": "https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran/"
+     "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine"
     },
     {
-     "outlet": "Asia Times",
+     "outlet": "Kyiv Post",
      "lean": "Lean Left (Ground News rating)",
-     "title": "Washington Post: Trump misled on 'nearly every' Iran war element",
-     "url": "https://asiatimes.com/2026/12/washington-post-trump-misled-at-nearly-every-point-in-iran-war/"
+     "title": "US Extends Temporary Protected Status for Ukrainians to April",
+     "url": "https://www.kyivpost.com/post/94315"
     },
     {
-     "outlet": "Daily Kos",
-     "lean": "Left (Ground News rating)",
-     "title": "New report proves Trump's Iran war is a massive flop",
-     "url": "https://www.dailykos.com/stories/2026/12/30/800148661/world/report-trump-iran-war-a-massive-flop/"
-    },
-    {
-     "outlet": "Hindustan Times",
-     "lean": "Center (Ground News rating)",
-     "title": "Trump declared Iran war victory, but Tehran retains 70% of missile stockpile: Report",
-     "url": "https://www.hindustantimes.com/world-news/us-news/trump-declared-iran-war-victory-but-tehran-retains-70-of-missile-stockpile-report-101798681934132.html"
-    },
-    {
-     "outlet": "India Today",
-     "lean": "Lean Right (Ground News rating)",
-     "title": "From US losses to nuclear threat, how Trump misled Americans on Iran war: Report",
-     "url": "https://www.indiatoday.in/world/story/iran-war-us-losses-pickaxe-nuclear-facilities-donald-trump-misled-americans-claims-false-bombshell-report-3072329-2026-12-31"
+     "outlet": "The Epoch Times",
+     "lean": "Lean Right",
+     "title": "Trump Admin Extends Temporary Protected Status for Ukrainians",
+     "url": "https://www.theepochtimes.com/world/trump-admin-extends-temporary-protected-status-for-ukrainians-6143559"
     }
    ]
   },
   {
-   "id": "2026-12-30-texas-data-centers-hinojosa",
-   "headline": "Texas's incoming Democratic governor promises tougher data-center rules as a permit rush builds",
-   "date": "2026-12-30",
+   "id": "2027-01-01-oklahoma-epstein-lawsuit",
+   "headline": "Oklahoma's Republican attorney general sues the Justice Department for withheld Epstein records",
+   "date": "2026-12-31",
+   "lean_gap": "left",
+   "counts": {
+    "left": 5,
+    "center": 0,
+    "right": 1
+   },
+   "summary": "Oklahoma Attorney General Gentner Drummond, a Republican, sued the Justice Department on Dec. 18 under the second Epstein Files Transparency Act, seeking an inventory of roughly 200,000 withheld or redacted pages and records tied to a 2020 FBI tip about a woman later found dead in Oklahoma. He told CNN the department has 'absolutely no defense' and stressed his office is not asserting the tip is true, only seeking the file. The Independent reports Attorney General Todd Blanche has said he expects to fight the statute as unconstitutional.",
+   "smoke_screen": "Analysis: Left-leaning outlets carried this five to one over right-leaning ones in our sample, yet the central figure is a Republican official and the law passed over a presidential veto with bipartisan votes. That makes it a test of whether transparency rules bind any administration, not a partisan story. The unanswered facts are the tip's substance and the department's legal case, and only the court filings will settle them.",
+   "spirit": "Hidden things have a way of growing heavier the longer they are hidden, and the public's hunger to know is a kind of moral instinct. Yet the dead and the injured are people, not exhibits, and truth should be sought with care for those it touches. Justice needs both light and restraint.",
+   "sources": [
+    {
+     "outlet": "The Independent",
+     "lean": "Lean Left",
+     "title": "Oklahoma attorney general says DOJ has 'absolutely no defense' for withholding Epstein files",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-oklahoma-lawsuit-b3110819.html"
+    },
+    {
+     "outlet": "HuffPost",
+     "lean": "Left",
+     "title": "'Absolutely No Defense': Republican AG Blasts Trump DOJ Over Withheld Epstein Files",
+     "url": "https://www.huffpost.com/entry/oklahoma-attorney-general-epstein-files-lawsuit_n_6b35a30fe4b0a1b65003beb9"
+    },
+    {
+     "outlet": "Raw Story",
+     "lean": "Left (Ground News rating)",
+     "title": "Trump torched by red state AG over Epstein stonewalling: Stop 'hiding behind privilege'",
+     "url": "https://www.rawstory.com/oklahoma-epstein-2678903200/"
+    },
+    {
+     "outlet": "Next News Network",
+     "lean": "Far Right (Ground News rating)",
+     "title": "49 State AGs Sit on Their Hands While Oklahoma Sues DOJ for Epstein Files",
+     "url": "https://nextnewsnetwork.com/2026/12/29/bombshell-49-state-ags-sit-on-their-hands-while-oklahoma-sues-doj-for-epstein-files"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-haaland-new-mexico-oil-wealth",
+   "headline": "Deb Haaland takes office as New Mexico governor promising to turn oil money into daily gains",
+   "date": "2027-01-01",
    "lean_gap": "left",
    "counts": {
     "left": 7,
     "center": 9,
     "right": 1
    },
-   "summary": "Gov.-elect Gina Hinojosa, sworn in Jan. 19 as Texas's first Democratic governor in decades, campaigned on blocking data-center permits unless they benefit Texans, and wants to end subsidies, give local zoning power and regulate water use. The AP reports nearly 70 air-pollution permits have been applied for by data-center-connected gas power projects since the election. Her plans face a Republican-controlled state Senate.",
-   "smoke_screen": "Analysis: Only one right-leaning outlet in our 17-outlet sample ran the AP story. The practical angle is how little is settled: Hinojosa has not said what actions she would take to halt permitting, and a Public Citizen analyst says it is an open question what she can do. Meanwhile developers say projects already permitted will continue, and some are rushing approvals before she takes office. For a state drought and a power grid under strain, both the growth case and the regulation case rest on facts not yet in evidence.",
-   "spirit": "Every age builds temples to what it fears losing, and ours are humming warehouses of servers drinking power and water. The tension is old: the hunger for speed and abundance against the quiet claims of land, community and the common good. What a people chooses to protect first reveals what it truly worships.",
+   "summary": "Democrat Deb Haaland is sworn in Friday as New Mexico's governor, the first Native American woman to lead a U.S. state. AP reports the state's oil and gas industry has produced record revenue, yet New Mexico remains among the poorest states, and she has pledged to diversify the economy with wind, solar and geothermal power. Republican lawmakers and industry groups say her record at Interior could reduce oil production and state revenue.",
+   "smoke_screen": "Analysis: Left-leaning and center outlets made up 16 of 17 in our sample, with one right-leaning outlet, mostly through the same AP story. The angle thinly covered is the concrete early test in AP's report: Haaland has pledged an executive order pausing large new data centers until the legislature sets rules, and she must balance that with the oil revenue that funds programs like free childcare. The trade-off between revenue and protection is where her first months will be judged.",
+   "spirit": "A state sitting on wealth beneath the ground while its people go without is an old human puzzle: abundance does not distribute itself. Land is both livelihood and inheritance, and those who lived there longest often carry a different sense of time. Stewardship asks whether we take from the earth as guests or as owners.",
    "sources": [
     {
-     "outlet": "ABC News (AP)",
-     "lean": "Lean Left",
-     "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
-     "url": "https://abcnews.com/US/wireStory/democrats-promises-tough-data-centers-face-big-test-139266831"
-    },
-    {
-     "outlet": "Washington Times (AP)",
-     "lean": "Lean Right",
-     "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
-     "url": "https://www.washingtontimes.com/news/2026/dec/30/democrats-promises-get-tough-data-centers-face-big-test-booming-texas/"
-    },
-    {
-     "outlet": "Spectrum Local News",
-     "lean": "Center (Ground News rating)",
-     "title": "Democrats' promises to get tough on data centers face a big test in Texas",
-     "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/12/30/democrats-face-big-test-in-texas-on-data-centers"
-    },
-    {
-     "outlet": "Quartz",
-     "lean": "Center (Ground News rating)",
-     "title": "Texas and local governments pushed back on data centers in 2026",
-     "url": "https://qz.com/ways-texas-and-local-governments-pushed-back-on-data-centers-in-2026"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-30-khanna-senate-committees",
-   "headline": "Rep. Ro Khanna says Senate Democrats left Gaza critics off foreign-policy committees",
-   "date": "2026-12-30",
-   "lean_gap": "right",
-   "counts": {
-    "left": 1,
-    "center": 1,
-    "right": 7
-   },
-   "summary": "Rep. Ro Khanna (D-Calif.) wrote that three incoming senators who criticized Israel's war in Gaza, Abdul El-Sayed, Peggy Flanagan and Troy Jackson, were not placed on the Foreign Relations, Armed Services or Intelligence committees. He urged putting 'real anti-war voices' on them. The Hill reports several newly assigned Democrats, including Adam Hamilton and James Talarico, have backed blocking offensive aid to Israel.",
-   "smoke_screen": "Analysis: Seven of nine outlets in our sample were on the right, and only two were left or center. Much right-leaning coverage focused on the intra-party clash. The Hill adds context that gets less attention: some Democrats who did get the seats have advocated limits on offensive aid to Israel while avoiding the word 'genocide,' and El-Sayed was assigned to the Health committee. The disagreement is about vocabulary and committee choices as much as policy direction, and Khanna has clashed with Schumer before.",
-   "spirit": "Power gathers in rooms where seats are few, and every seat given is a voice weighed. Movements that hold a moral cause often find the hardest test is not the opponent outside but the compromise inside. Conscience and strategy pull against each other in every party, and honest people disagree about where one should yield to the other.",
-   "sources": [
-    {
-     "outlet": "The Hill",
-     "lean": "Center",
-     "title": "Khanna calls out lack of 'anti-war voices' in Senate committee assignments",
-     "url": "https://thehill.com/the-120/6308999-khanna-calls-antiwar-committee-seats/"
-    },
-    {
-     "outlet": "Common Dreams",
-     "lean": "Left (Ground News rating)",
-     "title": "'Put Real Anti-War Voices' on Key House and Senate Panels, Says Ro Khanna",
-     "url": "https://www.commondreams.org/news/congress-foreign-relations"
-    },
-    {
-     "outlet": "Washington Examiner",
-     "lean": "Lean Right",
-     "title": "Ro Khanna calls out Schumer for excluding anti-Israel senators from key committees",
-     "url": "https://www.washingtonexaminer.com/news/senate/4847920/ro-khanna-knocks-chuck-schumer-committee-exclusions-israel/"
-    },
-    {
-     "outlet": "RedState",
-     "lean": "Right (Ground News rating)",
-     "title": "Ro Khanna Melts Down, Alleges 'Anti-Genocide' Leftists Got Shafted on Senate Committee Assignments",
-     "url": "https://redstate.com/nick-arama/2026/12/30/ro-khanna-has-a-meltdown-accuses-schumer-of-shafting-leftists-on-committee-assignments-n2211071"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-31-copper-tariff-15-percent",
-   "headline": "Trump signs 15% tariff on refined copper starting Jan. 1, rising to 30% in 2028",
-   "date": "2026-12-31",
-   "lean_gap": "right",
-   "counts": {
-    "left": 7,
-    "center": 19,
-    "right": 30
-   },
-   "summary": "President Trump signed a proclamation setting a 15 percent tariff on refined copper imports from Jan. 1, 2027, rising to 30 percent on Jan. 1, 2028. Copper prices jumped on the London Metal Exchange and U.S. copper futures rose about 11 percent, Quartz reports. The Commerce Department is to propose adding copper derivatives within weeks.",
-   "smoke_screen": "Analysis: Of 56 rated outlets in our sample, 30 were right-leaning and only 7 left-leaning. Coverage skewed toward the national-security and domestic-refining rationale, and toward mining-stock gains: Freeport-McMoRan rose 14 percent in extended trading. The angle less visible in the pieces we read is the downstream effect: both rates stack on top of existing duties, and derivatives are next, so costs for builders, utilities and manufacturers using copper are the open question. Quartz also notes large amounts of copper already moved into the U.S. this year, leaving less supply elsewhere.",
-   "spirit": "Metal runs through the wires that carry light into our homes, and so a tax on it touches nearly everyone, though few will feel it by name. Nations speak of security while markets speak of price, and both are expressions of one old desire: to be needed by others but never at their mercy. Prudence asks who gains in the short run, and who pays in the long.",
-   "sources": [
-    {
-     "outlet": "Quartz",
-     "lean": "Center (Ground News rating)",
-     "title": "Copper jumps after U.S. sets 15% tariff on refined copper imports",
-     "url": "https://qz.com/copper-jumps-us-tariff-refined-copper-imports-123126"
-    },
-    {
-     "outlet": "The White House",
-     "lean": "Primary source",
-     "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
-     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
-    },
-    {
-     "outlet": "La Nacion",
-     "lean": "Lean Right (Ground News rating)",
-     "title": "Donald Trump impuso un arancel de 15% a las importaciones de cobre",
-     "url": "https://www.lanacion.com.ar/estados-unidos/donald-trump-impuso-un-arancel-de-15-a-las-importaciones-de-cobre-nid31122026/"
-    },
-    {
-     "outlet": "Voz",
-     "lean": "Right (Ground News rating)",
-     "title": "Trump anuncia un arancel del 15% a las importaciones de cobre",
-     "url": "https://voz.us/es/politica/261231/1001687/trump-anuncia-un-arancel-del-15-a-las-importaciones-de-cobre.html"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-31-xi-economic-goals-met",
-   "headline": "Xi says China met its main 2026 economic goals, with growth around 4.6%",
-   "date": "2026-12-31",
-   "lean_gap": "right",
-   "counts": {
-    "left": 0,
-    "center": 3,
-    "right": 3
-   },
-   "summary": "China's President Xi Jinping said at a New Year's tea party that the country completed its main economic and social goals for 2026, with growth expected around 4.6 percent, according to Xinhua. That would fall within the 4.5 to 5 percent target set in March. The National Bureau of Statistics is expected to publish annual GDP on Jan. 18.",
-   "smoke_screen": "Analysis: No left-leaning outlets appeared in this small sample of six rated pieces. Reuters adds context that tends to get trimmed in shorter write-ups: growth momentum sputtered in October and November as consumption stayed sluggish and the property downturn persisted, exports boosted by the AI-investment race carried the year, and trade tension with the EU and U.S. could weigh on 2027. The 4.6 percent figure is the state news agency's quote of Xi, ahead of official statistics.",
-   "spirit": "Every government loves a year-end accounting that says the work was done. Numbers can be true and still leave out the quiet worry of the household and the shopkeeper. A wise listener holds both the headline and the hush behind it, and asks whose experience the figure includes.",
-   "sources": [
-    {
-     "outlet": "Reuters (via WTVB)",
-     "lean": "Center",
-     "title": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
-     "url": "https://wtvbam.com/2026/12/31/xi-says-china-attains-years-major-economic-goals-expects-growth-of-about-4-6/"
-    },
-    {
-     "outlet": "RTE",
-     "lean": "Center (Ground News rating)",
-     "title": "Xi says China attains year's major economic goals",
-     "url": "https://www.rte.ie/news/business/2026/1231/1604405-chinas-growth-figures-meet-expectations/"
-    },
-    {
-     "outlet": "The Straits Times",
-     "lean": "Lean Right (Ground News rating)",
-     "title": "China GDP growth set to hit 4.6% in 2026",
-     "url": "https://www.straitstimes.com/asia/xi-says-china-attains-years-major-economic-goals-expects-growth-of-about-4-6"
-    },
-    {
-     "outlet": "Yonhap News Agency",
-     "lean": "Lean Right (Ground News rating)",
-     "title": "Xi Jinping: Economic growth of 4.6% this year",
-     "url": "https://www.yna.co.kr/view/AKR20261231154100083"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-31-china-factory-pmi-december",
-   "headline": "China's official factory index stays below 50 for a third month, at 49.5",
-   "date": "2026-12-31",
-   "lean_gap": "right",
-   "counts": {
-    "left": 1,
-    "center": 7,
-    "right": 7
-   },
-   "summary": "China's official manufacturing purchasing managers' index was 49.5 in December, up from 49.4 in November and below the 50 line that separates growth from contraction, the National Bureau of Statistics said. The reading matched economists' forecasts. The non-manufacturing index came in at 50, ending two months of contraction.",
-   "smoke_screen": "Analysis: Business and Asia-based outlets with right-leaning ratings dominated this sample, with one left-leaning outlet among 15. CNBC ties the weakness to higher costs after the war in the Middle East pushed up global energy prices, plus weak consumer demand and a property downturn that make it hard for producers to pass costs on. That links this story to the Iran-war coverage elsewhere on this desk, an angle US coverage of either side rarely draws.",
-   "spirit": "A number like 49.5 is a breath held just below the line, neither collapse nor recovery. Distant wars and distant factories are tied together by the cost of a day's energy and a family's decision whether to spend. The world's separateness is thinner than any border suggests.",
-   "sources": [
-    {
-     "outlet": "CNBC",
-     "lean": "Center",
-     "title": "China's factory activity contracts for a third straight month",
-     "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
-    },
-    {
-     "outlet": "RTTNews",
-     "lean": "Center (Ground News rating)",
-     "title": "China Manufacturing Activity Continues To Shrink",
-     "url": "https://www.rttnews.com/3726212/china-manufacturing-activity-continues-to-shrink.aspx"
-    },
-    {
-     "outlet": "Business Times",
-     "lean": "Lean Right (Ground News rating)",
-     "title": "China's factory slump persists in December as demand sags",
-     "url": "https://www.businesstimes.com.sg/international/global/chinas-factory-slump-persists-december-demand-sags"
-    },
-    {
-     "outlet": "Anadolu Agency",
-     "lean": "Lean Right (Ground News rating)",
-     "title": "China's Factory Activity Contracts for 3rd Straight Month as Demand Weakens",
-     "url": "https://www.aa.com.tr/en/economy/china-s-factory-activity-contracts-for-3rd-straight-month-as-demand-weakens/4176501"
-    },
-    {
-     "outlet": "RTHK",
+     "outlet": "Associated Press (via WTOP)",
      "lean": "Lean Left (Ground News rating)",
-     "title": "PMI climbs for China's manufacturing sector",
-     "url": "https://news.rthk.hk/rthk/en/component/k2/1883503-20261231.htm"
+     "title": "As New Mexico's governor, Deb Haaland promises to put the state's oil wealth to work",
+     "url": "https://wtop.com/national/2027/01/as-new-mexicos-governor-deb-haaland-promises-to-put-the-states-oil-wealth-to-work/"
+    },
+    {
+     "outlet": "Newsday",
+     "lean": "Center (Ground News rating)",
+     "title": "As New Mexico's governor, Deb Haaland promises to put the state's oil wealth to work",
+     "url": "https://www.newsday.com/news/nation/haaland-new-mexico-governor-native-american-michigan-q06103"
+    },
+    {
+     "outlet": "The Toronto Star",
+     "lean": "Lean Left (Ground News rating)",
+     "title": "As New Mexico's governor, Deb Haaland promises to put the state's oil wealth to work",
+     "url": "https://www.thestar.com/news/world/united-states/as-new-mexico-s-governor-deb-haaland-promises-to-put-the-state-s-oil-wealth-to-work/article_afe8cb83-63c9-51f9-9481-5a72ee222b44.html"
+    },
+    {
+     "outlet": "WBAL",
+     "lean": "Lean Right (Ground News rating)",
+     "title": "As New Mexico's governor, Deb Haaland promises to put the state's oil wealth to work",
+     "url": "https://www.wbal.com/as-new-mexicos-governor-deb-haaland-promises-to-put-the-states-oil-wealth-to-work"
     }
    ]
   }
