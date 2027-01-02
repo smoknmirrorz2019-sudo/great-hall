@@ -1,0 +1,497 @@
+{
+  "root": "dist-slim",
+  "total": 10659432,
+  "count": 100,
+  "types": {
+    ".js": 3569018,
+    ".mp4": 546007,
+    ".webm": 453876,
+    ".webp": 6027788,
+    ".css": 51918,
+    ".html": 10825
+  },
+  "top20": [
+    {
+      "file": "assets/main-BaG1qgDC.js",
+      "bytes": 2572112
+    },
+    {
+      "file": "assets/stage-BgpE6DHE.js",
+      "bytes": 735873
+    },
+    {
+      "file": "assets/smoke-portrait-wP9xA7h0.mp4",
+      "bytes": 334048
+    },
+    {
+      "file": "assets/smoke-portrait-JJq5a14S.webm",
+      "bytes": 304511
+    },
+    {
+      "file": "assets/newsroom-dDhS-Aii.js",
+      "bytes": 231212
+    },
+    {
+      "file": "assets/wall-loop-DAVF37lg.mp4",
+      "bytes": 211959
+    },
+    {
+      "file": "assets/poster-comfort-873c9b-B6WlwzCx.webp",
+      "bytes": 198340
+    },
+    {
+      "file": "assets/poster-casbah-e73ce1-BLsYPBAJ.webp",
+      "bytes": 180676
+    },
+    {
+      "file": "assets/panorama-7e106e-DkBTxu41.webp",
+      "bytes": 177458
+    },
+    {
+      "file": "assets/poster-transit-7e8733-CS_10xYD.webp",
+      "bytes": 177456
+    },
+    {
+      "file": "assets/spirit-1eb960-CnuP2y5x.webp",
+      "bytes": 175458
+    },
+    {
+      "file": "assets/poster-hilltown-b22b01-DTWqnG4t.webp",
+      "bytes": 170138
+    },
+    {
+      "file": "assets/bayou-2c0687-CZoTLWAi.webp",
+      "bytes": 165690
+    },
+    {
+      "file": "assets/hydroponic-e00bf1-KJ-AEhyC.webp",
+      "bytes": 161530
+    },
+    {
+      "file": "assets/maker-620055-CayXi1Cm.webp",
+      "bytes": 161126
+    },
+    {
+      "file": "assets/atrium-a82695-Dl3ElhYi.webp",
+      "bytes": 157180
+    },
+    {
+      "file": "assets/maker-f3ace9-BjI9lxOV.webp",
+      "bytes": 155172
+    },
+    {
+      "file": "assets/vinyl-vault-3c37eb-Cs4QLEJc.webp",
+      "bytes": 153342
+    },
+    {
+      "file": "assets/fuller-crown-ce0af1-6Co3accM.webp",
+      "bytes": 152768
+    },
+    {
+      "file": "assets/wall-loop-BcMpcyns.webm",
+      "bytes": 149365
+    }
+  ],
+  "files": [
+    {
+      "file": "assets/main-BaG1qgDC.js",
+      "bytes": 2572112
+    },
+    {
+      "file": "assets/stage-BgpE6DHE.js",
+      "bytes": 735873
+    },
+    {
+      "file": "assets/smoke-portrait-wP9xA7h0.mp4",
+      "bytes": 334048
+    },
+    {
+      "file": "assets/smoke-portrait-JJq5a14S.webm",
+      "bytes": 304511
+    },
+    {
+      "file": "assets/newsroom-dDhS-Aii.js",
+      "bytes": 231212
+    },
+    {
+      "file": "assets/wall-loop-DAVF37lg.mp4",
+      "bytes": 211959
+    },
+    {
+      "file": "assets/poster-comfort-873c9b-B6WlwzCx.webp",
+      "bytes": 198340
+    },
+    {
+      "file": "assets/poster-casbah-e73ce1-BLsYPBAJ.webp",
+      "bytes": 180676
+    },
+    {
+      "file": "assets/panorama-7e106e-DkBTxu41.webp",
+      "bytes": 177458
+    },
+    {
+      "file": "assets/poster-transit-7e8733-CS_10xYD.webp",
+      "bytes": 177456
+    },
+    {
+      "file": "assets/spirit-1eb960-CnuP2y5x.webp",
+      "bytes": 175458
+    },
+    {
+      "file": "assets/poster-hilltown-b22b01-DTWqnG4t.webp",
+      "bytes": 170138
+    },
+    {
+      "file": "assets/bayou-2c0687-CZoTLWAi.webp",
+      "bytes": 165690
+    },
+    {
+      "file": "assets/hydroponic-e00bf1-KJ-AEhyC.webp",
+      "bytes": 161530
+    },
+    {
+      "file": "assets/maker-620055-CayXi1Cm.webp",
+      "bytes": 161126
+    },
+    {
+      "file": "assets/atrium-a82695-Dl3ElhYi.webp",
+      "bytes": 157180
+    },
+    {
+      "file": "assets/maker-f3ace9-BjI9lxOV.webp",
+      "bytes": 155172
+    },
+    {
+      "file": "assets/vinyl-vault-3c37eb-Cs4QLEJc.webp",
+      "bytes": 153342
+    },
+    {
+      "file": "assets/fuller-crown-ce0af1-6Co3accM.webp",
+      "bytes": 152768
+    },
+    {
+      "file": "assets/wall-loop-BcMpcyns.webm",
+      "bytes": 149365
+    },
+    {
+      "file": "assets/night-dome-411157-C78bLgi_.webp",
+      "bytes": 145826
+    },
+    {
+      "file": "assets/night-dome-56ad70-DY_zqB_l.webp",
+      "bytes": 144756
+    },
+    {
+      "file": "assets/spirit-3e4a17-xvkIwIDp.webp",
+      "bytes": 143174
+    },
+    {
+      "file": "assets/spirit-b967dd-DD9TJdhA.webp",
+      "bytes": 142692
+    },
+    {
+      "file": "assets/vinyl-vault-f46df5-Bzipdt83.webp",
+      "bytes": 134070
+    },
+    {
+      "file": "assets/night-dome-38fc7c-qhsuMusC.webp",
+      "bytes": 120716
+    },
+    {
+      "file": "assets/spirit-8d29b1-BzgnXHir.webp",
+      "bytes": 114266
+    },
+    {
+      "file": "assets/atrium-5bd24d-CjpywAyP.webp",
+      "bytes": 113338
+    },
+    {
+      "file": "assets/bayou-028eba-G8Bnsjcd.webp",
+      "bytes": 110004
+    },
+    {
+      "file": "assets/female-creatives-95ed6f-BAZFgEh9.webp",
+      "bytes": 106374
+    },
+    {
+      "file": "assets/contact-grid-DvCug2YG.webp",
+      "bytes": 88992
+    },
+    {
+      "file": "assets/gramophone-0102a0-BlTA3sSl.webp",
+      "bytes": 85230
+    },
+    {
+      "file": "assets/bayou-6efd50-C2ysNxXJ.webp",
+      "bytes": 78472
+    },
+    {
+      "file": "assets/spirit-1eb960-sm-TNlsXTPe.webp",
+      "bytes": 73706
+    },
+    {
+      "file": "assets/velvet-note-c50720-h0GNz4Ia.webp",
+      "bytes": 71328
+    },
+    {
+      "file": "assets/panorama-7e106e-sm-DD-DfRv7.webp",
+      "bytes": 70736
+    },
+    {
+      "file": "assets/poster-comfort-873c9b-sm-CwPvOZIA.webp",
+      "bytes": 69768
+    },
+    {
+      "file": "assets/poster-transit-7e8733-sm-Pzsiz-3_.webp",
+      "bytes": 67790
+    },
+    {
+      "file": "assets/speakeasy-25480e-7fjxvi5c.webp",
+      "bytes": 67474
+    },
+    {
+      "file": "assets/poster-casbah-e73ce1-sm-t1714Xvt.webp",
+      "bytes": 66996
+    },
+    {
+      "file": "assets/spirit-b967dd-sm-BELwj5JI.webp",
+      "bytes": 66610
+    },
+    {
+      "file": "assets/spirit-3e4a17-sm-BUzW60fc.webp",
+      "bytes": 64090
+    },
+    {
+      "file": "assets/hydroponic-e00bf1-sm-3JktIfV5.webp",
+      "bytes": 62354
+    },
+    {
+      "file": "assets/poster-hilltown-b22b01-sm-Do-0Ruix.webp",
+      "bytes": 61838
+    },
+    {
+      "file": "assets/vinyl-vault-3c37eb-sm-D_koew73.webp",
+      "bytes": 61002
+    },
+    {
+      "file": "assets/fuller-crown-ce0af1-sm-ZNrQaWU0.webp",
+      "bytes": 59690
+    },
+    {
+      "file": "assets/whispering-den-46f058-Bv-pyNsr.webp",
+      "bytes": 55418
+    },
+    {
+      "file": "assets/vinyl-vault-f46df5-sm-D34y12eX.webp",
+      "bytes": 55368
+    },
+    {
+      "file": "assets/maker-620055-sm-CEJp3es-.webp",
+      "bytes": 54784
+    },
+    {
+      "file": "assets/bayou-6efd50-sm-DG0fAQEA.webp",
+      "bytes": 51448
+    },
+    {
+      "file": "assets/organ-32-still-DE2OrV17.webp",
+      "bytes": 50764
+    },
+    {
+      "file": "assets/maker-f3ace9-sm-DoExfJfD.webp",
+      "bytes": 50552
+    },
+    {
+      "file": "assets/spirit-8d29b1-sm-DGADLzGr.webp",
+      "bytes": 50470
+    },
+    {
+      "file": "assets/atrium-a82695-sm-DWAhtWSH.webp",
+      "bytes": 50234
+    },
+    {
+      "file": "assets/night-dome-411157-sm-v47-wWkF.webp",
+      "bytes": 48798
+    },
+    {
+      "file": "assets/bayou-2c0687-sm-Bl_QM-rH.webp",
+      "bytes": 47820
+    },
+    {
+      "file": "assets/night-dome-56ad70-sm-BLW9jhXG.webp",
+      "bytes": 46918
+    },
+    {
+      "file": "assets/bayou-028eba-sm-DbklUNjL.webp",
+      "bytes": 44784
+    },
+    {
+      "file": "assets/tux-mirror-CS5EcSbU.webp",
+      "bytes": 44162
+    },
+    {
+      "file": "jewelry-studio/showcase/03-winged-brooch-pearl-drop-photo-800.webp",
+      "bytes": 44046
+    },
+    {
+      "file": "jewelry-studio/showcase/07-tassel-pendant-photo-800.webp",
+      "bytes": 41772
+    },
+    {
+      "file": "assets/female-creatives-95ed6f-sm-DPHTydWo.webp",
+      "bytes": 41480
+    },
+    {
+      "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo-800.webp",
+      "bytes": 40500
+    },
+    {
+      "file": "assets/night-dome-38fc7c-sm-BRXKeMcD.webp",
+      "bytes": 39174
+    },
+    {
+      "file": "assets/hero-smoke-crown-sscrsFw0.webp",
+      "bytes": 37184
+    },
+    {
+      "file": "assets/atrium-5bd24d-sm-D4ZejEax.webp",
+      "bytes": 36124
+    },
+    {
+      "file": "assets/gramophone-0102a0-sm-C8TMafrA.webp",
+      "bytes": 35368
+    },
+    {
+      "file": "assets/velvet-note-c50720-sm-YAR0w1hc.webp",
+      "bytes": 30930
+    },
+    {
+      "file": "assets/organ-19-still-B1HLeA-H.webp",
+      "bytes": 30802
+    },
+    {
+      "file": "assets/speakeasy-25480e-sm-Bet6NV-U.webp",
+      "bytes": 30362
+    },
+    {
+      "file": "assets/organ-25-still-DGiKFZEg.webp",
+      "bytes": 28630
+    },
+    {
+      "file": "assets/organ-24-still-DAmPK7x4.webp",
+      "bytes": 27374
+    },
+    {
+      "file": "assets/contact-grid-sm-COt6yKWQ.webp",
+      "bytes": 27040
+    },
+    {
+      "file": "assets/newsroom-Bn82lCkV.css",
+      "bytes": 26957
+    },
+    {
+      "file": "assets/organ-28-still-uwGXyGPv.webp",
+      "bytes": 26330
+    },
+    {
+      "file": "assets/meshopt_decoder-B37wTMG9.js",
+      "bytes": 26289
+    },
+    {
+      "file": "assets/whispering-den-46f058-sm-DZrvD1mI.webp",
+      "bytes": 25922
+    },
+    {
+      "file": "assets/organ-21-still-CbWp8y8U.webp",
+      "bytes": 25806
+    },
+    {
+      "file": "assets/organ-27-still-wj5po7gr.webp",
+      "bytes": 23888
+    },
+    {
+      "file": "assets/organ-26-still-DAILIdYm.webp",
+      "bytes": 20012
+    },
+    {
+      "file": "assets/organ-22-still-DcAxX1bC.webp",
+      "bytes": 19930
+    },
+    {
+      "file": "assets/organ-23-still-CKThn0um.webp",
+      "bytes": 19418
+    },
+    {
+      "file": "assets/organ-31-still-DhZiQ6_7.webp",
+      "bytes": 19064
+    },
+    {
+      "file": "assets/tux-mirror-sm-CzJyDD6-.webp",
+      "bytes": 18394
+    },
+    {
+      "file": "assets/organ-29-still-BdZuridt.webp",
+      "bytes": 18300
+    },
+    {
+      "file": "assets/organ-33-still-DLJt7l3G.webp",
+      "bytes": 17550
+    },
+    {
+      "file": "assets/smoke-portrait-still-BU2iRlgB.webp",
+      "bytes": 16836
+    },
+    {
+      "file": "assets/organ-30-still-nylRHO_m.webp",
+      "bytes": 16216
+    },
+    {
+      "file": "assets/tux-marble-8qAjIIWs.webp",
+      "bytes": 15506
+    },
+    {
+      "file": "assets/main-uqgOVhbY.css",
+      "bytes": 14085
+    },
+    {
+      "file": "assets/hero-smoke-crown-sm-Kra6G0uH.webp",
+      "bytes": 12516
+    },
+    {
+      "file": "assets/organ-20-still-BAYbW9-G.webp",
+      "bytes": 12168
+    },
+    {
+      "file": "assets/alley--Gz7AjVu.css",
+      "bytes": 10876
+    },
+    {
+      "file": "studio-alley/index.html",
+      "bytes": 3589
+    },
+    {
+      "file": "index.html",
+      "bytes": 3367
+    },
+    {
+      "file": "jewelry-studio/index.html",
+      "bytes": 2789
+    },
+    {
+      "file": "assets/preload-helper-Do0izRBh.js",
+      "bytes": 1878
+    },
+    {
+      "file": "newsroom/index.html",
+      "bytes": 1080
+    },
+    {
+      "file": "assets/alley-CtqKuGOG.js",
+      "bytes": 875
+    },
+    {
+      "file": "assets/rolldown-runtime-BLXQ4ufn.js",
+      "bytes": 779
+    }
+  ]
+}
