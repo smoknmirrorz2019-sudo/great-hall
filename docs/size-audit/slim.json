@@ -1,19 +1,20 @@
 {
   "root": "dist-slim",
-  "total": 10659432,
-  "count": 100,
+  "total": 10817866,
+  "count": 104,
   "types": {
-    ".js": 3569018,
+    ".js": 3594178,
     ".mp4": 546007,
     ".webm": 453876,
     ".webp": 6027788,
-    ".css": 51918,
-    ".html": 10825
+    ".jpg": 96925,
+    ".css": 66276,
+    ".html": 32816
   },
   "top20": [
     {
-      "file": "assets/main-BaG1qgDC.js",
-      "bytes": 2572112
+      "file": "assets/main-QD3Shw09.js",
+      "bytes": 2576894
     },
     {
       "file": "assets/stage-BgpE6DHE.js",
@@ -28,8 +29,8 @@
       "bytes": 304511
     },
     {
-      "file": "assets/newsroom-dDhS-Aii.js",
-      "bytes": 231212
+      "file": "assets/newsroom-CXrHz_El.js",
+      "bytes": 244059
     },
     {
       "file": "assets/wall-loop-DAVF37lg.mp4",
@@ -94,8 +95,8 @@
   ],
   "files": [
     {
-      "file": "assets/main-BaG1qgDC.js",
-      "bytes": 2572112
+      "file": "assets/main-QD3Shw09.js",
+      "bytes": 2576894
     },
     {
       "file": "assets/stage-BgpE6DHE.js",
@@ -110,8 +111,8 @@
       "bytes": 304511
     },
     {
-      "file": "assets/newsroom-dDhS-Aii.js",
-      "bytes": 231212
+      "file": "assets/newsroom-CXrHz_El.js",
+      "bytes": 244059
     },
     {
       "file": "assets/wall-loop-DAVF37lg.mp4",
@@ -212,6 +213,10 @@
     {
       "file": "assets/female-creatives-95ed6f-BAZFgEh9.webp",
       "bytes": 106374
+    },
+    {
+      "file": "film/great-hall-film-poster.jpg",
+      "bytes": 96925
     },
     {
       "file": "assets/contact-grid-DvCug2YG.webp",
@@ -362,6 +367,10 @@
       "bytes": 35368
     },
     {
+      "file": "assets/newsroom-D6IGD4WV.css",
+      "bytes": 32781
+    },
+    {
       "file": "assets/velvet-note-c50720-sm-YAR0w1hc.webp",
       "bytes": 30930
     },
@@ -386,10 +395,6 @@
       "bytes": 27040
     },
     {
-      "file": "assets/newsroom-Bn82lCkV.css",
-      "bytes": 26957
-    },
-    {
       "file": "assets/organ-28-still-uwGXyGPv.webp",
       "bytes": 26330
     },
@@ -408,6 +413,10 @@
     {
       "file": "assets/organ-27-still-wj5po7gr.webp",
       "bytes": 23888
+    },
+    {
+      "file": "assets/main-CNLiZeD_.css",
+      "bytes": 21172
     },
     {
       "file": "assets/organ-26-still-DAILIdYm.webp",
@@ -450,32 +459,44 @@
       "bytes": 15506
     },
     {
-      "file": "assets/main-uqgOVhbY.css",
-      "bytes": 14085
-    },
-    {
       "file": "assets/hero-smoke-crown-sm-Kra6G0uH.webp",
       "bytes": 12516
+    },
+    {
+      "file": "assets/alley-FsygrChV.css",
+      "bytes": 12323
     },
     {
       "file": "assets/organ-20-still-BAYbW9-G.webp",
       "bytes": 12168
     },
     {
-      "file": "assets/alley--Gz7AjVu.css",
-      "bytes": 10876
+      "file": "index.html",
+      "bytes": 10683
+    },
+    {
+      "file": "fallback/index.html",
+      "bytes": 8515
+    },
+    {
+      "file": "film/film.js",
+      "bytes": 6242
+    },
+    {
+      "file": "menfinity/index.html",
+      "bytes": 6160
     },
     {
       "file": "studio-alley/index.html",
       "bytes": 3589
     },
     {
-      "file": "index.html",
-      "bytes": 3367
-    },
-    {
       "file": "jewelry-studio/index.html",
       "bytes": 2789
+    },
+    {
+      "file": "assets/alley-EJhI1OGo.js",
+      "bytes": 2164
     },
     {
       "file": "assets/preload-helper-Do0izRBh.js",
@@ -484,10 +505,6 @@
     {
       "file": "newsroom/index.html",
       "bytes": 1080
-    },
-    {
-      "file": "assets/alley-CtqKuGOG.js",
-      "bytes": 875
     },
     {
       "file": "assets/rolldown-runtime-BLXQ4ufn.js",

@@ -93,6 +93,13 @@ A public QA pass (Hark, Dec 27) found that visitors without WebGL 2 got a spinne
 - **Studio Alley Stage 1** (`studio-alley/lot.js`): checks WebGL 2 before importing `stage.js`; if it is missing, or the stage throws or its chunk fails to load, it shows a proper error card with Back to the lot (`./`), Back to the Great Hall (`../`, breaks out of the hall overlay) and Reload Stage 1.
 Test: Playwright headless Chromium QA (WebGL on and off, 1440x900 and 390x844); before/after results and screenshots are attached to the PR for this change.
 
+## Slim (Split Ship) edition
+
+`npm run build:slim` → `dist-slim/`: the sealed core for Unstoppable Domains' website uploader (20 MB working ceiling, 14 MB build budget). `tools/check-slim.mjs` is the headless route check (online and with the twin blocked); `docs/size-audit/slim.json`, `slim-manifest.json` and `slim-routes.json` are its snapshots.
+- **Sealed:** the Great Hall shell and every core room (HQ offices, corridor, dynasty, terminal, tokenlab, founder, casbah, rotunda, tech, studio-alley, stage, newsroom, radio studio, Khephra), art stills and posters, the Studio Alley build, the plain `fallback/` page, and the launch film's poster + `film/film.js` (so the first-visit card works offline; Play streams the mp4).
+- **Streamed from the web2 twin** (`https://smoknmirrorz2019-sudo.github.io/great-hall/`, or `GH_MEDIA_ORIGIN`): Organ Loft loops, Hangar vehicle GLBs, the arrival intro video, the Jewelry Studio app and its R.A.R.E. By DZYN showroom, the Menfinity house walkthrough + Magazine + House Book, the launch film mp4, and the Network and Radio doors (those pages live on `gh-pages` only).
+- The streamed rooms degrade cleanly when the twin is blocked (dark frames, an in-page note in the Menfinity shell, the film closes itself into the hall).
+
 ## IPFS package size and sealed edition
 
 See [the measured size report](report.md) and [build instructions](docs/SEALED-BUILD.md) for the complete optimized edition, an online-dependent hybrid, and the tiny doorway alternative. The current Unstoppable IPFS uploader cap has not been confirmed; these builds do not claim live upload acceptance.

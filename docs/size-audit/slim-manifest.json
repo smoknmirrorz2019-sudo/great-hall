@@ -4,11 +4,31 @@
   "origin": "https://smoknmirrorz2019-sudo.github.io/great-hall/",
   "pinnedJewelryStudioDeployment": "4a7c9bd1befa21622f47fbff24abc762b165dada",
   "budgetBytes": 14000000,
-  "localBytes": 10659432,
-  "localFiles": 100,
-  "streamedBytes": 26429993,
-  "streamedFiles": 73,
+  "localBytes": 10817866,
+  "localFiles": 104,
+  "streamedBytes": 62297799,
+  "streamedFiles": 80,
   "streamed": [
+    {
+      "file": "menfinity/magazine",
+      "bytes": 24083955,
+      "reason": "menfinity wing streams from the twin"
+    },
+    {
+      "file": "film/great-hall-film.mp4",
+      "bytes": 4924581,
+      "reason": "launch film mp4 streams from the twin"
+    },
+    {
+      "file": "menfinity/tour",
+      "bytes": 4691436,
+      "reason": "menfinity wing streams from the twin"
+    },
+    {
+      "file": "jewelry-studio/showroom",
+      "bytes": 2097613,
+      "reason": "showroom clips stream inside the streamed Jewelry Studio app"
+    },
     {
       "file": "assets/organ-32-CdqyCFkN.webp",
       "bytes": 1456882
@@ -300,6 +320,21 @@
     {
       "file": "assets/b22_sedan_silver-BYS2HbDM.glb",
       "bytes": 90416
+    },
+    {
+      "file": "menfinity/book",
+      "bytes": 42825,
+      "reason": "menfinity wing streams from the twin"
+    },
+    {
+      "file": "assets/menfinity-DoK7GrCK.css",
+      "bytes": 26206,
+      "reason": "House Book bundle streams with the menfinity wing"
+    },
+    {
+      "file": "assets/menfinity-C_LbzBul.js",
+      "bytes": 1190,
+      "reason": "House Book bundle streams with the menfinity wing"
     }
   ],
   "optimization": {
@@ -312,14 +347,14 @@
   },
   "changes": [
     {
-      "file": "assets/alley--Gz7AjVu.css",
-      "before": 10876,
-      "after": 10876
+      "file": "assets/alley-EJhI1OGo.js",
+      "before": 2164,
+      "after": 2164
     },
     {
-      "file": "assets/alley-CtqKuGOG.js",
-      "before": 875,
-      "after": 875
+      "file": "assets/alley-FsygrChV.css",
+      "before": 12323,
+      "after": 12323
     },
     {
       "file": "assets/atrium-5bd24d-CjpywAyP.webp",
@@ -432,14 +467,14 @@
       "after": 62354
     },
     {
-      "file": "assets/main-BaG1qgDC.js",
-      "before": 2572112,
-      "after": 2572112
+      "file": "assets/main-CNLiZeD_.css",
+      "before": 21172,
+      "after": 21172
     },
     {
-      "file": "assets/main-uqgOVhbY.css",
-      "before": 14085,
-      "after": 14085
+      "file": "assets/main-QD3Shw09.js",
+      "before": 2576894,
+      "after": 2576894
     },
     {
       "file": "assets/maker-620055-CayXi1Cm.webp",
@@ -467,14 +502,14 @@
       "after": 26289
     },
     {
-      "file": "assets/newsroom-Bn82lCkV.css",
-      "before": 26957,
-      "after": 26957
+      "file": "assets/newsroom-CXrHz_El.js",
+      "before": 244059,
+      "after": 244059
     },
     {
-      "file": "assets/newsroom-dDhS-Aii.js",
-      "before": 231212,
-      "after": 231212
+      "file": "assets/newsroom-D6IGD4WV.css",
+      "before": 32781,
+      "after": 32781
     },
     {
       "file": "assets/night-dome-38fc7c-qhsuMusC.webp",
@@ -777,9 +812,24 @@
       "after": 25922
     },
     {
+      "file": "fallback/index.html",
+      "before": 8515,
+      "after": 8515
+    },
+    {
+      "file": "film/film.js",
+      "before": 6242,
+      "after": 6242
+    },
+    {
+      "file": "film/great-hall-film-poster.jpg",
+      "before": 96925,
+      "after": 96925
+    },
+    {
       "file": "index.html",
-      "before": 3367,
-      "after": 3367
+      "before": 10683,
+      "after": 10683
     },
     {
       "file": "jewelry-studio/index.html",
@@ -800,6 +850,11 @@
       "file": "jewelry-studio/showcase/08-coral-silver-panel-bracelet-photo-800.webp",
       "before": 51992,
       "after": 40500
+    },
+    {
+      "file": "menfinity/index.html",
+      "before": 6160,
+      "after": 6160
     },
     {
       "file": "newsroom/index.html",
