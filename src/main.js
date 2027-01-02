@@ -17,6 +17,9 @@ import * as G from './geo.js';
 import { createUI } from './ui.js';
 import './style.css';
 
+// No WebGL 2: the boot guard in index.html has already sent this page to ./fallback/. Stop here.
+if (window.__noWebGL2) throw new Error('WebGL 2 is not available; opening the plain page.');
+
 // ---------------------------------------------------------------- quality tier
 const params = new URLSearchParams(location.search);
 const isTouch = matchMedia('(pointer: coarse)').matches || /iPhone|iPad|Android/i.test(navigator.userAgent);
@@ -67,14 +70,15 @@ let device;
 try {
   device = await pc.createGraphicsDevice(canvas, { deviceTypes: [pc.DEVICETYPE_WEBGL2], antialias: false, alpha: false, powerPreference: 'high-performance' });
 } catch (e) {
-  ui.fatal('This hall needs WebGL 2. Try a current version of Safari, Chrome, Edge or Firefox.');
-  // no dead end without 3D: the Menfinity Suits wing is a plain page and opens without WebGL
-  const loader = document.getElementById('loader');
-  const note = document.createElement('p'); note.className = 'fatal-note'; note.textContent = 'No 3D today? The Menfinity Suits wing is a plain page and needs no WebGL.';
-  const link = document.createElement('a'); link.className = 'fatal-link'; link.href = MENFINITY.href; link.textContent = 'Open the Menfinity Suits wing';
-  loader.append(note, link);
+  // WebGL 2 looked available but the device would not start: send the visitor to the plain pages instead of a spinner.
+  if (typeof window.__hallFail === 'function') window.__hallFail('webgl');
+  window.location.replace('./fallback/');
   throw e;
 }
+// A lost graphics context stops the 3D view: say so with Reload and the plain pages, rather than leaving a dead canvas.
+canvas.addEventListener('webglcontextlost', () => {
+  if (typeof window.__hallFail === 'function') window.__hallFail('context');
+});
 device.maxPixelRatio = Math.min(window.devicePixelRatio || 1, HIGH ? 1.75 : 2);
 
 // input is handled with plain pointer and key events below, so no engine input devices are attached

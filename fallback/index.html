@@ -1,1 +1,125 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Marshall’s Great Hall</title><style>body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;background:#10265f;color:#fff;font:18px Georgia;padding:1rem;box-sizing:border-box}a{display:inline-block;background:#f4c430;color:#10265f;padding:1rem 2rem;border-radius:2rem;text-decoration:none}p{max-width:32rem;line-height:1.5}</style><h1>Marshall’s Great Hall</h1><p>Enter the Web2 workshop twin. This doorway requires an internet connection; it is not the sealed IPFS edition.</p><p><a href="https://smoknmirrorz2019-sudo.github.io/great-hall/?room=studio-alley">Enter the Great Hall</a></p></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <meta name="description" content="The plain edition of the Great Hall by SmoknMirrorz A.C.T. Publishing: the newsroom, the Studio Alley lot and every room, linked without needing WebGL." />
+  <title>The Great Hall, plain edition · SmoknMirrorz A.C.T. Publishing</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Crect x='14' y='14' width='36' height='36' fill='%23E0301E'/%3E%3Crect x='24' y='24' width='16' height='16' fill='%23F5F5F2'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --ink: #0A0A0A; --ink-2: #151515; --paper: #F5F5F2; --dim: #B9B7B2; --red: #E0301E; --line: #2A2A2A;
+      --serif: Didot, "Bodoni 72", "Bodoni MT", Baskerville, "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--ink); }
+    body { margin: 0; min-height: 100vh; background: var(--ink); color: var(--paper); font: 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 0 22px; }
+    header { border-top: 6px solid var(--red); }
+    .top { display: flex; align-items: center; gap: 12px; padding: 26px 0 0; font-size: 11px; letter-spacing: .26em; text-transform: uppercase; font-weight: 700; }
+    .mark { width: 14px; height: 14px; background: var(--red); flex: none; }
+    .top span { color: var(--dim); }
+    h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(46px, 9vw, 84px); line-height: .98; letter-spacing: .01em; margin: 44px 0 18px; }
+    h1 em { font-style: normal; color: var(--red); }
+    .lede { font-family: var(--serif); font-size: clamp(19px, 2.6vw, 24px); line-height: 1.45; color: var(--paper); max-width: 34em; margin: 0 0 34px; }
+    .rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
+    h2 { font-size: 12px; letter-spacing: .26em; text-transform: uppercase; color: var(--red); margin: 0 0 6px; font-weight: 800; }
+    .kicker-note { color: var(--dim); font-size: 14.5px; margin: 0 0 18px; max-width: 40em; }
+    section { padding: 38px 0 6px; }
+    .open { display: grid; gap: 12px; margin: 0 0 8px; }
+    .card { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 22px; min-height: 72px; background: var(--paper); color: var(--ink); text-decoration: none; border-radius: 4px; transition: background .18s ease, transform .18s ease; }
+    .card:hover { background: #fff; transform: translateY(-1px); }
+    .card strong { display: block; font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.15; }
+    .card small { display: block; font-size: 13px; letter-spacing: .02em; color: #4A4844; margin-top: 4px; }
+    .card .go { flex: none; font: 800 12px/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--paper); background: var(--ink); padding: 12px 15px; border-radius: 2px; }
+    .card:hover .go { background: var(--red); color: #fff; }
+    ul.rooms { list-style: none; margin: 0; padding: 0; }
+    ul.rooms li { border-top: 1px solid var(--line); }
+    ul.rooms li:last-child { border-bottom: 1px solid var(--line); }
+    ul.rooms a { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 15px 2px; text-decoration: none; }
+    ul.rooms a .name { font-family: var(--serif); font-size: 21px; line-height: 1.25; }
+    ul.rooms a .name::before { content: "\2192"; display: inline-block; width: 1.3em; color: var(--red); font-family: var(--sans); font-size: 16px; }
+    ul.rooms a:hover .name { text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 4px; }
+    ul.rooms a .tag { flex: none; font-size: 10.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--dim); border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; white-space: nowrap; }
+    .alt { padding: 34px 0 0; color: var(--dim); font-size: 15px; }
+    .alt a { color: var(--paper); text-decoration-color: var(--red); text-underline-offset: 4px; }
+    footer { margin-top: 46px; border-top: 1px solid var(--line); padding: 22px 0 44px; color: var(--dim); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
+    footer .red { color: var(--red); }
+    @media (max-width: 520px) {
+      .card { padding: 16px 16px; align-items: flex-start; flex-direction: column; gap: 12px; }
+      .card strong { font-size: 21px; }
+      ul.rooms a { flex-direction: column; gap: 6px; align-items: flex-start; }
+      ul.rooms a .name::before { width: 1.1em; }
+    }
+    @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="top"><i class="mark" aria-hidden="true"></i>SmoknMirrorz A.C.T. Publishing <span>· The Mothership</span></div>
+      <h1>The Great Hall,<br /><em>plain edition.</em></h1>
+      <p class="lede">The 3D hall needs WebGL 2, and this browser could not start it. Nothing is lost: the newsroom and the Studio Alley lot open right here without 3D, and the links below reach every room.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="open-h">
+      <h2 id="open-h">Open now — no 3D needed</h2>
+      <p class="kicker-note">These pages are plain and work in any browser, no 3D needed.</p>
+      <div class="open">
+        <a class="card" href="../newsroom/">
+          <span><strong>Dirttt Nap News</strong><small>The newsroom of WDNR 66.6 FM · Dirttt Nap Radio. Forms, calendar, media library, assignments.</small></span>
+          <span class="go">Newsroom &rarr;</span>
+        </a>
+        <a class="card" href="../studio-alley/">
+          <span><strong>Real to Reels Studio Alley</strong><small>The studio lot gate and map. Stage 1 is open when your browser can draw 3D.</small></span>
+          <span class="go">Studio lot &rarr;</span>
+        </a>
+        <a class="card" href="../menfinity/">
+          <span><strong>Menfinity House</strong><small>The photoreal house walkthrough, eight rooms, and Menfinity Magazine Issue No. 1. Plain pages, no 3D needed.</small></span>
+          <span class="go">Walk the house &rarr;</span>
+        </a>
+        <a class="card" href="../network/">
+          <span><strong>DIRTTT NAP NETWORK</strong><small>The channel guide, on-demand subjects and listening booth.</small></span>
+          <span class="go">Network &rarr;</span>
+        </a>
+        <a class="card" href="../radio/">
+          <span><strong>DIRTTT NAP RADIO</strong><small>WDNR 66.6 FM — the tape deck, deck menu and archive drawer.</small></span>
+          <span class="go">Tune in &rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <section aria-labelledby="rooms-h">
+      <h2 id="rooms-h">The rooms</h2>
+      <p class="kicker-note">These live inside the 3D hall and need WebGL 2. If you can, open them in a current version of Safari, Chrome, Edge or Firefox with hardware acceleration turned on.</p>
+      <nav aria-label="Great Hall rooms">
+        <ul class="rooms">
+          <li><a href="../"><span class="name">The Great Hall</span><span class="tag">3D · WebGL 2</span></a></li>
+          <li><a href="../?room=radio"><span class="name">Dirttt Nap Radio</span><span class="tag">3D · WebGL 2</span></a></li>
+          <li><a href="../?room=founder"><span class="name">Founder&rsquo;s Office</span><span class="tag">3D · WebGL 2</span></a></li>
+          <li><a href="../?room=casbah"><span class="name">Casbah Plaza Mall</span><span class="tag">3D · WebGL 2</span></a></li>
+          <li><a href="../?room=hangar"><span class="name">Tech Complex &amp; the Hangar</span><span class="tag">3D · WebGL 2</span></a></li>
+          <li><a href="../?room=organ"><span class="name">The Organ Loft</span><span class="tag">3D · WebGL 2</span></a></li>
+          <li><a href="../jewelry-studio/"><span class="name">Jewelry Studio</span><span class="tag">3D studio</span></a></li>
+          <li><a href="../studio-alley/?stage=1"><span class="name">Stage 1 · The Previs Stage</span><span class="tag">3D · WebGL 2</span></a></li>
+        </ul>
+      </nav>
+      <p class="alt">Already trying this in a browser that can draw 3D? <a href="../">Open the 3D Great Hall</a>.</p>
+    </section>
+
+    <footer>
+      <span>SmoknMirrorz A.C.T. Publishing</span>
+      <span class="red">The hall grows a little grander every time you blink.</span>
+    </footer>
+  </main>
+</body>
+</html>

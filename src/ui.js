@@ -161,7 +161,13 @@ export function createUI({ isTouch, hints, brand, plaque }) {
   function hush() { tour.classList.remove('open'); tour.setAttribute('aria-hidden', 'true'); tourOpen = false; }
 
   return {
-    ready() { loader.classList.add('gone'); hud.classList.add('on'); $('topbar').classList.add('on'); },
+    ready() {
+      loader.classList.add('gone'); hud.classList.add('on'); $('topbar').classList.add('on');
+      // keep the plain HTML links reachable after the 3D hall is up, so navigation never depends on the canvas
+      var nav = document.getElementById('site-nav'); if (nav) nav.classList.add('on');
+      // tell the boot guard the hall is up: it stops its stall timers and clears any loading note
+      if (typeof window.__hallMarkReady === 'function') window.__hallMarkReady();
+    },
     introDone() { skip.classList.add('gone'); hint.classList.add('on'); setTimeout(() => hint.classList.add('dim'), 9000); },
     setSub(text) { $('brand-sub').textContent = text; },
     caption(text, ms = 3000) {
